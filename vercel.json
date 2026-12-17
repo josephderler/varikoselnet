@@ -13,7 +13,7 @@
     { "source": "/s%C4%B1k-sorulan-sorular", "destination": "/sik-sorulan-sorular", "permanent": true },
     { "source": "/post/varikosel-ve-erkek-kısırlığı", "destination": "/varikosel-ve-kisirlik", "permanent": true },
     { "source": "/post/varikosel-ve-erkek-k%C4%B1s%C4%B1rl%C4%B1%C4%9F%C4%B1", "destination": "/varikosel-ve-kisirlik", "permanent": true },
-    { "source": "/post/varikosel-ve-spor", "destination": "/sik-sorulan-sorular", "permanent": true },
+    { "source": "/post/varikosel-ve-spor", "destination": "/varikosel-ve-spor", "permanent": true },
     { "source": "/post/:slug*", "destination": "/", "permanent": true },
     { "source": "/blog/:path*", "destination": "/", "permanent": true },
     { "source": "/i-letişim", "destination": "/", "permanent": true },

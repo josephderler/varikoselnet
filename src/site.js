@@ -67,6 +67,62 @@ export const SOURCES = {
     label: "Cleveland Clinic: Varicocele",
     url: "https://my.clevelandclinic.org/health/diseases/15239-varicocele",
   },
+  medlineplusScrotalMasses: {
+    type: "patient",
+    label: "MedlinePlus (ABD Ulusal Tıp Kütüphanesi): Scrotal masses",
+    url: "https://medlineplus.gov/ency/article/001283.htm",
+  },
+  medlineplusTesticleLump: {
+    type: "patient",
+    label: "MedlinePlus (ABD Ulusal Tıp Kütüphanesi): Testicle lump",
+    url: "https://medlineplus.gov/ency/article/003162.htm",
+  },
+  medlineplusHydrocele: {
+    type: "patient",
+    label: "MedlinePlus (ABD Ulusal Tıp Kütüphanesi): Hydrocele",
+    url: "https://medlineplus.gov/ency/article/000518.htm",
+  },
+  medlineplusHernia: {
+    type: "patient",
+    label: "MedlinePlus (ABD Ulusal Tıp Kütüphanesi): Hernia",
+    url: "https://medlineplus.gov/ency/article/000960.htm",
+  },
+  nhsTesticleLumps: {
+    type: "patient",
+    label: "NHS (İngiltere Ulusal Sağlık Hizmeti): Testicle lumps and swellings",
+    url: "https://www.nhs.uk/symptoms/testicle-lumps-and-swellings/",
+  },
+  nhsTesticularCancer: {
+    type: "patient",
+    label: "NHS (İngiltere Ulusal Sağlık Hizmeti): Symptoms of testicular cancer",
+    url: "https://www.nhs.uk/conditions/testicular-cancer/symptoms/",
+  },
+  nhsHernia: {
+    type: "patient",
+    label: "NHS (İngiltere Ulusal Sağlık Hizmeti): Hernia",
+    url: "https://www.nhs.uk/conditions/hernia/",
+  },
+  nhsHerniaRepair: {
+    type: "patient",
+    label: "NHS (İngiltere Ulusal Sağlık Hizmeti): Inguinal hernia repair",
+    url: "https://www.nhs.uk/conditions/inguinal-hernia-repair/",
+  },
+  clevelandSpermatocele: {
+    type: "patient",
+    label: "Cleveland Clinic: Spermatocele",
+    url: "https://my.clevelandclinic.org/health/diseases/17492-spermatocele",
+  },
+  nccihHorseChestnut: {
+    type: "patient",
+    label:
+      "NCCIH (ABD Ulusal Tamamlayıcı ve Bütünleştirici Sağlık Merkezi): Horse chestnut (2025)",
+    url: "https://www.nccih.nih.gov/health/horse-chestnut",
+  },
+  nccihCupping: {
+    type: "patient",
+    label: "NCCIH (ABD Ulusal Tamamlayıcı ve Bütünleştirici Sağlık Merkezi): Cupping",
+    url: "https://www.nccih.nih.gov/health/cupping",
+  },
   esurUs: {
     type: "guideline",
     label:
@@ -155,6 +211,93 @@ export const SOURCES = {
     label:
       "Park ve ark., World Journal of Men's Health (2021): Ağrılı varikoselde ameliyat sonucunu öngören etkenler, 14 çalışmanın meta-analizi",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8443985/",
+  },
+  garg2016: {
+    type: "study",
+    label:
+      "Garg ve Kumar, Asian Journal of Andrology (2016): Varikoselde ilaç ve antioksidan tedavisi, derleme",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4770490/",
+  },
+  kilic2005: {
+    type: "study",
+    label:
+      "Kılıç ve ark., Urologia Internationalis (2005): Ağrılı varikoselde MPFF, 16 hastalık çalışma",
+    url: "https://pubmed.ncbi.nlm.nih.gov/15756071/",
+  },
+  soylemez2012: {
+    type: "study",
+    label:
+      "Söylemez ve ark., International Urology and Nephrology (2012): Ağrılı varikoselde MPFF, 40 hastalık randomize plasebo kontrollü çalışma",
+    url: "https://pubmed.ncbi.nlm.nih.gov/21805085/",
+  },
+  fang2010: {
+    type: "study",
+    label:
+      "Fang ve ark., Phytomedicine (2010): Varikosele bağlı kısırlıkta escin, 219 hastalık çalışma",
+    url: "https://pubmed.ncbi.nlm.nih.gov/19682880/",
+  },
+  cochraneAntiox2022: {
+    type: "study",
+    label:
+      "de Ligny ve ark., Cochrane Database of Systematic Reviews (2022): Erkek kısırlığında antioksidanlar, 90 çalışmanın derlemesi",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9066298/",
+  },
+  schisterman2020: {
+    type: "study",
+    label:
+      "Schisterman ve ark., JAMA (2020): Erkeklerde folik asit ve çinko takviyesi, 2.370 çiftte randomize çalışma",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6990807/",
+  },
+  pyrgidis2021: {
+    type: "study",
+    label:
+      "Pyrgidis ve ark., Antioxidants (2021): Varikoselde antioksidan takviyesi, sistematik derleme ve meta-analiz",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8301171/",
+  },
+  ioannidou2022: {
+    type: "study",
+    label:
+      "Ioannidou ve ark., Andrologia (2022): Ameliyat olmamış varikoselde antioksidanlar, meta-analiz",
+    url: "https://pubmed.ncbi.nlm.nih.gov/35819022/",
+  },
+  rigano2004: {
+    type: "study",
+    label:
+      "Rigano ve ark., Journal of Endocrinological Investigation (2004): Ergenlerde varikosel ve spor",
+    url: "https://pubmed.ncbi.nlm.nih.gov/15129807/",
+  },
+  zampieri2011: {
+    type: "study",
+    label: "Zampieri ve Dall'Agnola, Urology (2011): Subklinik varikosel ve spor, 3 yıllık izlem",
+    url: "https://pubmed.ncbi.nlm.nih.gov/21195464/",
+  },
+  hariri2019: {
+    type: "study",
+    label:
+      "Hariri ve ark., Research and Reports in Urology (2019): Spor salonlarında varikosel sıklığı",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6386205/",
+  },
+  panara2019: {
+    type: "study",
+    label:
+      "Panara ve ark., European Urology Focus (2019): Spor ve günlük etkinliklerin erkek üreme sağlığına etkileri, derleme",
+    url: "https://pubmed.ncbi.nlm.nih.gov/29731401/",
+  },
+  minguez2018: {
+    type: "study",
+    label:
+      "Mínguez-Alarcón ve ark., Human Reproduction (2018): İç çamaşırı tipi ve testis işlevi, 656 erkek",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530653/",
+  },
+  sapra2016: {
+    type: "study",
+    label: "Sapra ve ark., Andrology (2016): İç çamaşırı seçimi ve erkek doğurganlığı, 501 çift",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6214186/",
+  },
+  garolla2013: {
+    type: "study",
+    label: "Garolla ve ark., Human Reproduction (2013): Saunanın sperm üretimine etkisi",
+    url: "https://pubmed.ncbi.nlm.nih.gov/23411620/",
   },
 };
 

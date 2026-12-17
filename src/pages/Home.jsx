@@ -12,8 +12,12 @@ const GROUPS = [
     slugs: ["varikosel-nedir", "varikosel-belirtileri", "varikosel-nedenleri"],
   },
   {
-    title: "Ağrı, tanı ve dereceler",
-    slugs: ["varikosel-agrisi", "varikosel-tanisi", "varikosel-dereceleri"],
+    title: "Ağrı, spor ve bitkisel yöntemler",
+    slugs: ["varikosel-agrisi", "varikosel-ve-spor", "varikosel-bitkisel-tedavi"],
+  },
+  {
+    title: "Tanı ve ayırt etme",
+    slugs: ["varikosel-tanisi", "varikosel-dereceleri", "varikosel-fitik-hidrosel-farki"],
   },
   {
     title: "Tedavi ve ameliyat",
@@ -47,6 +51,14 @@ const QUESTIONS = [
   {
     q: "Varikosel ağrısına evde ne iyi gelir?",
     href: "/varikosel-agrisi#evde-ne-iyi-gelir",
+  },
+  {
+    q: "Varikosel bitkisel yöntemlerle geçer mi?",
+    href: "/varikosel-bitkisel-tedavi#bitkisel-kurler-ve-kremler",
+  },
+  {
+    q: "Varikosel mi, fıtık mı, nasıl anlaşılır?",
+    href: "/varikosel-fitik-hidrosel-farki#varikosel-mi-fitik-mi",
   },
   {
     q: "Varikosel ameliyatı şart mı?",
@@ -91,8 +103,9 @@ export default function Home() {
           </h1>
           <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
             Belirtiler ve ağrı, dereceler ve Doppler ultrason, ameliyat ve
-            embolizasyon, kısırlık ve ameliyat sonrası: uluslararası üroloji
-            kılavuzlarına dayanan sade bilgiler.
+            embolizasyon, ilaçlar ve bitkisel yöntemler, spor ve kısırlık:
+            uluslararası üroloji kılavuzlarına ve bilimsel çalışmalara dayanan
+            sade bilgiler.
           </p>
 
           <div className="mt-8 max-w-3xl rounded-2xl border border-primary/30 bg-card/70 p-6 backdrop-blur-sm">

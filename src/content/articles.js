@@ -97,7 +97,7 @@ export const ARTICLES = [
     summary:
       "Ağırlık hissi, künt ağrı, kıvrımlı damarlar, testiste küçülme. Hangi belirtide doktora gitmeli?",
     sources: ["medlineplus", "eauSrh"],
-    related: ["varikosel-agrisi", "varikosel-tanisi", "varikosel-tedavisi"],
+    related: ["varikosel-agrisi", "varikosel-fitik-hidrosel-farki", "varikosel-tanisi"],
     blocks: [
       { type: "h2", text: "Sık görülen belirtiler" },
       {
@@ -143,7 +143,7 @@ export const ARTICLES = [
       { type: "h2", text: "Benzer belirti veren durumlar" },
       {
         type: "p",
-        text: "Skrotumdaki şişlik hidrosel (testis çevresinde sıvı birikmesi), epididim kisti, kasık fıtığı ya da testis tümörü gibi başka nedenlerden de kaynaklanabilir. Kesin ayrım muayene ve ultrason ile yapılır.",
+        text: "Skrotumdaki şişlik hidrosel (testis çevresinde sıvı birikmesi), epididim kisti, kasık fıtığı ya da testis tümörü gibi başka nedenlerden de kaynaklanabilir. Kesin ayrım muayene ve ultrason ile yapılır. Farklar için [varikosel, fıtık ve hidrosel farkı](/varikosel-fitik-hidrosel-farki) sayfasına bakın.",
       },
     ],
   },
@@ -163,7 +163,7 @@ export const ARTICLES = [
     summary:
       "Kapakçık yetmezliği, sol taraftaki damar yapısı, risk faktörleri ve doğru bilinen yanlışlar.",
     sources: ["medlineplus", "eauSrh"],
-    related: ["varikosel-nedir", "varikosel-ve-kisirlik", "sik-sorulan-sorular"],
+    related: ["varikosel-nedir", "varikosel-ve-spor", "varikosel-ve-kisirlik"],
     blocks: [
       { type: "h2", text: "Kapakçık yetmezliği" },
       {
@@ -198,8 +198,8 @@ export const ARTICLES = [
       {
         type: "ul",
         items: [
-          "\"Ağır kaldırmak varikosele neden olur.\" Ağır efor şikayetleri artırabilir, ancak varikoselin doğrudan nedeni olduğu gösterilmemiştir.",
-          "\"Dar iç çamaşırı varikosel yapar.\" Bunu destekleyen bir kanıt yoktur. Destekleyici iç çamaşırı aksine ağrıyı hafifletebilir.",
+          "\"Ağır kaldırmak varikosele neden olur.\" Ağır efor şikayetleri artırabilir, ancak varikoselin doğrudan nedeni olduğu gösterilmemiştir. Ayrıntılar: [varikosel ve spor](/varikosel-ve-spor).",
+          "\"Dar iç çamaşırı varikosel yapar.\" Bunu destekleyen bir kanıt yoktur. Destekleyici iç çamaşırı aksine ağrıyı hafifletebilir. Ayrıntılar: [hangi iç çamaşırı giyilmeli?](/varikosel-ve-spor#hangi-ic-camasiri-giyilmeli)",
           "\"Varikosel önlenebilir.\" Bilinen bir önleme yöntemi yoktur.",
         ],
       },
@@ -233,7 +233,7 @@ export const ARTICLES = [
       "eauSrh",
       "bausOpen",
     ],
-    related: ["varikosel-belirtileri", "varikosel-tedavisi", "varikosel-ameliyati"],
+    related: ["varikosel-ve-spor", "varikosel-bitkisel-tedavi", "varikosel-ameliyati"],
     blocks: [
       { type: "h2", text: "Varikosel ağrısı nasıl bir ağrıdır?" },
       {
@@ -292,7 +292,7 @@ export const ARTICLES = [
       },
       {
         type: "p",
-        text: "Ayrım muayene, ultrason ve gerektiğinde idrar tetkikleriyle yapılır. Varikosel ağrısında tedaviye ameliyatsız yöntemlerle ve bir süre izlemle başlanmasının bir nedeni de budur: Küçük bir darbe ya da kas zorlanması gibi başka nedenlere bağlı ağrı bu sürede geçebilir.",
+        text: "Ayrım muayene, ultrason ve gerektiğinde idrar tetkikleriyle yapılır. Varikosel ağrısında tedaviye ameliyatsız yöntemlerle ve bir süre izlemle başlanmasının bir nedeni de budur: Küçük bir darbe ya da kas zorlanması gibi başka nedenlere bağlı ağrı bu sürede geçebilir. Skrotumdaki şişliklerin farkları için [varikosel, fıtık ve hidrosel farkı](/varikosel-fitik-hidrosel-farki) sayfasına bakın.",
       },
       { type: "h2", text: "Evde ne iyi gelir?" },
       {
@@ -311,7 +311,7 @@ export const ARTICLES = [
       },
       {
         type: "p",
-        text: "Bu yöntemler şikayeti hafifletebilir ama genişlemiş damarları düzeltmez ve etkileri sınırlıdır. İki çalışmada ameliyatsız yöntemlerle ağrısı geçen ya da hafifleyen hasta oranı yüzde 4,2 (119 hastadan 5'i) ve yüzde 15,2 (99 hastadan 15'i) bulunmuştur.",
+        text: "Bu yöntemler şikayeti hafifletebilir ama genişlemiş damarları düzeltmez ve etkileri sınırlıdır. İki çalışmada ameliyatsız yöntemlerle ağrısı geçen ya da hafifleyen hasta oranı yüzde 4,2 (119 hastadan 5'i) ve yüzde 15,2 (99 hastadan 15'i) bulunmuştur. İç çamaşırı seçimi ve spor için [varikosel ve spor](/varikosel-ve-spor) sayfasına bakın.",
       },
       { type: "h3", text: "Hangi ilaç iyi gelir?" },
       {
@@ -320,7 +320,7 @@ export const ARTICLES = [
       },
       {
         type: "p",
-        text: "Antioksidanlar, hormon ilaçları ve geleneksel Çin tıbbından bazı ürünler varikosele bağlı kısırlıkta denenmiştir; aynı derlemeye göre bunların varikosel ağrısına etkisini inceleyen bir çalışma yoktur. Bir ilaca ya da takviyeye başlamadan önce doktorunuza danışın.",
+        text: "Antioksidanlar, hormon ilaçları ve geleneksel Çin tıbbından bazı ürünler varikosele bağlı kısırlıkta denenmiştir; aynı derlemeye göre bunların varikosel ağrısına etkisini inceleyen bir çalışma yoktur. Bir ilaca ya da takviyeye başlamadan önce doktorunuza danışın. Ayrıntılar: [bitkisel tedavi ve ilaçlar](/varikosel-bitkisel-tedavi).",
       },
       { type: "h2", text: "Varikosel ağrısı kaç gün sürer?" },
       {
@@ -365,6 +365,239 @@ export const ARTICLES = [
     ],
   },
   {
+    slug: "varikosel-ve-spor",
+    navTitle: "Spor ve iç çamaşırı",
+    title: "Varikosel ve Spor: Hangi Sporlar Yapılır, Ne Giyilmeli?",
+    description:
+      "Varikoselle spor yapılır mı, ağırlık kaldırmak zararlı mı, hangi iç çamaşırı giyilmeli? Çalışmaların gösterdikleri ve spor yaparken dikkat edilecekler.",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    h1: "Varikosel ve spor",
+    lead: "Varikosel tek başına spora engel sayılmaz: İncelediğimiz kılavuzlarda varikoseli olanlara yasaklanan bir spor yer almaz. Ağırlık hissi ve ağrı egzersizden ve uzun süre ayakta kaldıktan sonra artabilir; destekleyici iç çamaşırı ve egzersizi bir süre azaltmak rahatlatabilir. Gençlerde yapılan küçük çalışmalar, yoğun sporun var olan bir varikoselin ilerlemesiyle ilişkili olabileceğini düşündürür.",
+    summary:
+      "Spor varikoseli etkiler mi, ağırlık kaldırmak, iç çamaşırı seçimi, sauna ve ameliyattan sonra spora dönüş.",
+    sources: [
+      "paickChoi2019",
+      "rigano2004",
+      "zampieri2011",
+      "hariri2019",
+      "panara2019",
+      "medlineplus",
+      "medlineplusTesticlePain",
+      "medlineplusHernia",
+      "clevelandVaricocele",
+      "nice",
+      "minguez2018",
+      "sapra2016",
+      "garolla2013",
+      "eauSrh",
+      "bausOpen",
+      "rbhEmbo",
+    ],
+    related: ["varikosel-agrisi", "varikosel-ameliyati-sonrasi", "ergenlerde-varikosel"],
+    blocks: [
+      { type: "h2", text: "Spor varikoseli etkiler mi?" },
+      {
+        type: "p",
+        text: "Bu konudaki çalışmalar az ve küçüktür, çoğu ergenlerde yapılmıştır ve sonuçları birbirinden farklıdır:",
+      },
+      {
+        type: "ul",
+        items: [
+          "10-16 yaşında 150 sporcu ile 150 sporcu olmayan ergeni karşılaştıran bir çalışmada (2004) varikosel iki grupta benzer sıklıkta görülmüştür. Ancak haftada 7-12 saat antrenman yapan sporcularda varikosel daha ileri derecedeydi; yazarlar sporu varikoselin seyrini ağırlaştıran bir etken olarak değerlendirmiştir.",
+          "14-16 yaşındaki erkekleri üç yıl izleyen bir çalışmada (2011) sağlıklı sporcularda ve sporcu olmayanlarda subklinik varikosel gelişme olasılığı benzerdi (yüzde 23'e karşı yüzde 20). Öte yandan subklinik varikoseli olan sporcuların yüzde 36'sında varikosel izlem süresinde elle hissedilir hale geldi; subklinik varikoseli olmayan sağlıklı gençlerde bu oran yüzde 5'ti. Çalışmada haftada en az üç kez, en az ikişer saat spor yapan gençler sporcu sayılmıştır.",
+          "Spor salonlarında 48 erkeğin muayene edildiği küçük bir çalışmada (2019) haftada üç kereden sık spor yapanlarda varikosel daha sık bulunmuş, vücut geliştirme ile aerobik egzersiz arasında fark görülmemiştir.",
+          "2019 tarihli bir derlemede futbol, basketbol, hentbol ve voleybol gibi bazı sporların varikoselin daha sık ve daha ileri derecede görülmesiyle ilişkilendirildiği aktarılmıştır.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Bu çalışmaların hiçbiri sporu azaltmanın ya da bırakmanın varikoselin ilerlemesini önleyip önlemediğini incelememiştir. Takip edilen bir genç yoğun spor yapıyorsa, sporun türünü ve haftalık süresini kontrol muayenesinde doktorla konuşmak yararlı olur. Ayrıntılar: [ergenlerde varikosel](/ergenlerde-varikosel).",
+      },
+      { type: "h2", text: "Ağırlık kaldırmak zararlı mı?" },
+      {
+        type: "p",
+        text: "Ağırlık kaldırmanın varikosel üzerindeki etkisini doğrudan inceleyen bir çalışma bulamadık. Ağır kaldırırken nefesi tutup ıkınmak karın içindeki basıncı artırır. Doktorlar da muayenede genişlemiş damarları belirgin hale getirmek için hastadan ıkınmasını ister; buna Valsalva manevrası denir.",
+      },
+      {
+        type: "p",
+        text: "Varikosel ve testis ağrısı üzerine 2019 tarihli bir derlemeye göre skrotumdaki ağırlık hissi egzersizle ve hareketle artar; ameliyatsız bakımın bir parçası olarak fiziksel etkinliği sınırlamak önerilir. Ağrı ya da ağırlık hissi artıyorsa kaldırdığınız ağırlığı ve antrenmanın süresini bir süre azaltmak bu öneriye uygundur.",
+      },
+      {
+        type: "p",
+        text: "MedlinePlus'a göre ağır kaldırmak kasık fıtığının olası nedenlerinden biridir. Kasıkta yeni bir şişlik ya da öksürünce büyüyen bir kabarıklık fark ederseniz doktora başvurun. Ayrıntılar: [varikosel, fıtık ve hidrosel farkı](/varikosel-fitik-hidrosel-farki).",
+      },
+      { type: "h2", text: "Spor yaparken nelere dikkat etmeli?" },
+      {
+        type: "ul",
+        items: [
+          "Destekleyici iç çamaşırı ya da suspansuar giyin. MedlinePlus'a göre bu, varikoselin verdiği rahatsızlığı azaltabilir.",
+          "Futbol ve dövüş sporları gibi temas sporlarında testisleri koruyucu kapla (kasık koruyucu) darbeye karşı koruyun. MedlinePlus bunu testis yaralanmalarını önlemek için önerir.",
+          "Ağrı ya da ağırlık hissi artıyorsa antrenmanın süresini ve yoğunluğunu bir süre azaltın, uzun süre ayakta kalmaya ara verin.",
+          "Spordan sonra sırtüstü uzanmak rahatlatabilir. Cleveland Clinic'e göre varikoselin künt ağrısı çoğu zaman uzanınca hafifler.",
+          "Spor sırasında ya da sonrasında ani ve şiddetli testis ağrısı olursa sporu bırakın, beklemeden 112'yi arayın ya da acil servise başvurun. Ayrıntılar: [hangi ağrı acildir?](/varikosel-agrisi#hangi-agri-acildir)",
+        ],
+      },
+      { type: "h2", text: "Hangi iç çamaşırı giyilmeli?" },
+      {
+        type: "p",
+        text: "Ağrı için ve sperm değerleri için yapılan öneriler farklıdır:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Ağrı ve ağırlık hissi için: MedlinePlus'a göre suspansuar ya da vücudu saran dar kesimli iç çamaşırı rahatsızlığı azaltabilir. Bu, varikoseli düzeltmez; yalnızca şikayeti hafifletir.",
+          "Sperm değerleri için: İngiltere'nin ulusal kılavuzu NICE'a göre testis ısısının yükselmesi ile sperm kalitesinin düşmesi arasında bir ilişki vardır, ancak bol iç çamaşırı giymenin doğurganlığı artırıp artırmadığı belirsizdir.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Bir doğurganlık merkezine başvuran 656 erkeği inceleyen bir çalışmada (2018) çoğunlukla boxer giyenlerin sperm yoğunluğu yüzde 25, toplam sperm sayısı yüzde 17 daha yüksek bulunmuştur. Çocuk sahibi olmaya çalışan 501 çiftin izlendiği başka bir çalışmada (2016) ise iç çamaşırı seçimiyle sperm değerleri arasında yalnızca birkaç küçük fark görülmüş, gebeliğe kadar geçen sürede fark bulunmamıştır. İki çalışma da varikoseli olan erkeklere özgü değildir.",
+      },
+      {
+        type: "p",
+        text: "İncelediğimiz kaynaklarda dar iç çamaşırı varikoselin nedenleri arasında sayılmaz. Ağrınız varsa gün içinde ya da spor yaparken destekleyici iç çamaşırı kullanabilirsiniz. Çocuk isteğiniz varsa sperm değerlerinizi ve varikoselinizi bir üroloji uzmanıyla değerlendirin. Ayrıntılar: [varikosel ve kısırlık](/varikosel-ve-kisirlik).",
+      },
+      { type: "h2", text: "Sauna, sıcak banyo ve dizüstü bilgisayar" },
+      {
+        type: "p",
+        text: "Testisler ısıya duyarlıdır; varikoselin sperm üretimini etkilemesinin olası nedenlerinden biri de testis ısısının artmasıdır. Sperm değerleri normal olan 10 gönüllünün üç ay boyunca haftada iki kez 15 dakika Fin saunasına girdiği bir çalışmada (2013) sperm sayısı ve hareketliliği belirgin şekilde düşmüş, sauna bırakıldıktan altı ay sonra değerler tamamen düzelmiştir.",
+      },
+      {
+        type: "p",
+        text: "2019 tarihli bir derlemeye göre sauna, sıcak küvet ve jakuzi, ısıtmalı araba koltuğu ve dizüstü bilgisayar kullanımı testis ısısının yükselmesiyle ilişkilendirilmiştir. Bu bulgular varikoseli olan erkeklere özgü değildir. Çocuk isteğiniz varsa bu alışkanlıkları doktorunuzla konuşabilirsiniz.",
+      },
+      { type: "h2", text: "Ameliyattan sonra ne zaman spora dönülür?" },
+      {
+        type: "p",
+        text: "İngiliz Üroloji Cerrahları Derneği (BAUS), kasıktan yapılan ameliyattan sonraki ilk iki-üç hafta ağır kaldırma ve yoğun spordan kaçınmayı önerir. Embolizasyondan sonra ise bir hafta ağır kaldırma ve yoğun spor önerilmez. Ayrıntılı takvim için [varikosel ameliyatı sonrası](/varikosel-ameliyati-sonrasi#spor-ve-agir-kaldirma) bölümüne bakın.",
+      },
+    ],
+  },
+  {
+    slug: "varikosel-bitkisel-tedavi",
+    navTitle: "Bitkisel tedavi ve ilaçlar",
+    title: "Varikosel Bitkisel Tedavi ve İlaçlar: İşe Yarar mı?",
+    description:
+      "Varikosel ilaçla, kremle ya da bitkisel kürle geçer mi? MPFF (Daflon), at kestanesi, vitamin ve antioksidanlar, hacamat: çalışmalar ne gösteriyor?",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    condition: {
+      possibleTreatment: ["Varikoselektomi", "Perkütan embolizasyon"],
+    },
+    h1: "Varikosel bitkisel tedavi ve ilaçlar",
+    lead: "Varikoseli ortadan kaldırdığı kanıtlanmış bir ilaç, krem ya da bitkisel ürün yoktur. Genişlemiş damarları düzelten tedaviler ameliyat ve embolizasyondur. Bazı ilaç ve takviyeler küçük çalışmalarda ağrıyı ya da sperm değerlerini iyileştirmiş görünse de kılavuzların bunları önermesine yetecek kanıt henüz yoktur.",
+    summary:
+      "İlaçlar, kremler, at kestanesi, vitamin ve antioksidanlar, hacamat: çalışmalar ne gösteriyor, nelere dikkat etmeli?",
+    sources: [
+      "garg2016",
+      "aua",
+      "eauSrh",
+      "kilic2005",
+      "soylemez2012",
+      "paickChoi2019",
+      "nccihHorseChestnut",
+      "fang2010",
+      "cochraneAntiox2022",
+      "schisterman2020",
+      "pyrgidis2021",
+      "ioannidou2022",
+      "nice",
+      "nccihCupping",
+    ],
+    related: ["varikosel-tedavisi", "varikosel-agrisi", "varikosel-ve-kisirlik"],
+    blocks: [
+      { type: "h2", text: "Varikosel ilaçla geçer mi?" },
+      {
+        type: "p",
+        text: "Hayır. Genişlemiş damarları eski haline getirdiği kanıtlanmış bir ilaç yoktur. Varikoselde ilaç tedavisini inceleyen 2016 tarihli bir derlemeye göre çalışmalar birbirinden çok farklıdır ve iyi tasarlanmış çalışma azdır. Bu yüzden çocuk sahibi olamayan, muayeneyle hissedilen varikoseli ve bozuk sperm değerleri olan erkeklere tek başına ilaç tedavisi önerilemez; ilk tedavi seçeneği ameliyattır.",
+      },
+      {
+        type: "p",
+        text: "Aynı derlemeye göre bu çalışmaların çoğu gebelik ve canlı doğum oranını bildirmez; yalnızca sperm değerlerindeki düzelme bir ilacın rutin kullanımını desteklemeye yetmez. Avrupa Üroloji Derneği kılavuzunun varikosel tedavileri tablosunda ameliyat yöntemleri ve damar içinden tıkama (embolizasyon ya da skleroterapi) yer alır; ilaç, krem ya da bitkisel ürün bu tabloda yoktur.",
+      },
+      {
+        type: "p",
+        text: "Ağrı kesiciler ağrıyı hafifletebilir ama varikoseli düzeltmez. Ayrıntılar: [varikosel ağrısı](/varikosel-agrisi), [varikosel tedavisi](/varikosel-tedavisi).",
+      },
+      { type: "h2", text: "Toplardamar ilaçları (MPFF)" },
+      {
+        type: "p",
+        text: "Mikronize saflaştırılmış flavonoid fraksiyonu (MPFF), toplardamar yetmezliğinde kullanılan ve yaygın olarak Daflon adıyla bilinen bir ilaçtır. Toplardamarların gerginliğini artırdığı ve genişlemesini azalttığı bildirilmiştir. Varikoselde yapılan iki küçük çalışmanın sonuçları şöyledir:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Ağrılı varikoseli olan 16 hastalık bir çalışmada (2005) altı ay MPFF kullanılmış; ağrı belirgin şekilde azalmış, sperm hareketliliği artmış, sperm sayısı değişmemiştir. Bu çalışmada karşılaştırma grubu yoktur.",
+          "Ağrılı varikoseli olan ve sperm yoğunluğu normal olan 40 hastanın yarısına MPFF, yarısına plasebo verilen randomize bir çalışmada (2012) MPFF grubunda ağrı puanları tedavi öncesine göre belirgin şekilde düşmüş, sperm hareketliliği artmıştır.",
+        ],
+      },
+      {
+        type: "p",
+        text: "İki çalışmanın yazarları da ilacın önerilebilmesi için bu sonuçların başka randomize, plasebo kontrollü çalışmalarla doğrulanması gerektiğini belirtir. Varikosel ve testis ağrısı üzerine 2019 tarihli bir derleme de bu doğrulama olmadan MPFF önerilemeyeceğini yazar. Bu ilacı ya da benzerlerini doktorunuza danışmadan kullanmayın.",
+      },
+      { type: "h2", text: "At kestanesi (escin)" },
+      {
+        type: "warn",
+        text: "At kestanesinin çiğ tohumu, kabuğu, çiçeği ve yaprağı zehirli bir madde içerir; ağızdan alınması güvenli değildir. ABD Ulusal Tamamlayıcı ve Bütünleştirici Sağlık Merkezi'ne (NCCIH) göre bu maddeden arındırılmış standart tohum özütleri ise kısa süreli kullanımda muhtemelen güvenlidir.",
+      },
+      {
+        type: "p",
+        text: "At kestanesi tohum özütü, bacak toplardamarlarındaki dolaşım yetmezliğinde kullanılır. NCCIH'e göre varikosele bağlı kısırlıkta kullanımı üzerine az sayıda çalışma vardır ve kesin bir sonuca varmak için bilgi yetersizdir.",
+      },
+      {
+        type: "p",
+        text: "Çinli 219 erkekle yapılan bir çalışmada (2010) hastalar rastgele kontrol, ameliyat ve escin gruplarına ayrılmış; escin grubuna tohumdan elde edilen bu madde iki ay boyunca günde 60 mg verilmiştir. Sperm yoğunluğunda düzelme görülen hasta oranı escin grubunda yüzde 57,5, ameliyat grubunda yüzde 68,8, kontrol grubunda yüzde 38,5 bulunmuştur. Sperm hareketliliğinde escin ile kontrol grubu arasında anlamlı bir fark çıkmamıştır. Escin grubunda damar çapına göre belirlenen varikosel derecesinin hastaların bir kısmında gerilediği bildirilmiştir; bu oran ağır varikoselde en düşüktür (yüzde 20). Bütün gruplar sperm kalitesine yönelik başka ilaçlar da almıştır ve çalışmanın özetinde gebelik sonuçları yer almaz.",
+      },
+      {
+        type: "p",
+        text: "Standart özütler bazı kişilerde baş dönmesi, mide-bağırsak şikayetleri, baş ağrısı ve kaşıntı yapabilir. Düzenli ilaç kullanıyorsanız bitkisel bir ürüne başlamadan önce doktorunuza danışın; NCCIH'e göre bazı bitkiler ilaçlarla zararlı etkileşime girebilir.",
+      },
+      { type: "h2", text: "Vitaminler, çinko ve antioksidanlar" },
+      {
+        type: "p",
+        text: "L-karnitin, koenzim Q10, çinko, folik asit, selenyum ve E vitamini gibi takviyeler, sperm hücrelerini oksidatif hasardan koruma düşüncesiyle kullanılır ve varikoselde de denenmiştir. Kanıtların özeti şöyledir:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Amerikan Üroloji Derneği ve Amerikan Üreme Tıbbı Derneği'nin (AUA/ASRM) kılavuzu, vitamin ve antioksidan gibi takviyelerin erkek kısırlığının tedavisindeki yararının şüpheli olduğunu ve belirli bir ürünü önermek için verilerin yetersiz olduğunu belirtir. Kılavuza göre bu ürünler muhtemelen zararsızdır, ama doğurganlığı artırıp artırmadıkları belirsizdir.",
+          "Cochrane'in 90 çalışmayı ve 10.303 erkeği kapsayan 2022 tarihli derlemesine göre antioksidanlar canlı doğum oranını artırabilir, ancak bu kanıtın kesinliği çok düşüktür: Yanlılık riski yüksek çalışmalar çıkarıldığında artış görülmemiştir. Derleme mevcut kanıtı sonuçsuz bulur; antioksidanlar hafif mide-bağırsak şikayetlerini artırabilir.",
+          "Kısırlık tedavisine başlayacak 2.370 çiftin katıldığı randomize bir çalışmada (2020) erkeklerin altı ay boyunca her gün folik asit ve çinko alması canlı doğum oranını değiştirmemiştir (plaseboyla yüzde 35, takviyeyle yüzde 34). Sperm değerlerinin çoğu da değişmemiş, sperm DNA hasarı biraz artmış, mide-bağırsak şikayetleri daha sık görülmüştür.",
+          "Varikosele bağlı kısırlığı olan erkeklerde 14 çalışmayı (980 kişi) inceleyen bir derlemede (2021) antioksidanların gebelik oranını artırdığı gösterilememiştir; sperm değerlerine etkisi konusunda sonuçlar çelişkilidir ve çalışmaların çoğunda yöntem sorunları vardır.",
+          "Kısırlığı olan ve ameliyat olmamış varikoselli erkeklerdeki çalışmaları birleştiren bir meta-analizde (2022) antioksidanların sperm yoğunluğunu ve hareketliliğini bir miktar artırdığı bildirilmiştir; yazarlar kanıtın sınırlı olduğunu belirtir.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Cochrane derlemesine göre antioksidanların çoğu ilaçlar gibi denetlenmez. Takviyeler, sperm değerleri bozuk olan bir erkekte üroloji muayenesinin yerini tutmaz; çocuk isteği varsa kadın partnerin yaşı da zaman açısından önemlidir. Ayrıntılar: [varikosel ve kısırlık](/varikosel-ve-kisirlik).",
+      },
+      { type: "h2", text: "Bitkisel kürler ve kremler" },
+      {
+        type: "p",
+        text: "İnternette ve televizyonda varikosel için önerilen bitkisel karışımların, kürlerin ve kremlerin varikoseli geçirdiğini gösteren bir çalışma bulamadık. İngiltere'nin ulusal kılavuzu NICE de tamamlayıcı tedavilerin doğurganlık sorunlarındaki etkinliğinin gerektiği gibi değerlendirilmediğini ve önerilebilmeleri için daha fazla araştırma gerektiğini belirtir.",
+      },
+      {
+        type: "p",
+        text: "Bir ürünün bitkisel olması zararsız olduğu anlamına gelmez: At kestanesi örneğinde olduğu gibi bitkinin bazı kısımları zehirli olabilir ve bitkiler kullandığınız ilaçlarla etkileşebilir. Kremler ve merhemler ise kılavuzların tedavi seçenekleri arasında yer almaz.",
+      },
+      { type: "h2", text: "Hacamat işe yarar mı?" },
+      {
+        type: "p",
+        text: "Varikoselde hacamatın etkisini inceleyen bir çalışma bulamadık. NCCIH'e göre hacamat üzerine yapılan araştırmaların çoğu düşük kalitededir; ağrıyı azaltabileceğine dair kanıt güçlü değildir ve başka durumlarda işe yarayıp yaramadığına karar vermek için yeterli araştırma yoktur.",
+      },
+      {
+        type: "p",
+        text: "Hacamat ciltte kalıcı renk değişikliğine, iz kalmasına, yanığa ve enfeksiyona yol açabilir. Malzeme sterilize edilmeden birden fazla kişide kullanılırsa hepatit B ve C gibi kanla bulaşan hastalıklar geçebilir.",
+      },
+      { type: "h2", text: "Ne zaman tedavi gerekir?" },
+      {
+        type: "p",
+        text: "Şikayeti olmayan, sperm değerleri normal olan ve testis büyüklüğü korunan erkeklerde çoğu zaman izlem yeterlidir. Geçmeyen ağrı, testiste küçülme ya da çocuk isteğiyle birlikte bozuk sperm değerleri varsa tedavi seçenekleri bir üroloji uzmanıyla konuşulur. Ayrıntılar: [varikosel tedavisi](/varikosel-tedavisi), [varikosel ameliyatı](/varikosel-ameliyati), [ergenlerde varikosel](/ergenlerde-varikosel).",
+      },
+    ],
+  },
+  {
     slug: "varikosel-tanisi",
     navTitle: "Tanı",
     title: "Varikosel Tanısı: Muayene, Doppler Ultrason ve Sperm Analizi",
@@ -384,7 +617,7 @@ export const ARTICLES = [
     summary:
       "Ayakta muayene, ıkınma testi, Doppler ultrason, sperm analizi ve ek tetkikler.",
     sources: ["eauSrh", "aua", "medlineplus"],
-    related: ["varikosel-dereceleri", "varikosel-tedavisi", "varikosel-ve-kisirlik"],
+    related: ["varikosel-dereceleri", "varikosel-fitik-hidrosel-farki", "varikosel-tedavisi"],
     blocks: [
       { type: "h2", text: "Fizik muayene" },
       {
@@ -607,6 +840,134 @@ export const ARTICLES = [
     ],
   },
   {
+    slug: "varikosel-fitik-hidrosel-farki",
+    navTitle: "Fıtık ve hidrosel farkı",
+    title: "Varikosel mi, Fıtık mı, Hidrosel mi? Farkları Nelerdir?",
+    description:
+      "Skrotumdaki şişlik varikosel, kasık fıtığı, hidrosel ya da başka bir nedenden olabilir. Farkları, acil işaretler ve kesin ayrımın nasıl yapıldığı.",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    h1: "Varikosel, fıtık ve hidrosel farkı",
+    lead: "Skrotumda şişlik ya da yumru birçok nedenden kaynaklanabilir; en sık karıştırılanlar varikosel, kasık fıtığı ve hidroseldir. Bu şişliklerin çoğu ciddi değildir, ama bazen testis kanseri gibi ciddi bir nedenin işareti olabilir. Aşağıdaki özellikler yalnızca fikir verir: NHS'nin de önerdiği gibi nedeni kendiniz koymaya çalışmayın; kesin ayrım muayene ve ultrasonla yapılır.",
+    summary:
+      "Varikosel, kasık fıtığı, hidrosel, kist ve tümör nasıl ayırt edilir, hangi şişlik acildir?",
+    sources: [
+      "nhsTesticleLumps",
+      "medlineplusScrotalMasses",
+      "medlineplus",
+      "medlineplusHernia",
+      "nhsHernia",
+      "nhsHerniaRepair",
+      "medlineplusHydrocele",
+      "clevelandSpermatocele",
+      "medlineplusTesticleLump",
+      "nhsTesticularCancer",
+      "medlineplusTesticlePain",
+    ],
+    related: ["varikosel-belirtileri", "varikosel-tanisi", "varikosel-agrisi"],
+    blocks: [
+      { type: "h2", text: "Kısa karşılaştırma" },
+      {
+        type: "p",
+        text: "Skrotumdaki şişliklerin en sık nedenlerinin tipik özellikleri aşağıdadır. Bazen iki durum birlikte görülür; örneğin hidrosel kasık fıtığıyla birlikte olabilir.",
+      },
+      {
+        type: "table",
+        headers: ["Durum", "Nedir?", "Tipik özellikleri"],
+        rows: [
+          [
+            "Varikosel",
+            "Testisten kanı taşıyan toplardamarların genişlemesi",
+            "Testisin üstünde, sperm kordonu boyunca yumuşak ve kıvrımlı bir yapı. Çoğunlukla soldadır. Ayakta ve ıkınınca belirginleşir, yatınca ele gelmeyebilir.",
+          ],
+          [
+            "Kasık fıtığı",
+            "Karın içini döşeyen zardan oluşan bir kesenin, karın duvarındaki zayıf bir yerden kasığa doğru çıkması; içinde bağırsak bulunabilir",
+            "Kasıkta şişlik; skrotuma kadar inebilir. Öksürünce ya da ıkınınca büyüyebilir, yatınca küçülebilir. Ayakta durunca, ıkınınca ya da yük kaldırınca rahatsızlık artabilir.",
+          ],
+          [
+            "Hidrosel",
+            "Testisin çevresinde sıvı birikmesi",
+            "Su dolu bir balon gibi düzgün, yuvarlak ve genellikle ağrısız şişlik. Testis sıvının içinde ele gelmeyebilir. Işık tutulunca içi aydınlanır.",
+          ],
+          [
+            "Spermatosel (epididim kisti)",
+            "Testisin üstünde ve arkasında yer alan sperm kanalından (epididim) gelişen, sıvı dolu kist",
+            "Testisin hemen üstünde ya da arkasında, çoğunlukla bezelye büyüklüğünde düzgün bir yumru. Küçükken şikayet yapmaz; büyükse ağırlık hissi ya da künt ağrı yapabilir.",
+          ],
+          [
+            "Testis kanseri",
+            "Testisin kendisinden gelişen tümör",
+            "Testisin içinde yumru ya da şişlik, testiste büyüme, skrotumda ağırlık ya da sertlik. Çoğunlukla ağrısızdır. En sık 15 ile 40 yaş arasında görülür.",
+          ],
+          [
+            "Epididimit ve orşit",
+            "Epididimin ya da testisin iltihabı",
+            "Ağrılı şişlik. Skrotumda kızarıklık, sıcaklık, dokununca hassasiyet ya da ateş varsa hemen doktora başvurulmalıdır.",
+          ],
+          [
+            "Testis torsiyonu",
+            "Testisin kendi etrafında dönmesi ve kan akımının kesilmesi",
+            "Ani ve şiddetli ağrı; bulantı ve kusma olabilir. En sık 10 ile 20 yaş arasında görülür. Acil bir durumdur.",
+          ],
+        ],
+      },
+      { type: "h2", text: "Varikosel mi, fıtık mı?" },
+      {
+        type: "p",
+        text: "İkisi de ayakta durunca ya da ıkınınca belirginleşip yatınca küçülebildiği için evde ayırt etmek zordur. Yerleri farklıdır: Kasık fıtığı kasıkta, bacağın karınla birleştiği yerde görülür ve skrotuma kadar inebilir. Varikosel ise skrotumun içinde, testisin üstünde ve sperm kordonu boyunca hissedilir.",
+      },
+      {
+        type: "p",
+        text: "Muayenede doktor sizden öksürmenizi, eğilmenizi ya da ıkınmanızı isteyebilir; fıtık bu sırada büyüyebilir. Gerekirse ultrason yapılır. Tedavileri de farklıdır: Fıtığı kalıcı olarak düzelten tek tedavi ameliyattır; ancak NHS'ye göre şikayet yapmayan bir kasık fıtığı tedavi gerektirmeyebilir.",
+      },
+      {
+        type: "warn",
+        text: "Ağrılı bir fıtık uzanıp hafifçe bastırınca geri girmiyorsa, ağrılı fıtığa bulantı, kusma ya da ateş eşlik ediyorsa ya da fıtığın üstü kızarıp mor veya koyu renge döndüyse hemen doktora başvurun. MedlinePlus'a göre fıtığın içindeki bağırsak sıkışıp kan akımını kaybedebilir (boğulma) ve bu durumda hemen ameliyat gerekir.",
+      },
+      { type: "h2", text: "Varikosel mi, hidrosel mi?" },
+      {
+        type: "p",
+        text: "Hidrosel testisi saran, su dolu balon gibi düzgün bir şişlik yapar; testis çoğu zaman sıvının içinde ele gelmez. Varikosel ise testisin üstünde, yumuşak ve kıvrımlı bir yapı olarak hissedilir. Doktor skrotuma ışık tutarak sıvı birikmesine bakabilir: Berrak sıvıyla dolu bir hidroselde skrotum aydınlanır.",
+      },
+      {
+        type: "p",
+        text: "MedlinePlus'a göre hidroselin büyüklüğü değişiyorsa neden daha çok kasık fıtığıdır. Hidrosel yenidoğanlarda sıktır ve çoğu doğumdan birkaç ay sonra kendiliğinden geçer; yetişkinlerde ise genellikle kendiliğinden geçmez. Çoğu zaman zararsızdır ve yalnızca rahatsızlık ya da enfeksiyon yaptığında tedavi edilir.",
+      },
+      {
+        type: "p",
+        text: "Hidrosel, varikosel ameliyatından sonra da gelişebilir. Yöntemlere göre oranlar için [yöntemlerin karşılaştırması](/varikosel-ameliyati#yontemlerin-karsilastirmasi) bölümüne bakın.",
+      },
+      { type: "h2", text: "Testisteki her yumru muayene edilmeli" },
+      {
+        type: "p",
+        text: "Skrotumdaki şişliklerin çoğu ciddi değildir. Ancak MedlinePlus'a göre testisin kendisinden kaynaklanan bir kitlenin kanser olma olasılığı daha yüksektir ve ağrısız bir testis yumrusu testis kanserinin ilk işareti olabilir. Testis kanseri erken bulunup tedavi edildiğinde iyileşme oranı yüksektir.",
+      },
+      {
+        type: "p",
+        text: "Testisinizde yeni bir yumru ya da şişlik, büyüme, şekil değişikliği ya da geçmeyen bir sızı fark ederseniz doktora başvurun. MedlinePlus, geçmeyen bir yumru için yeniden doktora gidilmesini önerir. NHS de testislerinizi düzenli olarak kontrol ederek sizin için neyin normal olduğunu bilmenizi önerir; böylece değişiklikleri fark etmek kolaylaşır.",
+      },
+      { type: "h2", text: "Hangi durumda acile gitmeli?" },
+      {
+        type: "warn",
+        text: "Testiste ani ve şiddetli ağrı olursa ya da testis ağrısına bulantı, kusma veya karın ağrısı eşlik ederse beklemeden 112'yi arayın ya da acil servise başvurun. Bu belirtiler testis torsiyonu gibi hemen tedavi edilmesi gereken bir durumun işareti olabilir. NHS, acil servise kendiniz araç kullanarak gitmemenizi önerir.",
+      },
+      {
+        type: "p",
+        text: "Ağrılı ve geri girmeyen bir fıtığın işaretleri için [varikosel mi, fıtık mı?](/varikosel-fitik-hidrosel-farki#varikosel-mi-fitik-mi) bölümüne bakın.",
+      },
+      { type: "h2", text: "Ayrım nasıl yapılır?" },
+      {
+        type: "p",
+        text: "Doktor şişliğe bakar ve elle inceler; gerekirse skrotuma ışık tutar, sizden öksürmenizi ya da ıkınmanızı ister. Şişliğin nedeni çoğu zaman skrotal ultrasonla netleşir. Enfeksiyon düşünülürse idrar tahlili ve idrar kültürü istenebilir.",
+      },
+      {
+        type: "p",
+        text: "Tedavi nedene göre değişir. NHS'ye göre sorun yapmayan ve büyümeyen bir şişlik için tedavi gerekmeyebilir; şişlik ağrılı ya da çok büyükse uzmana yönlendirilebilirsiniz. Varikoselde muayenenin ve Doppler ultrasonun nasıl yapıldığı için [varikosel tanısı](/varikosel-tanisi) ve [varikosel dereceleri](/varikosel-dereceleri) sayfalarına bakın.",
+      },
+    ],
+  },
+  {
     slug: "varikosel-tedavisi",
     navTitle: "Tedavi",
     title: "Varikosel Tedavisi: Nasıl Geçer, Ameliyat Şart mı?",
@@ -648,7 +1009,7 @@ export const ARTICLES = [
       { type: "h2", text: "Ameliyatsız yaklaşım" },
       {
         type: "p",
-        text: "Hafif ağrısı olanlarda önce destekleyici yöntemler denenir: dar kesimli destekleyici iç çamaşırı ya da suspansuar, doktorun önerdiği ağrı kesiciler ve uzun süre ayakta kalmaya ara vermek. Bu yöntemler şikayetleri hafifletir ama genişlemiş damarları düzeltmez. Varikoseli ortadan kaldıran bir ilaç ya da krem yoktur.",
+        text: "Hafif ağrısı olanlarda önce destekleyici yöntemler denenir: dar kesimli destekleyici iç çamaşırı ya da suspansuar, doktorun önerdiği ağrı kesiciler ve uzun süre ayakta kalmaya ara vermek. Bu yöntemler şikayetleri hafifletir ama genişlemiş damarları düzeltmez. Varikoseli ortadan kaldıran bir ilaç ya da krem yoktur. İlaç, takviye ve bitkisel yöntemler üzerine yapılan çalışmalar için [bitkisel tedavi ve ilaçlar](/varikosel-bitkisel-tedavi) sayfasına bakın.",
       },
       { type: "h2", text: "Mikrocerrahi varikoselektomi" },
       {
@@ -1107,7 +1468,7 @@ export const ARTICLES = [
     summary:
       "Neden ergenlikte başlar, nasıl takip edilir, hangi durumlarda tedavi önerilir?",
     sources: ["eauPaed", "medlineplus"],
-    related: ["varikosel-tedavisi", "varikosel-belirtileri", "varikosel-nedir"],
+    related: ["varikosel-tedavisi", "varikosel-ve-spor", "varikosel-belirtileri"],
     blocks: [
       { type: "h2", text: "Neden ergenlikte ortaya çıkar?" },
       {
@@ -1149,7 +1510,7 @@ export const ARTICLES = [
         items: [
           "Kontrol randevularını aksatmayın. Takibin amacı testis büyümesini zamanında değerlendirmektir.",
           "Gençler bu konuyu konuşmaktan çekinebilir. Sakin ve açık bir dil, şikayetlerin zamanında anlatılmasını kolaylaştırır.",
-          "Varikosel çoğu zaman spora engel değildir. Ağrı varsa doktorunuza danışın.",
+          "Varikosel çoğu zaman spora engel değildir. Ağrı varsa doktorunuza danışın. Sporla ilgili çalışmalar için [varikosel ve spor](/varikosel-ve-spor) sayfasına bakın.",
         ],
       },
     ],
@@ -1167,7 +1528,7 @@ export const ARTICLES = [
     summary:
       "Kendiliğinden geçer mi, ameliyat şart mı, spor yapılır mı? Kısa yanıtlar.",
     sources: ["medlineplus", "eauSrh", "aua", "eauPaed"],
-    related: ["varikosel-nedir", "varikosel-tedavisi", "varikosel-ve-kisirlik"],
+    related: ["varikosel-bitkisel-tedavi", "varikosel-ve-spor", "varikosel-tedavisi"],
     blocks: [
       {
         type: "faq",
@@ -1186,11 +1547,11 @@ export const ARTICLES = [
           },
           {
             q: "Varikosel ilaçla ya da bitkisel yöntemlerle geçer mi?",
-            a: "Varikoseli ortadan kaldırdığı kanıtlanmış bir ilaç, krem ya da bitkisel ürün yoktur. Ağrı kesiciler ve destekleyici iç çamaşırı şikayetleri hafifletebilir, ama damar genişlemesini düzeltmez.",
+            a: "Varikoseli ortadan kaldırdığı kanıtlanmış bir ilaç, krem ya da bitkisel ürün yoktur. Ağrı kesiciler ve destekleyici iç çamaşırı şikayetleri hafifletebilir, ama damar genişlemesini düzeltmez. Ayrıntılar: [bitkisel tedavi ve ilaçlar](/varikosel-bitkisel-tedavi).",
           },
           {
             q: "Varikosel ile spor yapılır mı?",
-            a: "Çoğu kişi spor yapabilir. Ağrı artıyorsa destekleyici iç çamaşırı kullanmak ve doktorunuza danışmak önerilir.",
+            a: "Çoğu kişi spor yapabilir. Ağrı artıyorsa destekleyici iç çamaşırı kullanmak ve doktorunuza danışmak önerilir. Ayrıntılar: [varikosel ve spor](/varikosel-ve-spor).",
           },
           {
             q: "Varikosel kanser yapar mı?",

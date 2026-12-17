@@ -17,9 +17,15 @@ npm run preview  # build çıktısını yerelde aç
 
 - `src/content/articles.js` — tüm bilgilendirme sayfalarının metni. Yeni sayfa eklemek
   için diziye bir nesne ekle; rota, sitemap, menü ve ana sayfa kartı otomatik oluşur.
-- `src/site.js` — alan adı, WhatsApp linki, kaynak listesi, güncelleme tarihi.
-- `src/seo.js` — title, description, canonical, Open Graph ve JSON-LD.
-- `scripts/prerender.mjs` — build sonrası HTML, `404.html`, `sitemap.xml`, `robots.txt`.
+  Her sayfanın `published` / `updated` tarihi burada; `updated` yalnızca metin gerçekten
+  değişince ilerletilir (sayfadaki tarih, JSON-LD ve sitemap `lastmod` buradan okunur).
+- `src/site.js` — alan adı, WhatsApp linki, kaynak listesi, site geneli tarih, IndexNow anahtarı.
+- `src/seo.js` — title, description, canonical, Open Graph ve JSON-LD (MedicalCondition kimliği:
+  ICD-10 I86.1, MeSH D014646, Wikidata Q549229).
+- `scripts/prerender.mjs` — build sonrası HTML, `404.html`, `sitemap.xml`, `robots.txt`,
+  IndexNow anahtar dosyası; uzun title / description için uyarı.
+- `scripts/indexnow.mjs` — yayından sonra URL'leri IndexNow'a (Bing, Yandex) bildirir.
+- `vercel.json` — alan adının önceki sitesinden kalan adresler için 308 yönlendirmeleri.
 - `src/components/Hero.jsx` — 21st.dev "Coming Soon 2" (Hirael, MIT) tasarımından uyarlandı.
 
 ## Vercel
@@ -36,5 +42,21 @@ DNS kayıtlarını alan adı firmasında gir.
 3. Sol menü "Site haritaları" → `sitemap.xml` gönder.
 4. "URL denetimi" → ana sayfa ve birkaç rehber sayfası için "Dizine eklenmeyi iste".
 
-İçerik değişince `src/site.js` içindeki `updatedISO` ve `updatedText` değerlerini
-güncelle; sitemap tarihi buradan okunur.
+Bir rehber sayfasının metni değişince o sayfanın `updated` tarihini ilerlet; ana sayfa
+değişince `src/site.js` içindeki `SITE_UPDATED_ISO` değerini.
+
+Ana adres `https://varikosel.net` (www'siz). Vercel → Settings → Domains'te
+`www.varikosel.net`, `varikosel.net`'e 308 ile yönlenmeli; tersi canonical ile çelişir ve
+Search Console'da "Yönlendirmeli sayfa" hatası üretir.
+
+## Bing ve Yandex (IndexNow)
+
+Yayın bittikten sonra:
+
+```bash
+npm run indexnow             # canlı sitemap.xml'deki tüm URL'ler
+npm run indexnow -- --dry-run
+```
+
+Betik önce `https://varikosel.net/<anahtar>.txt` dosyasının yönlendirmesiz açıldığını
+kontrol eder; ana adres yönleniyorsa göndermez.

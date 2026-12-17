@@ -1,9 +1,38 @@
+const TR_MONTHS = [
+  "Ocak",
+  "Şubat",
+  "Mart",
+  "Nisan",
+  "Mayıs",
+  "Haziran",
+  "Temmuz",
+  "Ağustos",
+  "Eylül",
+  "Ekim",
+  "Kasım",
+  "Aralık",
+];
+
+// "2026-11-07" -> "7 Kasım 2026". Intl yerine sabit tablo: sunucuda üretilen
+// HTML ile tarayıcıdaki hydration çıktısı her ortamda aynı kalır.
+export function formatTrDate(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return `${d} ${TR_MONTHS[m - 1]} ${y}`;
+}
+
+const SITE_UPDATED_ISO = "2026-11-07";
+
 export const SITE = {
   domain: "varikosel.net",
   url: "https://varikosel.net",
   name: "varikosel.net",
-  updatedISO: "2026-11-07",
-  updatedText: "7 Kasım 2026",
+  // Site geneli tarih (ana sayfa, footer). Rehber sayfalarının yayın ve
+  // güncelleme tarihleri src/content/articles.js içinde sayfa başına tutulur.
+  updatedISO: SITE_UPDATED_ISO,
+  updatedText: formatTrDate(SITE_UPDATED_ISO),
+  // IndexNow anahtarı (Bing, Yandex ve diğer IndexNow motorları). Gizli değildir:
+  // build sırasında dist/<anahtar>.txt olarak yayınlanır; scripts/indexnow.mjs kullanır.
+  indexNowKey: "52aee0fe1ca76d72f666e34ec23e8c5f",
   // Satılık alan adları (sitede birlikte gösterilir)
   domainsForSale: ["varikosel.net", "varikosel.tr"],
   whatsappHandle: "@heryerdeyim",

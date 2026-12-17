@@ -1,13 +1,27 @@
 // Bilgilendirme içerikleri. Kaynaklar: src/site.js SOURCES.
 // Blok tipleri: h2, p, ul, note, warn, table, faq
+//
+// published / updated: sayfanın yayın ve son içerik güncellemesi (YYYY-AA-GG).
+// "updated" yalnızca metin gerçekten değiştiğinde ilerletilir; sayfada, JSON-LD
+// dateModified alanında ve sitemap lastmod değerinde kullanılır.
+// condition (isteğe bağlı): sayfada GÖRÜNEN bilgilerin yapısal veri karşılığı
+// (MedicalCondition). Sayfada yazmayan bir bilgi buraya eklenmez.
+// title en fazla 60, description en fazla 155 karakter (build uyarı verir).
 
 export const ARTICLES = [
   {
     slug: "varikosel-nedir",
     navTitle: "Varikosel nedir?",
-    title: "Varikosel Nedir? Testis Damarlarındaki Genişleme",
+    title: "Varikosel Nedir? Ne Demek, Tehlikeli mi?",
     description:
-      "Varikosel, testisleri saran toplardamarların genişlemesidir. Ne kadar yaygın olduğunu, neden çoğunlukla sol tarafta görüldüğünü ve ne zaman önem taşıdığını öğrenin.",
+      "Varikosel, testisleri saran toplardamarların genişlemesidir ve erkeklerin yaklaşık %15'inde görülür. Neden çoğunlukla solda olur, ne zaman tehlikelidir?",
+    published: "2026-11-07",
+    updated: "2026-11-07",
+    condition: {
+      associatedAnatomy: "Pampiniform pleksus",
+      possibleComplication:
+        "Testiste küçülme, sperm değerlerinde bozulma ve çocuk sahibi olmada güçlük",
+    },
     h1: "Varikosel nedir?",
     lead: "Varikosel, skrotumun (testis torbası) içindeki toplardamarların genişleyip kıvrımlı hale gelmesidir. Bacaklardaki varislere benzer ve erkeklerde sık görülür.",
     summary:
@@ -65,9 +79,19 @@ export const ARTICLES = [
   {
     slug: "varikosel-belirtileri",
     navTitle: "Belirtiler",
-    title: "Varikosel Belirtileri: Ağrı, Şişlik ve Diğer İşaretler",
+    title: "Varikosel Belirtileri: Nasıl Anlaşılır, Ağrısı Nasıldır?",
     description:
-      "Varikosel çoğu zaman belirti vermez. Testiste ağırlık hissi, künt ağrı, elle hissedilen kıvrımlı damarlar ve testiste küçülme gibi işaretleri ve ne zaman doktora gitmeniz gerektiğini öğrenin.",
+      "Varikosel çoğu zaman belirti vermez. Ağırlık hissi, künt ağrı, kıvrımlı damarlar ve testiste küçülme: nasıl anlaşılır, ne zaman doktora gidilir?",
+    published: "2026-11-07",
+    updated: "2026-11-07",
+    condition: {
+      signOrSymptom: [
+        "Skrotumda dolgunluk ya da ağırlık hissi",
+        "Künt, sızlayan testis ağrısı",
+        "Elle hissedilen kıvrımlı damarlar",
+        "Testiste küçülme",
+      ],
+    },
     h1: "Varikosel belirtileri",
     lead: "Birçok erkekte varikosel hiçbir belirti vermez. Çoğu zaman rutin bir muayenede ya da çocuk sahibi olamama nedeniyle yapılan araştırmada fark edilir.",
     summary:
@@ -128,7 +152,12 @@ export const ARTICLES = [
     navTitle: "Nedenleri",
     title: "Varikosel Neden Olur? Nedenleri ve Risk Faktörleri",
     description:
-      "Varikosel, testis toplardamarlarındaki kapakçıkların yetersiz kalmasıyla oluşur. Sol tarafın neden daha sık etkilendiğini, risk faktörlerini ve yaygın yanlış inanışları öğrenin.",
+      "Varikosel, testis damarlarındaki kapakçıklar yetersiz kalınca oluşur. Neden çoğunlukla solda görüldüğü, risk faktörleri ve yaygın yanlış inanışlar.",
+    published: "2026-11-07",
+    updated: "2026-11-07",
+    condition: {
+      riskFactor: ["Ergenlik", "Ailede varikosel öyküsü"],
+    },
     h1: "Varikosel neden olur?",
     lead: "Varikoselin tek bir kesin nedeni yoktur. Temel sorun, testis toplardamarlarındaki kanın kalbe doğru düzgün akamamasıdır.",
     summary:
@@ -181,7 +210,16 @@ export const ARTICLES = [
     navTitle: "Tanı ve dereceler",
     title: "Varikosel Tanısı ve Dereceleri: Muayene ve Doppler Ultrason",
     description:
-      "Varikosel nasıl teşhis edilir? Ayakta muayene, Valsalva manevrası, 1-3. derece varikosel, subklinik varikosel, renkli Doppler ultrason ve sperm analizi hakkında bilgi.",
+      "Varikosel nasıl teşhis edilir? Ayakta muayene, ıkınma testi, 1-3. derece ve subklinik varikosel, renkli Doppler ultrason ve sperm analizi.",
+    published: "2026-11-07",
+    updated: "2026-11-07",
+    condition: {
+      typicalTest: [
+        "Ayakta fizik muayene ve Valsalva manevrası",
+        "Renkli Doppler ultrason",
+        "Sperm analizi",
+      ],
+    },
     h1: "Varikosel nasıl teşhis edilir?",
     lead: "Varikosel tanısı çoğunlukla bir üroloji uzmanının muayenesiyle konur. Gerekirse renkli Doppler ultrason ile doğrulanır.",
     summary:
@@ -244,9 +282,18 @@ export const ARTICLES = [
   {
     slug: "varikosel-tedavisi",
     navTitle: "Tedavi",
-    title: "Varikosel Tedavisi: Ameliyat, Embolizasyon ve İzlem",
+    title: "Varikosel Tedavisi: Nasıl Geçer, Ameliyat Şart mı?",
     description:
-      "Her varikosel tedavi gerektirmez. Mikrocerrahi varikoselektomi, laparoskopik cerrahi ve embolizasyon yöntemlerini, kimlere tedavi önerildiğini ve olası riskleri öğrenin.",
+      "Her varikosel tedavi gerektirmez. Kimlere önerilir, mikrocerrahi, laparoskopi ve embolizasyon nasıl farklıdır, riskleri nelerdir?",
+    published: "2026-11-07",
+    updated: "2026-11-07",
+    condition: {
+      possibleTreatment: [
+        "Mikrocerrahi varikoselektomi",
+        "Laparoskopik varikoselektomi",
+        "Perkütan embolizasyon",
+      ],
+    },
     h1: "Varikosel tedavisi",
     lead: "Her varikosel tedavi gerektirmez. Şikayeti olmayan, sperm değerleri normal olan ve testis büyüklüğü korunan erkeklerde genellikle izlem yeterlidir.",
     summary:
@@ -340,9 +387,11 @@ export const ARTICLES = [
   {
     slug: "varikosel-ameliyati-sonrasi",
     navTitle: "Ameliyat sonrası",
-    title: "Varikosel Ameliyatı Sonrası İyileşme: Nelere Dikkat Edilmeli?",
+    title: "Varikosel Ameliyatı Sonrası: İyileşme, Spor ve Kontroller",
     description:
-      "Varikosel ameliyatı ya da embolizasyon sonrası ilk günler, işe ve spora dönüş, hangi belirtilerde doktora başvurulacağı ve kontrol sperm analizi hakkında genel bilgiler.",
+      "Varikosel ameliyatı sonrası ilk günler, işe ve spora dönüş, hangi belirtilerde doktora başvurulacağı ve kontrol sperm analizinin zamanı.",
+    published: "2026-11-07",
+    updated: "2026-11-07",
     h1: "Varikosel ameliyatı sonrası iyileşme",
     lead: "Varikosel ameliyatı ve embolizasyon çoğunlukla günübirlik yapılır ve iyileşme genellikle hızlıdır. Aşağıdakiler genel bilgidir. Ameliyatı yapan ekibin size özel önerileri her zaman önceliklidir.",
     summary:
@@ -395,9 +444,14 @@ export const ARTICLES = [
   {
     slug: "varikosel-ve-kisirlik",
     navTitle: "Varikosel ve kısırlık",
-    title: "Varikosel ve Kısırlık: Sperm Değerlerini Nasıl Etkiler?",
+    title: "Varikosel Kısırlık Yapar mı? Sperm ve Gebeliğe Etkisi",
     description:
-      "Varikosel, erkek kısırlığının tedavi edilebilir nedenlerinden biridir. Sperm üretimini nasıl etkilediğini, kimlere tedavi önerildiğini ve tedaviden ne beklenebileceğini öğrenin.",
+      "Varikosel her erkekte kısırlık yapmaz, ama sperm sayısını ve hareketini düşürebilir. Kılavuzlara göre kimlere tedavi önerilir, sonrası ne beklenir?",
+    published: "2026-11-07",
+    updated: "2026-11-07",
+    condition: {
+      possibleComplication: "Sperm değerlerinde bozulma ve erkek kısırlığı",
+    },
     h1: "Varikosel ve kısırlık",
     lead: "Varikosel, erkek kaynaklı kısırlığın tedavi edilebilir nedenlerinden biridir. Ancak varikoseli olan her erkekte kısırlık görülmez.",
     summary:
@@ -449,7 +503,9 @@ export const ARTICLES = [
     navTitle: "Ergenlerde varikosel",
     title: "Ergenlerde Varikosel: Takip ve Ne Zaman Tedavi Gerekir?",
     description:
-      "Varikosel çoğunlukla ergenlikte ortaya çıkar. Ergenlerde varikoselin nasıl takip edildiğini, hangi durumlarda tedavi önerildiğini ve ailelerin nelere dikkat etmesi gerektiğini öğrenin.",
+      "Varikosel çoğunlukla ergenlikte başlar. Gençlerde nasıl takip edilir, hangi durumda tedavi önerilir, aileler nelere dikkat etmeli?",
+    published: "2026-11-07",
+    updated: "2026-11-07",
     h1: "Ergenlerde ve gençlerde varikosel",
     lead: "Varikosel çoğunlukla ergenlikte ortaya çıkar. Ergenlerdeki varikosellerin büyük kısmı tedavi gerektirmez ve düzenli kontrol çoğu zaman yeterlidir.",
     summary:
@@ -507,7 +563,9 @@ export const ARTICLES = [
     navTitle: "Sık sorulan sorular",
     title: "Varikosel Hakkında Sık Sorulan Sorular",
     description:
-      "Varikosel kendiliğinden geçer mi, kısırlık yapar mı, ameliyat şart mı, spor yapılır mı? Varikosel hakkında en sık sorulan soruların kısa ve kaynaklı yanıtları.",
+      "Varikosel kendiliğinden geçer mi, kısırlık yapar mı, ameliyat şart mı, spor yapılır mı? En sık sorulan soruların kısa ve kaynaklı yanıtları.",
+    published: "2026-11-07",
+    updated: "2026-11-07",
     h1: "Varikosel hakkında sık sorulan sorular",
     lead: "Varikosel hakkında en sık sorulan soruların kısa yanıtları. Ayrıntılar için ilgili rehber sayfalarına göz atabilirsiniz.",
     summary:

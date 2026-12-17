@@ -5,6 +5,22 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/tanı", "destination": "/varikosel-tanisi", "permanent": true },
+    { "source": "/tan%C4%B1", "destination": "/varikosel-tanisi", "permanent": true },
+    { "source": "/tedavi-1", "destination": "/varikosel-tedavisi", "permanent": true },
+    { "source": "/sık-sorulan-sorular", "destination": "/sik-sorulan-sorular", "permanent": true },
+    { "source": "/s%C4%B1k-sorulan-sorular", "destination": "/sik-sorulan-sorular", "permanent": true },
+    { "source": "/post/varikosel-ve-erkek-kısırlığı", "destination": "/varikosel-ve-kisirlik", "permanent": true },
+    { "source": "/post/varikosel-ve-erkek-k%C4%B1s%C4%B1rl%C4%B1%C4%9F%C4%B1", "destination": "/varikosel-ve-kisirlik", "permanent": true },
+    { "source": "/post/varikosel-ve-spor", "destination": "/sik-sorulan-sorular", "permanent": true },
+    { "source": "/post/:slug*", "destination": "/", "permanent": true },
+    { "source": "/blog/:path*", "destination": "/", "permanent": true },
+    { "source": "/i-letişim", "destination": "/", "permanent": true },
+    { "source": "/i-leti%C5%9Fim", "destination": "/", "permanent": true },
+    { "source": "/iletisim", "destination": "/", "permanent": true },
+    { "source": "/testis-agrisi-ile-doktora-gittim-sonuc-varikosel", "destination": "/varikosel-belirtileri", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

@@ -1,7 +1,7 @@
 import ArticleBody from "../components/ArticleBody.jsx";
 import SaleCta from "../components/SaleCta.jsx";
 import { ARTICLES } from "../content/articles.js";
-import { SITE, SOURCES, slugify } from "../site.js";
+import { SOURCES, formatTrDate, slugify } from "../site.js";
 
 function readingMinutes(article) {
   const text = article.blocks
@@ -47,7 +47,7 @@ export default function Article({ article }) {
           </p>
           <p className="mt-4 text-xs text-muted-foreground">
             Son güncelleme:{" "}
-            <time dateTime={SITE.updatedISO}>{SITE.updatedText}</time> · Okuma
+            <time dateTime={article.updated}>{formatTrDate(article.updated)}</time> · Okuma
             süresi yaklaşık {readingMinutes(article)} dakika
           </p>
         </header>

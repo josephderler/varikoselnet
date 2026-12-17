@@ -20,7 +20,7 @@ export function formatTrDate(iso) {
   return `${d} ${TR_MONTHS[m - 1]} ${y}`;
 }
 
-const SITE_UPDATED_ISO = "2026-11-07";
+const SITE_UPDATED_ISO = "2026-12-17";
 
 export const SITE = {
   domain: "varikosel.net",
@@ -41,6 +41,12 @@ export const SITE = {
     encodeURIComponent(
       "Merhaba, varikosel.net / varikosel.tr alan adları için teklif vermek istiyorum.",
     ),
+  // Hata bildirimi (Yayın ilkeleri sayfası) ayrı bir WhatsApp hesabına gider;
+  // satış teklifleri yukarıdaki whatsappHandle hesabında kalır.
+  whatsappReportHandle: "@yuuussuuff",
+  whatsappReportUrl:
+    "https://wa.me/@yuuussuuff?text=" +
+    encodeURIComponent("Merhaba, varikosel.net'te bir hata bildirmek istiyorum: "),
 };
 
 export const SOURCES = {

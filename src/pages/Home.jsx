@@ -1,84 +1,208 @@
-import Hero from "../components/Hero.jsx";
+import Sparkles from "../components/Sparkles.jsx";
 import SaleCta from "../components/SaleCta.jsx";
 import { ARTICLES } from "../content/articles.js";
+import { POLICY_PAGE } from "../content/pages.js";
+import { SOURCES } from "../site.js";
 
-const REASONS = [
+// Rehber öncelikli ana sayfa. Alan adı satışı /satilik sayfasında; burada
+// yalnızca sayfa sonunda kısa bir kutu olarak yer alır.
+const GROUPS = [
   {
-    title: "Tam eşleşen isim",
-    text: "Varikosel, hastalığın Türkçedeki adının kendisidir. Hastalar ve aileleri bilgi ararken bu kelimeyi yazar.",
+    title: "Temel bilgiler",
+    slugs: ["varikosel-nedir", "varikosel-belirtileri", "varikosel-nedenleri"],
   },
   {
-    title: "İki uzantı: .net ve .tr",
-    text: "Tek kelime, yazımı kolay. Yaygın .net uzantısının yanında Türkiye'ye özel .tr uzantısı da satışta.",
+    title: "Tanı ve tedavi",
+    slugs: ["varikosel-tanisi", "varikosel-tedavisi", "varikosel-ameliyati-sonrasi"],
   },
   {
-    title: "Kimler için uygun?",
-    text: "Üroloji ve androloji klinikleri, girişimsel radyoloji merkezleri, hastaneler ve sağlık içerik yayıncıları.",
+    title: "Özel durumlar",
+    slugs: ["varikosel-ve-kisirlik", "ergenlerde-varikosel", "sik-sorulan-sorular"],
   },
 ];
 
+// Arama önerilerinde en sık geçen sorular; her biri yanıtın bulunduğu bölüme gider.
+const QUESTIONS = [
+  {
+    q: "Varikosel kendiliğinden geçer mi?",
+    href: "/sik-sorulan-sorular#varikosel-kendiliginden-gecer-mi",
+  },
+  {
+    q: "Varikosel kısırlık yapar mı?",
+    href: "/varikosel-ve-kisirlik#her-varikosel-kisirlik-yapar-mi",
+  },
+  { q: "Varikosel kaç derecedir?", href: "/varikosel-tanisi#varikosel-dereceleri" },
+  {
+    q: "Varikosel ameliyatı şart mı?",
+    href: "/sik-sorulan-sorular#varikosel-ameliyati-sart-mi",
+  },
+  {
+    q: "Ameliyattan sonra ne zaman işe ve spora dönülür?",
+    href: "/varikosel-ameliyati-sonrasi#gunluk-hayata-donus",
+  },
+  {
+    q: "Varikosel ağrısı nasıl bir ağrıdır?",
+    href: "/varikosel-belirtileri#varikosel-agrisi-nasil-bir-agridir",
+  },
+];
+
+const SHORT_ANSWER_SOURCES = ["eauSrh", "medlineplus"];
+
 export default function Home() {
+  const bySlug = Object.fromEntries(ARTICLES.map((a) => [a.slug, a]));
+
   return (
     <main>
-      <Hero />
+      <section className="relative isolate overflow-hidden pt-32">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[560px] [mask-image:radial-gradient(60%_60%_at_50%_0%,black,transparent)]"
+        >
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,color-mix(in_oklch,var(--color-primary)_40%,transparent),transparent_70%)] opacity-40" />
+          <Sparkles density={3} size={1.3} />
+        </div>
 
-      <section aria-labelledby="neden" className="mx-auto max-w-6xl px-5 pt-8">
-        <h2 id="neden" className="font-serif text-3xl font-medium tracking-tight text-foreground md:text-4xl">
-          Neden varikosel.net ve varikosel.tr?
-        </h2>
-        <ul className="mt-8 grid gap-4 md:grid-cols-3">
-          {REASONS.map((r) => (
-            <li key={r.title} className="rounded-2xl border border-border bg-card/60 p-6">
-              <h3 className="font-medium text-foreground">{r.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{r.text}</p>
-            </li>
-          ))}
-        </ul>
+        <div className="anim-fade-up mx-auto max-w-6xl px-5">
+          <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-primary">
+            Kaynaklı Türkçe rehber
+          </p>
+          <h1 className="mt-3 max-w-3xl font-serif text-5xl font-medium leading-[1.05] tracking-tight text-foreground sm:text-6xl">
+            Varikosel rehberi
+          </h1>
+          <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
+            Belirtiler, dereceler, Doppler ultrason, ameliyat ve embolizasyon,
+            kısırlık ve ameliyat sonrası: uluslararası üroloji kılavuzlarına dayanan
+            sade bilgiler.
+          </p>
+
+          <div className="mt-8 max-w-3xl rounded-2xl border border-primary/30 bg-card/70 p-6 backdrop-blur-sm">
+            <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-primary">
+              Kısa yanıt
+            </p>
+            <p className="mt-3 text-lg leading-relaxed text-foreground">
+              Varikosel, testisleri saran toplardamarların genişlemesidir ve
+              erkeklerin yaklaşık yüzde 15'inde görülür. Çoğu zaman zararsızdır ve
+              tedavi gerektirmez. Ağrı, testiste küçülme ya da sperm değerlerinde
+              bozulma varsa tedavi seçenekleri bir üroloji uzmanıyla değerlendirilir.
+            </p>
+            <p className="mt-3 text-xs text-muted-foreground">
+              Kaynak:{" "}
+              {SHORT_ANSWER_SOURCES.map((k, i) => (
+                <span key={k}>
+                  {i > 0 ? " · " : null}
+                  <a
+                    href={SOURCES[k].url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline-offset-4 hover:text-foreground hover:underline"
+                  >
+                    {SOURCES[k].label}
+                  </a>
+                </span>
+              ))}
+            </p>
+          </div>
+
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+            <a
+              href="/varikosel-nedir"
+              className="rounded-full bg-primary px-6 py-3 text-center text-sm font-semibold text-primary-foreground transition hover:opacity-90"
+            >
+              Rehbere başla
+            </a>
+            <a
+              href="/sik-sorulan-sorular"
+              className="rounded-full border border-border px-6 py-3 text-center text-sm font-medium text-foreground transition hover:bg-card"
+            >
+              Sık sorulan sorular
+            </a>
+          </div>
+        </div>
       </section>
 
-      <section aria-labelledby="rehber" className="mx-auto max-w-6xl px-5 pt-24">
-        <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-primary">
-          Bilgilendirme
-        </p>
-        <h2 id="rehber" className="mt-2 scroll-mt-24 font-serif text-3xl font-medium tracking-tight text-foreground md:text-4xl">
-          Varikosel rehberi
+      <section aria-labelledby="rehber" className="mx-auto max-w-6xl px-5 pt-20">
+        <h2 id="rehber" className="scroll-mt-24 font-serif text-3xl font-medium tracking-tight text-foreground md:text-4xl">
+          Rehberdeki konular
         </h2>
-        <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
-          Varikosel, testisleri saran toplardamarların genişlemesidir ve erkeklerin
-          yaklaşık yüzde 15'inde görülür. Çoğu zaman zararsızdır. Bazı erkeklerde ise
-          ağrıya, testiste küçülmeye ya da sperm değerlerinde bozulmaya yol açabilir.
-          Aşağıdaki sayfalarda varikoselin ne olduğunu, belirtilerini, tanı ve tedavi
-          seçeneklerini uluslararası üroloji kılavuzlarına dayanarak sade bir dille
-          anlatıyoruz.
-        </p>
-        <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {ARTICLES.map((a) => (
-            <li key={a.slug}>
+        {GROUPS.map((g) => (
+          <div key={g.title} className="mt-10">
+            <h3 className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
+              {g.title}
+            </h3>
+            <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {g.slugs
+                .map((s) => bySlug[s])
+                .filter(Boolean)
+                .map((a) => (
+                  <li key={a.slug}>
+                    <a
+                      href={`/${a.slug}`}
+                      className="group block h-full rounded-2xl border border-border bg-card/60 p-6 transition hover:border-primary/50"
+                    >
+                      <span className="block font-serif text-xl font-medium text-foreground">
+                        {a.navTitle}
+                      </span>
+                      <span className="mt-2 block text-sm leading-relaxed text-muted-foreground">
+                        {a.summary}
+                      </span>
+                      <span className="mt-4 inline-block text-sm text-primary">
+                        Oku <span aria-hidden="true">→</span>
+                      </span>
+                    </a>
+                  </li>
+                ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+
+      <section aria-labelledby="sorular" className="mx-auto max-w-6xl px-5 pt-20">
+        <h2 id="sorular" className="font-serif text-3xl font-medium tracking-tight text-foreground md:text-4xl">
+          En çok sorulanlar
+        </h2>
+        <ul className="mt-8 grid gap-3 md:grid-cols-2">
+          {QUESTIONS.map((x) => (
+            <li key={x.href}>
               <a
-                href={`/${a.slug}`}
-                className="group block h-full rounded-2xl border border-border bg-card/60 p-6 transition hover:border-primary/50"
+                href={x.href}
+                className="flex h-full items-center justify-between gap-4 rounded-xl border border-border bg-card/60 px-5 py-4 text-foreground transition hover:border-primary/50"
               >
-                <h3 className="font-serif text-xl font-medium text-foreground">
-                  {a.navTitle}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  {a.summary}
-                </p>
-                <span className="mt-4 inline-block text-sm text-primary">
-                  Oku <span aria-hidden="true">→</span>
+                <span>{x.q}</span>
+                <span aria-hidden="true" className="text-primary">
+                  →
                 </span>
               </a>
             </li>
           ))}
         </ul>
+      </section>
+
+      <section aria-labelledby="nasil" className="mx-auto max-w-6xl px-5 pt-20">
+        <div className="rounded-2xl border border-border bg-card/60 p-6 md:p-8">
+          <h2 id="nasil" className="font-serif text-2xl font-medium text-foreground">
+            Bu rehber nasıl hazırlanıyor?
+          </h2>
+          <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+            Bu sayfalar bir hastane, klinik ya da hekim tarafından yazılmamıştır.
+            Avrupa ve Amerikan üroloji derneklerinin kılavuzlarıyla ABD Ulusal Tıp
+            Kütüphanesi'nin hasta bilgilendirme metinlerinin sade bir Türkçe
+            özetidir. Her sayfanın sonunda kullanılan kaynaklar listelenir.
+          </p>
+          <a
+            href={POLICY_PAGE.path}
+            className="mt-4 inline-block text-sm text-primary underline-offset-4 hover:underline"
+          >
+            Yayın ilkelerini oku <span aria-hidden="true">→</span>
+          </a>
+        </div>
         <p className="mt-6 text-xs text-muted-foreground">
           Bu bilgiler genel bilgilendirme amaçlıdır ve tıbbi tanı ya da tedavinin
           yerine geçmez.
         </p>
       </section>
 
-      <div className="mx-auto max-w-6xl px-5 pt-24">
-        <SaleCta />
+      <div className="mx-auto max-w-6xl px-5 pt-20">
+        <SaleCta compact showDetails />
       </div>
     </main>
   );

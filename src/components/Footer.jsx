@@ -10,8 +10,11 @@ export default function Footer() {
             varikosel<span className="text-primary">.net</span>
           </a>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-            varikosel.net ve varikosel.tr alan adları satılıktır. Teklif için
-            WhatsApp:{" "}
+            varikosel.net ve varikosel.tr alan adları{" "}
+            <a href="/satilik" className="text-primary underline-offset-4 hover:underline">
+              satılıktır
+            </a>
+            . Teklif için WhatsApp:{" "}
             <a
               href={SITE.whatsappUrl}
               target="_blank"
@@ -41,6 +44,12 @@ export default function Footer() {
             tedavinin yerine geçmez. Bu site bir sağlık kuruluşu değildir.
             Şikayetleriniz için bir üroloji uzmanına başvurun.
           </p>
+          <a
+            href="/yayin-ilkeleri"
+            className="mt-3 inline-block text-sm text-primary underline-offset-4 hover:underline"
+          >
+            Yayın ilkeleri
+          </a>
         </div>
       </div>
       <div className="border-t border-border/60">

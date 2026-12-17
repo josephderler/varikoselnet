@@ -80,7 +80,11 @@ export default function Article({ article }) {
           Bu sayfa genel bilgilendirme amaçlıdır ve tıbbi tanı ya da tedavinin
           yerine geçmez. İçerik, aşağıdaki kaynaklardaki genel bilgilerin sade bir
           özetidir ve kişiye özel bir hekim değerlendirmesi değildir. Şikayetleriniz
-          için bir üroloji uzmanına başvurun.
+          için bir üroloji uzmanına başvurun. İçeriğin nasıl hazırlandığını{" "}
+          <a href="/yayin-ilkeleri" className="text-primary underline-offset-4 hover:underline">
+            yayın ilkelerinde
+          </a>{" "}
+          anlatıyoruz.
         </aside>
 
         <section aria-labelledby="kaynaklar" className="mt-8">

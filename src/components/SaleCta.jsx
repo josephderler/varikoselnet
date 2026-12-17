@@ -1,6 +1,7 @@
 import { SITE } from "../site.js";
 
-export default function SaleCta({ compact = false }) {
+// showDetails: satış sayfasına (/satilik) giden "Ayrıntılar" bağlantısını da gösterir.
+export default function SaleCta({ compact = false, showDetails = false }) {
   return (
     <section
       aria-labelledby="satilik-baslik"
@@ -26,14 +27,24 @@ export default function SaleCta({ compact = false }) {
             {SITE.whatsappHandle} hesabına iletin.
           </p>
         </div>
-        <a
-          href={SITE.whatsappUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="shrink-0 self-start rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition hover:opacity-90 md:self-auto"
-        >
-          WhatsApp ile teklif ver
-        </a>
+        <div className="flex shrink-0 flex-col gap-3 self-start sm:flex-row sm:items-center md:self-auto">
+          {showDetails ? (
+            <a
+              href="/satilik"
+              className="rounded-full border border-border px-6 py-3 text-center text-sm font-medium text-foreground transition hover:bg-background/60"
+            >
+              Ayrıntılar
+            </a>
+          ) : null}
+          <a
+            href={SITE.whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full bg-primary px-6 py-3 text-center text-sm font-semibold text-primary-foreground transition hover:opacity-90"
+          >
+            WhatsApp ile teklif ver
+          </a>
+        </div>
       </div>
     </section>
   );

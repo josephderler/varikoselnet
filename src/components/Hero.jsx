@@ -66,7 +66,7 @@ export default function Hero() {
             WhatsApp ile teklif ver
           </a>
           <a
-            href="#rehber"
+            href="/"
             className="rounded-full border border-border px-6 py-3 text-sm font-medium text-foreground transition hover:bg-card"
           >
             Varikosel rehberini oku

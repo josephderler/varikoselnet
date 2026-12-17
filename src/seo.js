@@ -1,19 +1,26 @@
 import { ARTICLES, findArticle } from "./content/articles.js";
+import { POLICY_PAGE, STATIC_PAGES, findStaticPage } from "./content/pages.js";
 import { SITE } from "./site.js";
 
 export const NOT_FOUND_PATH = "/404";
-export const ROUTES = ["/", ...ARTICLES.map((a) => `/${a.slug}`)];
+export const ROUTES = [
+  "/",
+  ...ARTICLES.map((a) => `/${a.slug}`),
+  ...STATIC_PAGES.map((p) => p.path),
+];
 
 // sitemap.xml: her rota ve son içerik güncellemesi (lastmod)
 export const SITEMAP = [
   { path: "/", lastmod: SITE.updatedISO },
   ...ARTICLES.map((a) => ({ path: `/${a.slug}`, lastmod: a.updated })),
+  ...STATIC_PAGES.map((p) => ({ path: p.path, lastmod: p.updated })),
 ];
 
 const HOME = {
-  title: "varikosel.net ve varikosel.tr satılık · Varikosel bilgi rehberi",
+  title: "Varikosel Rehberi: Belirtiler, Tanı, Tedavi ve Kısırlık",
   description:
-    "varikosel.net ve varikosel.tr alan adları satılıktır, teklifinizi WhatsApp ile iletin. Varikosel nedir, belirtileri, tanısı ve tedavisi hakkında kaynaklı, sade bilgilendirme.",
+    "Varikosel nedir, belirtileri nelerdir, nasıl teşhis ve tedavi edilir? Uluslararası üroloji kılavuzlarına dayanan sade ve kaynaklı Türkçe rehber.",
+  published: "2026-11-07",
 };
 
 function esc(s) {
@@ -30,12 +37,14 @@ function jsonLd(obj) {
 
 const ORGANIZATION_ID = `${SITE.url}/#organization`;
 const WEBSITE_ID = `${SITE.url}/#website`;
+const POLICY_URL = `${SITE.url}${POLICY_PAGE.path}`;
 
 const ORGANIZATION = {
   "@type": "Organization",
   "@id": ORGANIZATION_ID,
   name: SITE.name,
   url: `${SITE.url}/`,
+  publishingPrinciples: POLICY_URL,
 };
 
 const WEBSITE = {
@@ -85,6 +94,16 @@ function conditionFor(article) {
   return node;
 }
 
+function breadcrumb(name, url) {
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Ana sayfa", item: `${SITE.url}/` },
+      { "@type": "ListItem", position: 2, name, item: url },
+    ],
+  };
+}
+
 export function buildHead(path) {
   if (path === NOT_FOUND_PATH) {
     return [
@@ -93,12 +112,19 @@ export function buildHead(path) {
     ].join("\n    ");
   }
 
-  const article = path === "/" ? null : findArticle(path.slice(1));
-  // Site adı arama sonucunda başlığın üstünde ayrıca görünür; rehber
-  // başlıklarına " · varikosel.net" eklenmez (kesilmeyi önler).
-  const title = article ? article.title : HOME.title;
-  const description = article ? article.description : HOME.description;
-  const canonical = article ? `${SITE.url}/${article.slug}` : `${SITE.url}/`;
+  const isHome = path === "/";
+  const staticPage = isHome ? null : findStaticPage(path);
+  const article = isHome || staticPage ? null : findArticle(path.slice(1));
+  // Site adı arama sonucunda başlığın üstünde ayrıca görünür; başlıklara
+  // " · varikosel.net" eklenmez (kesilmeyi önler).
+  const meta = article ?? staticPage ?? HOME;
+  const title = meta.title;
+  const description = meta.description;
+  const canonical = article
+    ? `${SITE.url}/${article.slug}`
+    : staticPage
+      ? `${SITE.url}${staticPage.path}`
+      : `${SITE.url}/`;
 
   const tags = [
     `<title>${esc(title)}</title>`,
@@ -123,9 +149,39 @@ export function buildHead(path) {
   }
 
   const graph = [ORGANIZATION, WEBSITE];
-  if (article) {
-    // Hekim kontrolü yapılmadığı için reviewedBy / lastReviewed EKLENMEZ
-    // (kullanıcı kararı, 2026-12-17). Yapılmamış bir kontrolü işaretlemek yanıltıcıdır.
+  // Hekim kontrolü yapılmadığı için reviewedBy / lastReviewed EKLENMEZ
+  // (kullanıcı kararı, 2026-12-17). Yapılmamış bir kontrolü işaretlemek yanıltıcıdır.
+  if (isHome) {
+    graph.push({
+      "@type": "MedicalWebPage",
+      "@id": `${canonical}#webpage`,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: "tr-TR",
+      isPartOf: { "@id": WEBSITE_ID },
+      publisher: { "@id": ORGANIZATION_ID },
+      publishingPrinciples: POLICY_URL,
+      datePublished: HOME.published,
+      dateModified: SITE.updatedISO,
+      about: CONDITION,
+    });
+  } else if (staticPage) {
+    graph.push({
+      "@type": "WebPage",
+      "@id": `${canonical}#webpage`,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: "tr-TR",
+      isPartOf: { "@id": WEBSITE_ID },
+      publisher: { "@id": ORGANIZATION_ID },
+      datePublished: staticPage.published,
+      dateModified: staticPage.updated,
+    });
+    // Görünür konum çubuğu yalnızca yayın ilkeleri sayfasında var.
+    if (staticPage === POLICY_PAGE) graph.push(breadcrumb(staticPage.navTitle, canonical));
+  } else if (article) {
     graph.push({
       "@type": "MedicalWebPage",
       "@id": `${canonical}#webpage`,
@@ -136,17 +192,12 @@ export function buildHead(path) {
       inLanguage: "tr-TR",
       isPartOf: { "@id": WEBSITE_ID },
       publisher: { "@id": ORGANIZATION_ID },
+      publishingPrinciples: POLICY_URL,
       datePublished: article.published,
       dateModified: article.updated,
       about: conditionFor(article),
     });
-    graph.push({
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Ana sayfa", item: `${SITE.url}/` },
-        { "@type": "ListItem", position: 2, name: article.navTitle, item: canonical },
-      ],
-    });
+    graph.push(breadcrumb(article.navTitle, canonical));
     const faq = article.blocks.find((b) => b.type === "faq");
     if (faq) {
       graph.push({

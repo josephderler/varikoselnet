@@ -19,7 +19,10 @@ npm run preview  # build çıktısını yerelde aç
   için diziye bir nesne ekle; rota, sitemap, menü ve ana sayfa kartı otomatik oluşur.
   Her sayfanın `published` / `updated` tarihi burada; `updated` yalnızca metin gerçekten
   değişince ilerletilir (sayfadaki tarih, JSON-LD ve sitemap `lastmod` buradan okunur).
-- `src/site.js` — alan adı, WhatsApp linki, kaynak listesi, site geneli tarih, IndexNow anahtarı.
+- `src/content/pages.js` — rehber dışı sayfalar (`/yayin-ilkeleri`, `/satilik`): yol, başlık,
+  açıklama ve tarihler. Ana sayfa rehber önceliklidir; alan adı satışı `/satilik` sayfasındadır.
+- `src/site.js` — alan adı, WhatsApp linkleri (satış: @heryerdeyim, hata bildirimi:
+  @yuuussuuff), kaynak listesi, site geneli tarih, IndexNow anahtarı.
 - `src/seo.js` — title, description, canonical, Open Graph ve JSON-LD (MedicalCondition kimliği:
   ICD-10 I86.1, MeSH D014646, Wikidata Q549229).
 - `scripts/prerender.mjs` — build sonrası HTML, `404.html`, `sitemap.xml`, `robots.txt`,

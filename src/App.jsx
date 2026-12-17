@@ -2,8 +2,11 @@ import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 import Home from "./pages/Home.jsx";
 import Article from "./pages/Article.jsx";
+import SalePage from "./pages/SalePage.jsx";
+import PolicyPage from "./pages/PolicyPage.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import { findArticle } from "./content/articles.js";
+import { POLICY_PAGE, SALE_PAGE } from "./content/pages.js";
 
 export function normalizePath(p) {
   if (!p) return "/";
@@ -16,6 +19,8 @@ export default function App({ path }) {
   const p = normalizePath(path);
   let page;
   if (p === "/") page = <Home />;
+  else if (p === SALE_PAGE.path) page = <SalePage />;
+  else if (p === POLICY_PAGE.path) page = <PolicyPage />;
   else {
     const article = findArticle(p.slice(1));
     page = article ? <Article article={article} /> : <NotFound />;

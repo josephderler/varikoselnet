@@ -89,9 +89,14 @@ const CONDITION = {
 const named = (type) => (name) => ({ "@type": type, name });
 
 // Sayfada görünen bilgilerin (article.condition) MedicalCondition karşılığı.
+// article.aboutCondition (isteğe bağlı): sayfa varikosel dışında bir durumu
+// anlatıyorsa (örneğin kadınlarda pelvik konjesyon sendromu) temel düğüm odur;
+// varikosel o zaman sayfada "mentions" olarak geçer.
 function conditionFor(article) {
   const f = article.condition ?? {};
-  const node = { ...CONDITION };
+  const node = article.aboutCondition
+    ? { "@type": "MedicalCondition", ...article.aboutCondition }
+    : { ...CONDITION };
   if (f.associatedAnatomy) {
     node.associatedAnatomy = named("AnatomicalStructure")(f.associatedAnatomy);
   }
@@ -215,6 +220,7 @@ export function buildHead(path) {
       datePublished: article.published,
       dateModified: article.updated,
       about: conditionFor(article),
+      ...(article.aboutCondition ? { mentions: CONDITION } : {}),
     });
     graph.push(breadcrumb(article.navTitle, canonical));
     const faq = article.blocks.find((b) => b.type === "faq");

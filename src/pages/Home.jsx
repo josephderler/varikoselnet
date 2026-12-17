@@ -49,6 +49,10 @@ const QUESTIONS = [
     href: "/varikosel-ameliyati#varikosel-ameliyati-kac-saat-surer",
   },
   {
+    q: "Varikosel ameliyatsız tedavi edilir mi?",
+    href: "/varikosel-embolizasyonu#embolizasyon-nedir",
+  },
+  {
     q: "Ameliyattan sonra ne zaman işe ve spora dönülür?",
     href: "/varikosel-ameliyati-sonrasi#iyilesme-takvimi",
   },
@@ -63,6 +67,10 @@ const QUESTIONS = [
   {
     q: "Tüp bebekten önce varikosel ameliyatı gerekir mi?",
     href: "/varikosel-ve-kisirlik#tup-bebekten-once-varikosel-tedavisi",
+  },
+  {
+    q: "Kadınlarda varikosel olur mu?",
+    href: "/kadinlarda-varikosel#kadinlarda-varikosel-denen-durum-nedir",
   },
   {
     q: "Varikosel askerliğe engel mi?",
@@ -158,7 +166,13 @@ export default function Home() {
             <h3 className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
               {g.title}
             </h3>
-            <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <ul
+              className={
+                g.slugs.length === 2
+                  ? "mt-4 grid gap-4 sm:grid-cols-2"
+                  : "mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
+              }
+            >
               {g.slugs
                 .map((s) => bySlug[s])
                 .filter(Boolean)

@@ -10,6 +10,7 @@ const SOURCE_GROUPS = [
   { type: "guideline", title: "Kılavuzlar" },
   { type: "patient", title: "Hasta bilgilendirme metinleri" },
   { type: "study", title: "Bilimsel çalışmalar" },
+  { type: "reference", title: "Tıbbi başvuru kaynakları" },
   { type: "regulation", title: "Mevzuat ve resmî kurumlar" },
 ];
 

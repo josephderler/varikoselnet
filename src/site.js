@@ -50,7 +50,7 @@ export const SITE = {
 };
 
 // type: guideline (kılavuz) | patient (hasta bilgilendirme metni) | study (bilimsel çalışma)
-// | regulation (mevzuat ve resmî kurum sayfası).
+// | reference (tıbbi başvuru kaynağı) | regulation (mevzuat ve resmî kurum sayfası).
 // Yayın ilkeleri sayfası kaynakları bu gruplara göre listeler.
 export const SOURCES = {
   medlineplus: {
@@ -317,6 +317,75 @@ export const SOURCES = {
     label:
       "Dünya Sağlık Örgütü (DSÖ): ICD-10 hastalık sınıflaması, I86.1 Skrotal varisler (2019 sürümü)",
     url: "https://icd.who.int/browse10/2019/en#/I86.1",
+  },
+  whoIcd10I86: {
+    type: "regulation",
+    label:
+      "Dünya Sağlık Örgütü (DSÖ): ICD-10 hastalık sınıflaması, I86 Başka yerlerdeki varisler: skrotal, pelvik ve vulva varisleri (2019 sürümü)",
+    url: "https://icd.who.int/browse10/2019/en#/I86",
+  },
+  asrmPart1: {
+    type: "guideline",
+    label:
+      "AUA/ASRM: Erkeklerde kısırlığın tanı ve tedavisi, kılavuz bölüm I: değerlendirme (ASRM'deki PDF, 2020)",
+    url: "https://www.asrm.org/globalassets/_asrm/practice-guidance/practice-guidelines/pdf/diagnosis_and_treatment_of_infertility_in_men-aua-asrm_guideline_part_1.pdf",
+  },
+  cirseVx2023: {
+    type: "guideline",
+    label:
+      "CIRSE (Avrupa Kardiyovasküler ve Girişimsel Radyoloji Derneği): Varikosel embolizasyonu uygulama standartları (Cardiovascular and Interventional Radiology, 2023)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/36380154/",
+  },
+  cirsePevd2026: {
+    type: "guideline",
+    label:
+      "CIRSE (Avrupa Kardiyovasküler ve Girişimsel Radyoloji Derneği): Kadınlarda pelvik venöz bozuklukların damar içi tedavisi, uygulama standartları (2026)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/43086478/",
+  },
+  mwlEmbo: {
+    type: "patient",
+    label:
+      "Mersey and West Lancashire Teaching Hospitals (NHS): Varikosel embolizasyonu hasta bilgilendirmesi (PDF)",
+    url: "https://so.merseywestlancs.nhs.uk/media/.leaflets/68ef9e21ba87e1.08891246.pdf",
+  },
+  clevelandPcs: {
+    type: "patient",
+    label: "Cleveland Clinic: Pelvic Congestion Syndrome (2026)",
+    url: "https://my.clevelandclinic.org/health/diseases/24213-pelvic-congestion-syndrome",
+  },
+  merckPevd: {
+    type: "reference",
+    label: "Merck Manual, profesyonel sürüm: Pelvic Venous Disorders (pelvik venöz bozukluklar)",
+    url: "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/pelvic-venous-disorders",
+  },
+  radiopaediaGonadal: {
+    type: "reference",
+    label: "Radiopaedia: Gonadal vein (testis ve yumurtalık toplardamarlarının anatomisi)",
+    url: "https://radiopaedia.org/articles/ovarian-vein",
+  },
+  champaneria2016: {
+    type: "study",
+    label:
+      "Champaneria ve ark., Health Technology Assessment (2016): Kadınlarda leğen toplardamarı yetmezliği ve kronik pelvik ağrı, NIHR sistematik derlemeleri",
+    url: "https://pubmed.ncbi.nlm.nih.gov/26789334/",
+  },
+  raman2005: {
+    type: "study",
+    label:
+      "Raman ve ark., Urology (2005): Varikoselin kalıtımı, hastaların birinci derece akrabalarında muayene",
+    url: "https://pubmed.ncbi.nlm.nih.gov/15913726/",
+  },
+  bmiMeta2021: {
+    type: "study",
+    label:
+      "International Brazilian Journal of Urology (2021): Vücut kitle indeksi ile varikosel arasındaki ilişki, 11 çalışmanın meta-analizi",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7712683/",
+  },
+  li2021: {
+    type: "study",
+    label:
+      "Li ve ark., Reproductive Biology and Endocrinology (2021): Boy, kilo ve vücut kitle indeksinin varikosele etkisi, 18 çalışmanın meta-analizi",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7816346/",
   },
   tskSaglik: {
     type: "regulation",

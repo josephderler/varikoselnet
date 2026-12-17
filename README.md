@@ -21,8 +21,8 @@ npm run preview  # build çıktısını yerelde aç
   değişince ilerletilir (sayfadaki tarih, JSON-LD ve sitemap `lastmod` buradan okunur).
 - `src/content/pages.js` — rehber dışı sayfalar (`/yayin-ilkeleri`, `/satilik`): yol, başlık,
   açıklama ve tarihler. Ana sayfa rehber önceliklidir; alan adı satışı `/satilik` sayfasındadır.
-- `src/site.js` — alan adı, WhatsApp linkleri (satış: @heryerdeyim, hata bildirimi:
-  @yuuussuuff), kaynak listesi, site geneli tarih, IndexNow anahtarı.
+- `src/site.js` — alan adı, WhatsApp linkleri (satış ve hata bildirimi: @yuuussuuff), kaynak
+  listesi, site geneli tarih, IndexNow anahtarı.
 - `src/seo.js` — title, description, canonical, Open Graph ve JSON-LD (MedicalCondition kimliği:
   ICD-10 I86.1, MeSH D014646, Wikidata Q549229).
 - `scripts/prerender.mjs` — build sonrası HTML, `404.html`, `sitemap.xml`, `robots.txt`,

@@ -39,14 +39,15 @@ export const SITE = {
   yandexVerification: "dfd17deab1090959",
   // Satılık alan adları (sitede birlikte gösterilir)
   domainsForSale: ["varikosel.net", "varikosel.tr"],
-  whatsappHandle: "@heryerdeyim",
+  // Bütün WhatsApp bağlantıları (satış teklifi ve hata bildirimi) aynı hesaba
+  // gider; yalnızca hazır mesaj metni farklıdır.
+  whatsappHandle: "@yuuussuuff",
   whatsappUrl:
-    "https://wa.me/@heryerdeyim?text=" +
+    "https://wa.me/@yuuussuuff?text=" +
     encodeURIComponent(
       "Merhaba, varikosel.net / varikosel.tr alan adları için teklif vermek istiyorum.",
     ),
-  // Hata bildirimi (Yayın ilkeleri sayfası) ayrı bir WhatsApp hesabına gider;
-  // satış teklifleri yukarıdaki whatsappHandle hesabında kalır.
+  // Hata bildirimi (Yayın ilkeleri sayfası)
   whatsappReportHandle: "@yuuussuuff",
   whatsappReportUrl:
     "https://wa.me/@yuuussuuff?text=" +

@@ -153,7 +153,16 @@ export const ARTICLES = [
     lead: "Birçok erkekte varikosel hiçbir belirti vermez; çoğu zaman rutin bir muayenede ya da çocuk sahibi olamama nedeniyle yapılan araştırmada fark edilir. Belirti verdiğinde en sık görülenler skrotumda ağırlık hissi, künt bir ağrı ve testisin üstünde ele gelen yumuşak, kıvrımlı damarlardır.",
     summary:
       "Ağırlık hissi, künt ağrı, kıvrımlı damarlar, testiste küçülme. Elle nasıl hissedilir, hangi belirtide doktora gitmeli?",
-    sources: ["medlineplus", "eauSrh", "clevelandVaricocele", "paickChoi2019", "nhsTesticularCancer"],
+    sources: [
+      "medlineplus",
+      "medlineplusTesticlePain",
+      "eauSrh",
+      "eauPaed",
+      "clevelandVaricocele",
+      "paickChoi2019",
+      "pauroso2011",
+      "nhsTesticularCancer",
+    ],
     related: ["varikosel-agrisi", "varikosel-fitik-hidrosel-farki", "varikosel-tanisi"],
     blocks: [
       { type: "h2", text: "Sık görülen belirtiler" },
@@ -182,6 +191,21 @@ export const ARTICLES = [
         type: "p",
         text: "Varikosel ayakta dururken ve ıkınırken belirginleşir. MedlinePlus'a göre sırtüstü yatınca görülmeyebilir ya da ele gelmeyebilir. Doktor da muayeneyi ayakta yapar ve sizden ıkınmanızı ister (Valsalva manevrası). Muayene bulgusuna göre verilen dereceler için [varikosel dereceleri](/varikosel-dereceleri#muayeneye-gore-dereceler) sayfasına bakın.",
       },
+      { type: "h2", text: "Varikosel dışarıdan görülür mü?" },
+      {
+        type: "p",
+        text: "Yalnızca büyük olanlar. Muayene bulgusuna göre 1. derece varikosel yalnızca ıkınırken elle hissedilir, 2. derece ıkınmadan da hissedilir ama görülmez; yalnızca 3. derece varikosel skrotum derisinin altından görülür. Cleveland Clinic de en büyük varikoselin hem görülüp hem hissedildiğini, küçük varikosellerin ise fark edilmeyebileceğini belirtir. MedlinePlus'a göre varikosel yatarken görülmeyebilir; kesin tanı ayakta yapılan muayeneyle konur.",
+      },
+      { type: "h2", text: "Tek taraflı mı, iki taraflı mı?" },
+      {
+        type: "p",
+        text: "Varikosel çoğunlukla sol taraftadır: Kapakçık yetmezliğine bağlı varikosellerin yaklaşık yüzde 85'i soldadır; Avrupa Üroloji Derneği'nin (EAU) çocuk ürolojisi kılavuzu ergenlerde bu oranı yüzde 78-93 olarak verir. Cleveland Clinic'e göre daha seyrek olarak sağ tarafta ya da iki tarafta birden görülebilir. Kılavuza göre sağ taraftaki varikosel genellikle iki taraflı varikoselin parçasıdır, tek başına nadiren görülür. Yalnızca sağ taraftaki bir varikoselde hangi tetkiklerin gerektiği için [karın ve böbrek ultrasonu ne zaman gerekir?](/varikosel-tanisi#karin-ve-bobrek-ultrasonu-ne-zaman-gerekir) bölümüne bakın.",
+      },
+      { type: "h2", text: "Belirtiler dereceye göre değişir mi?" },
+      {
+        type: "p",
+        text: "Büyük varikoseller daha çok iz bırakabilir. EAU'ya göre varikoselin derecesi arttıkça sperm değerleri daha çok bozulur. EAU çocuk ürolojisi kılavuzunun aktardığı çalışmalarda 2. ve 3. derece varikoseli olan gençlerin yüzde 70'inde sol testis hacminde azalma bulunmuştur. Cleveland Clinic'e göre büyük varikoseller düşük testosteron ve menide hiç sperm bulunmaması (azospermi) riskini de artırabilir. Ağrının dereceyle ilişkisi için [varikosel ağrısı](/varikosel-agrisi) sayfasına bakın.",
+      },
       { type: "h2", text: "Testiste küçülme" },
       {
         type: "p",
@@ -202,10 +226,32 @@ export const ARTICLES = [
         type: "p",
         text: "Varikosel çoğunlukla yavaş gelişir. MedlinePlus'a göre 15 ile 25 yaş arasındaki erkeklerde daha sık görülür. Cleveland Clinic'e göre çoğu zaman ergenlik yıllarında fark edilir; bunun, ergenlikte cinsel organlara giden kan akımının artmasıyla ilgili olabileceği düşünülür. Gençlerde nasıl takip edildiği için [ergenlerde varikosel](/ergenlerde-varikosel) sayfasına bakın.",
       },
+      { type: "h2", text: "Varikosel zamanla ilerler mi?" },
+      {
+        type: "p",
+        text: "Bazı erkeklerde ilerleyebilir. MedlinePlus'a göre varikosel çoğunlukla yavaş gelişir. EAU çocuk ürolojisi kılavuzuna göre varikoselin testis üzerindeki olumsuz etkisi zamanla artar; EAU'nun yetişkin kılavuzu da bazı erkeklerde ergenlikten itibaren testiste ilerleyen bir hasar görülebildiğini belirtir. Cleveland Clinic'e göre tedavi edilmeyen yüksek dereceli bir varikosel testislere kalıcı zarar verebilir. Yine de varikosellerin çoğu zararsızdır; ayrıntılar için [tedavi olmazsam ne olur?](/varikosel-tedavisi#tedavi-olmazsam-ne-olur) bölümüne bakın.",
+      },
       { type: "h2", text: "Varikosel ağrısı nasıl bir ağrıdır?" },
       {
         type: "p",
-        text: "Varikosel ağrısı genellikle keskin değil, künt ve sızlayıcıdır. Gün içinde artıp yatınca hafifleyebilir. Ani başlayan şiddetli testis ağrısı varikoselin tipik belirtisi değildir. Ağrının nereye vurduğu, evde neyin iyi geldiği ve ameliyatın ağrıyı ne kadar geçirdiği için [varikosel ağrısı](/varikosel-agrisi) sayfasına bakın.",
+        text: "2019 tarihli bir derlemeye göre varikosel ağrısı testiste, skrotumda ya da kasıkta hissedilir; genellikle künt, sızlayıcı ya da zonklayıcıdır, nadiren keskin ya da batıcı olabilir. Gün içinde artıp yatınca hafifleyebilir. Ani başlayan şiddetli testis ağrısı varikoselin tipik belirtisi değildir. Ağrının nereye vurduğu, evde neyin iyi geldiği ve ameliyatın ağrıyı ne kadar geçirdiği için [varikosel ağrısı](/varikosel-agrisi) sayfasına bakın.",
+      },
+      { type: "h2", text: "Hangi belirtiler acildir?" },
+      {
+        type: "p",
+        text: "MedlinePlus'a göre varikosel daha çok hafif bir testis ağrısına yol açar. Şu durumlarda ise hemen doktorunuza başvurun ya da acil servise gidin:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Testis ağrısı şiddetliyse ya da aniden başladıysa",
+          "Testise darbe aldıysanız ve bir saat sonra hâlâ ağrı ya da şişlik varsa",
+          "Ağrıya bulantı ya da kusma eşlik ediyorsa",
+        ],
+      },
+      {
+        type: "p",
+        text: "Testisin kendi etrafında dönmesi (torsiyon) en sık 10-20 yaş arasındaki gençlerde görülür ve testisin kanlanmasını kesebilir. MedlinePlus'a göre ameliyat ilk 4 saat içinde yapılırsa testislerin çoğu kurtarılabilir. Skrotumda yumru fark ederseniz, ateşiniz varsa ya da skrotum sıcak, kızarık ve dokununca ağrılıysa da gecikmeden doktorunuza başvurun.",
       },
       {
         type: "warn",
@@ -229,7 +275,7 @@ export const ARTICLES = [
       { type: "h2", text: "Benzer belirti veren durumlar" },
       {
         type: "p",
-        text: "Skrotumdaki şişlik hidrosel (testis çevresinde sıvı birikmesi), epididim kisti, kasık fıtığı ya da testis tümörü gibi başka nedenlerden de kaynaklanabilir. Testis kanseri çoğunlukla ağrısızdır; bu yüzden ağrı olmasa da testisteki her yeni yumru muayene edilmelidir. Kesin ayrım muayene ve ultrason ile yapılır. Farklar için [varikosel, fıtık ve hidrosel farkı](/varikosel-fitik-hidrosel-farki) sayfasına bakın.",
+        text: "Skrotumdaki şişlik hidrosel (testis çevresinde sıvı birikmesi), epididim kisti, kasık fıtığı ya da testis tümörü gibi başka nedenlerden de kaynaklanabilir. MedlinePlus'a göre testis ağrısı kasık fıtığından ya da böbrek taşından da kaynaklanabilir. Testis kanseri çoğunlukla ağrısızdır; bu yüzden ağrı olmasa da testisteki her yeni yumru muayene edilmelidir. Kesin ayrım muayene ve ultrason ile yapılır. Farklar için [varikosel, fıtık ve hidrosel farkı](/varikosel-fitik-hidrosel-farki) sayfasına bakın.",
       },
     ],
   },
@@ -1776,15 +1822,25 @@ export const ARTICLES = [
     navTitle: "Ameliyat sonrası",
     title: "Varikosel Ameliyatı Sonrası: İyileşme, Spor ve Kontroller",
     description:
-      "Varikosel ameliyatı sonrası ilk günler, işe, spora ve cinsel ilişkiye dönüş, damarların ne zaman küçüldüğü ve kontrol sperm analizinin zamanı.",
+      "Varikosel ameliyatı sonrası ağrı ve şişlik ne kadar sürer, ne zaman işe, spora ve cinsel ilişkiye dönülür, hangi belirtide doktor aranır?",
     published: "2026-11-07",
     updated: "2026-12-17",
     h1: "Varikosel ameliyatı sonrası iyileşme",
-    lead: "Varikosel ameliyatı ve embolizasyon çoğunlukla günübirlik yapılır, iyileşme genellikle hızlıdır. Aşağıdakiler İngiliz ve Amerikan hasta bilgilendirme metinlerinden derlenmiş genel bilgilerdir. Ameliyatı yapan ekibin size özel önerileri her zaman önceliklidir.",
+    lead: "Varikosel ameliyatı ve embolizasyon çoğunlukla günübirlik yapılır ve iyileşme genellikle hızlıdır: Çoğu kişi birkaç gün içinde işine döner, ağır kaldırmaya ve yoğun spora ise iki-üç hafta ara verir. Aşağıdakiler İngiliz ve Amerikan hasta bilgilendirme metinlerinden derlenmiş genel bilgilerdir. Ameliyatı yapan ekibin size özel önerileri her zaman önceliklidir.",
     summary:
-      "İyileşme takvimi, işe, spora ve cinsel ilişkiye dönüş, damarlar ne zaman küçülür, kontrol sperm analizi.",
-    sources: ["bausOpen", "clevelandVx", "cuhLap", "rbhEmbo", "taysideEmbo", "eauSrh"],
-    related: ["varikosel-ameliyati", "varikosel-ve-kisirlik", "sik-sorulan-sorular"],
+      "İyileşme takvimi, ağrı ve şişlik, duş, işe, spora ve cinsel ilişkiye dönüş, hidrosel, kontrol sperm analizi.",
+    sources: [
+      "bausOpen",
+      "clevelandVx",
+      "cuhLap",
+      "rbhEmbo",
+      "taysideEmbo",
+      "mwlEmbo",
+      "eauSrh",
+      "eauPaed",
+      "medlineplusTesticlePain",
+    ],
+    related: ["varikosel-ameliyati", "varikosel-embolizasyonu", "varikosel-ve-kisirlik"],
     blocks: [
       { type: "h2", text: "İyileşme takvimi" },
       {
@@ -1813,7 +1869,7 @@ export const ARTICLES = [
           ],
           [
             "1-2. ay",
-            "Morarma 3-4 haftada geçer; şişlik ve hassasiyet 6-8 haftaya kadar sürebilir.",
+            "Morarma 3-4 haftada geçer; şişlik 6-8 haftaya, kasıktaki hassasiyet 6 haftaya kadar sürebilir.",
             "Kontrol ultrasonu 4-8 hafta sonra yapılabilir.",
           ],
           [
@@ -1827,6 +1883,15 @@ export const ARTICLES = [
         type: "p",
         text: "Süreler hastaneden hastaneye değişir. Tablo; İngiliz Üroloji Cerrahları Derneği (BAUS), İngiltere'deki NHS hastaneleri ve Cleveland Clinic'in hasta bilgilendirmelerinin özetidir.",
       },
+      { type: "h2", text: "Ameliyat günü ve eve dönüş" },
+      {
+        type: "p",
+        text: "Cleveland Clinic'e göre ameliyattan sonra uyanma odasında izlenirsiniz; anesteziye bağlı bulantı olursa ilaç verilir. Çoğu kişi birkaç saat sonra eve döner; laparoskopiden sonra Cambridge Üniversite Hastaneleri'nde ortalama kalış bir gündür. Eve sizi bir yakınınızın götürmesi gerekir; ilk bir-iki gün yanınızda birinin olması da önerilir.",
+      },
+      {
+        type: "p",
+        text: "BAUS, taburcu olmadan önce ameliyatın planlandığı gibi geçip geçmediğini, evde neleri yapıp neleri yapamayacağınızı, sonraki adımı ve günlük işlere ne zaman dönebileceğinizi sormanızı önerir. Sigara içiyorsanız bilmeniz gereken bir konu: BAUS'a göre sigara, ameliyattan sonra sorun çıkma olasılığını artırır.",
+      },
       { type: "h2", text: "İlk günler" },
       {
         type: "ul",
@@ -1835,14 +1900,42 @@ export const ARTICLES = [
           "Buzu bir beze sarıp seferde 10 dakikaya kadar uygulayabilir, gün içinde tekrarlayabilirsiniz. Buzu doğrudan cilde koymayın.",
           "Destekleyici iç çamaşırı, suspansuar ya da dar bir bisiklet taytı rahatlık sağlar.",
           "Ağrı için parasetamol ya da ibuprofen gibi basit ağrı kesiciler çoğu zaman yeterlidir; doktorunuzun önerisine uyun.",
-          "Kendiliğinden eriyen dikişler genellikle 2-3 haftada kaybolur, alınmaları gerekmez. Banyo ve pansuman için ameliyatı yapan ekibin talimatlarına uyun.",
+          "Kabızlık ıkınmanıza yol açabilir. Cleveland Clinic bol su içmeyi ve meyve, sebze gibi lifli besinler yemeyi önerir; gerekirse doktorunuz dışkı yumuşatıcı verebilir.",
+        ],
+      },
+      { type: "h2", text: "Ağrı ne kadar sürer?" },
+      {
+        type: "p",
+        text: "İlk günlerdeki ağrı genellikle basit ağrı kesicilerle geçer. Cleveland Clinic'e göre kasıktaki hassasiyet altı haftaya kadar sürebilir. BAUS'a göre yaklaşık 10 hastadan birinde, bağlanan damarlardaki pıhtı ve hafif iltihaplanmaya bağlı olarak ameliyattan birkaç gün sonra başlayan ve birkaç hafta süren bir ağrı görülür. Laparoskopiden sonra omuz ucunda geçici ağrı ve karında şişkinlik sık görülür. Embolizasyondan sonraki kasık ya da skrotum ağrısı çoğunlukla iki hafta içinde geçer.",
+      },
+      {
+        type: "p",
+        text: "Ağrı gün geçtikçe artıyorsa ameliyatı yapan ekibi arayın. Ameliyatın varikosel ağrısını ne kadar geçirdiği için [ameliyat ağrıyı geçirir mi?](/varikosel-agrisi#ameliyat-agriyi-gecirir-mi) bölümüne bakın.",
+      },
+      { type: "h2", text: "Şişlik ve morarma ne zaman geçer?" },
+      {
+        type: "p",
+        text: "Cleveland Clinic'e göre kasık ve skrotumdaki morarma genellikle üç-dört haftada geçer; şişlik altı-sekiz haftaya kadar sürebilir. BAUS'a göre 2 ile 10 hastadan birinde skrotumda birkaç gün süren bir şişlik ve ameliyattan birkaç gün sonra yaradan berrak, sarı bir sıvı sızması görülür. Şişlik, morarma ya da ağrı gün geçtikçe artıyorsa ekibinizi arayın: Testis çevresinde kan toplanması (hematom) 10 ile 50 hastadan birinde görülür ve ameliyatla boşaltılması gerekebilir.",
+      },
+      { type: "h2", text: "Duş ve yara bakımı" },
+      {
+        type: "ul",
+        items: [
+          "Cleveland Clinic yara çevresini temiz tutmayı ve pansumanı değiştirmeden önce ellerinizi su ve sabunla yıkamayı önerir.",
+          "Küvet banyosu ve yüzmeden kaçının; yara çevresini duşta nazikçe temizleyin. Duşa ne zaman girebileceğinizi ameliyatı yapan ekip söyler.",
+          "Kendiliğinden eriyen dikişler genellikle 2-3 haftada kaybolur, alınmaları gerekmez.",
           "Embolizasyondan sonra giriş yerini 24-48 saat kuru tutun; sonrasında normal şekilde yıkanabilirsiniz.",
         ],
       },
       { type: "h2", text: "İşe dönüş" },
       {
         type: "p",
-        text: "Masa başı çalışanların çoğu birkaç gün içinde işe döner. İşiniz ağır kaldırma ya da yoğun fiziksel çaba gerektiriyorsa daha uzun beklemeniz gerekebilir; dönüş zamanını ekibinizle konuşun. Embolizasyondan sonra günlük işlerin çoğuna 24 saat içinde dönülebilir.",
+        text: "Cleveland Clinic'e göre çoğu kişi birkaç gün içinde işine ya da okuluna döner. BAUS'a göre kendinizi rahat hissettiğinizde ve hekiminiz iyileşmenizden memnun olduğunda işe dönebilirsiniz. İşiniz ağır kaldırma ya da yoğun fiziksel çaba gerektiriyorsa daha uzun beklemeniz gerekebilir; dönüş zamanını ekibinizle konuşun. Embolizasyondan sonra günlük işlerin çoğuna 24 saat içinde dönülebilir.",
+      },
+      { type: "h2", text: "Ne zaman araç kullanılır?" },
+      {
+        type: "p",
+        text: "Ameliyat günü eve kendiniz araç kullanarak dönmeyin; Cleveland Clinic'e göre sizi bir yakınınızın götürmesi gerekir. BAUS'a göre daha sonra araç kullanmaya hazır olup olmadığınızdan siz sorumlusunuz. Embolizasyondan sonra hastanelerin önerileri farklıdır: Royal Berkshire, yalnızca lokal anestezi verildiyse, ağrınız kontrol altındaysa ve acil fren yapabiliyorsanız dört saat sonra araç kullanılabileceğini söyler; NHS Tayside 24 saat beklemeyi, Mersey and West Lancashire ise işlem günü araç kullanmamayı önerir.",
       },
       { type: "h2", text: "Spor ve ağır kaldırma" },
       {
@@ -1861,16 +1954,31 @@ export const ARTICLES = [
       },
       {
         type: "p",
-        text: "Embolizasyondan sonra da varikoselde belirgin bir farkın görülmesi birkaç ay sürebilir; şişliğin hemen inmemesi beklenen bir durumdur.",
+        text: "Embolizasyondan sonra da varikoselde belirgin bir farkın görülmesi birkaç ay sürebilir; şişliğin hemen inmemesi beklenen bir durumdur. Embolizasyondan sonraki günler için [işlemden sonra](/varikosel-embolizasyonu#islemden-sonra) bölümüne bakın.",
+      },
+      { type: "h2", text: "Ameliyattan sonra hidrosel olur mu?" },
+      {
+        type: "p",
+        text: "Olabilir, ama mikrocerrahide seyrektir. Hidrosel, testis çevresinde sıvı birikmesidir ve ameliyattan aylar sonra ortaya çıkabilir. BAUS'a göre kasıktan yapılan ameliyattan sonra 50 ile 250 hastadan birinde görülür. Avrupa Üroloji Derneği'nin derlediği oranlar yönteme göre çok farklıdır: mikrocerrahide yüzde 0,44, kasıktan açık ameliyatta yüzde 7,3, laparoskopide yüzde 7 ile 43. EAU çocuk ürolojisi kılavuzuna göre lenf damarlarını koruyan teknikler hidrosel riskini belirgin şekilde azaltır.",
+      },
+      {
+        type: "p",
+        text: "MedlinePlus'a göre skrotumda yeni bir şişlik ya da yumru fark ederseniz gecikmeden doktorunuza başvurmalısınız. Hidroselin belirtileri için [varikosel, fıtık ve hidrosel farkı](/varikosel-fitik-hidrosel-farki) sayfasına bakın.",
+      },
+      { type: "h2", text: "Ameliyattan sonra testis küçülür mü?" },
+      {
+        type: "p",
+        text: "Seyrek de olsa olabilir. BAUS'a göre ameliyat testisin kan akımını etkilerse 50 ile 250 hastadan birinde testiste hasar ya da küçülme görülür; bu risk, ameliyat sırasında Doppler ultrasonla testis atardamarının bulunup korunmasıyla en aza indirilebilir. Gençlerde ise tersine, tedaviden sonra küçük kalan testisin çoğu zaman büyüme açığını kapattığı bildirilmiştir; ayrıntılar için [tedaviden sonra testis büyür mü?](/ergenlerde-varikosel#tedaviden-sonra-testis-buyur-mu) bölümüne bakın.",
       },
       { type: "h2", text: "Hangi durumlarda doktorunuzu aramalısınız?" },
       {
         type: "ul",
         items: [
-          "38 derece ve üzerinde ateş ya da titreme",
+          "38 derece ve üzerinde ateş, titreme ya da ateşle birlikte baş ağrısı",
           "Yarada artan kızarıklık, sıcaklık, zonklama ya da renkli akıntı",
+          "Yaradan kötü koku gelmesi ya da dikiş yerinin açılması",
           "Gün geçtikçe artan şişlik, morarma ya da ağrı",
-          "Bastırmaya rağmen durmayan kanama",
+          "Bastırmaya rağmen durmayan ya da yoğun kanama",
         ],
       },
       {
@@ -1880,7 +1988,7 @@ export const ARTICLES = [
       { type: "h2", text: "Kontroller ve sperm analizi" },
       {
         type: "p",
-        text: "Kısırlık nedeniyle tedavi olduysanız ilk kontrol sperm analizi genellikle üç ay sonra yapılır; sperm değerlerinde düzelmenin görülmesi en az bu kadar sürer. Avrupa Üroloji Derneği'ne göre düzelme ortalama iki sperm üretim döngüsü içinde ortaya çıkar, doğal gebelik çoğunlukla ameliyattan 6-12 ay sonra gerçekleşir.",
+        text: "Kısırlık nedeniyle tedavi olduysanız ilk kontrol sperm analizi genellikle üç ay sonra yapılır; sperm değerlerinde düzelmenin görülmesi en az bu kadar sürer. Avrupa Üroloji Derneği'ne göre düzelme ortalama iki sperm üretim döngüsü içinde ortaya çıkar, doğal gebelik çoğunlukla ameliyattan 6-12 ay sonra gerçekleşir. Gebelik planı için [ameliyattan sonra ne zaman hamile kalınır?](/varikosel-ve-kisirlik#ameliyattan-sonra-ne-zaman-hamile-kalinir) bölümüne bakın.",
       },
       {
         type: "p",
@@ -1889,7 +1997,27 @@ export const ARTICLES = [
       { type: "h2", text: "Varikosel tekrarlar mı?" },
       {
         type: "p",
-        text: "Bazı hastalarda tekrarlayabilir. Oran yönteme göre değişir ve en düşük oranlar mikrocerrahide bildirilmiştir; rakamlar için [yöntemlerin karşılaştırması](/varikosel-ameliyati#yontemlerin-karsilastirmasi) bölümüne bakın. Ameliyattan sonra sperm değerleri düzelmezse kalan ya da tekrarlayan varikoseli görmek için Doppler ultrason yapılabilir. Tekrarlama durumunda embolizasyon ya da yeniden ameliyat seçenek olabilir.",
+        text: "Bazı hastalarda tekrarlayabilir. Oran yönteme göre değişir ve en düşük oranlar mikrocerrahide bildirilmiştir; rakamlar için [yöntemlerin karşılaştırması](/varikosel-ameliyati#yontemlerin-karsilastirmasi) bölümüne bakın. BAUS'a göre mikrocerrahiden sonra varikoselin geçmemesi 10 ile 50 hastadan birinde görülür; cerrahınıza kendi sonuçlarını sorabilirsiniz. Cleveland Clinic'e göre ameliyatın sonuçları genellikle kalıcıdır.",
+      },
+      {
+        type: "p",
+        text: "Ameliyattan sonra sperm değerleri düzelmezse kalan ya da tekrarlayan varikoseli görmek için Doppler ultrason yapılabilir. Tekrarlama durumunda embolizasyon ya da yeniden ameliyat seçenek olabilir.",
+      },
+      { type: "h2", text: "Taburcu olmadan önce sorulabilecek sorular" },
+      {
+        type: "ul",
+        items: [
+          "Ameliyat planlandığı gibi geçti mi, tam olarak ne yapıldı?",
+          "Evde neleri yapabilirim, nelerden kaçınmalıyım?",
+          "Hangi ağrı kesiciyi, ne kadar süre kullanmalıyım?",
+          "Ne zaman duş alabilir, işe, spora ve cinsel ilişkiye dönebilirim?",
+          "Kontrol randevum ve kontrol sperm analizim ne zaman?",
+          "Bir sorun olursa kimi, hangi numaradan arayacağım?",
+        ],
+      },
+      {
+        type: "p",
+        text: "Bu sorular, BAUS'un taburcu olmadan önce konuşulmasını önerdiği konulardan uyarlanmıştır.",
       },
     ],
   },

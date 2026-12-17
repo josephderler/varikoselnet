@@ -669,7 +669,7 @@ export const ARTICLES = [
       { type: "h2", text: "Sperm analizi" },
       {
         type: "p",
-        text: "Çocuk isteği olan ya da kısırlık araştırması yapılan erkeklerde sperm sayısı, hareketi ve şekli değerlendirilir. Sonuçlar örnekten örneğe değişebildiği için anormal bir sonuç genellikle tekrarlanır.",
+        text: "Çocuk isteği olan ya da kısırlık araştırması yapılan erkeklerde sperm sayısı, hareketi ve şekli değerlendirilir. Sonuçlar örnekten örneğe değişebildiği için anormal bir sonuç genellikle tekrarlanır. Alt referans değerleri için [sperm analizinde hangi değerlere bakılır?](/varikosel-ve-kisirlik#sperm-analizinde-hangi-degerlere-bakilir) bölümüne bakın.",
       },
       { type: "h2", text: "Ek tetkikler" },
       {
@@ -1441,55 +1441,146 @@ export const ARTICLES = [
     navTitle: "Varikosel ve kısırlık",
     title: "Varikosel Kısırlık Yapar mı? Sperm ve Gebeliğe Etkisi",
     description:
-      "Varikosel her erkekte kısırlık yapmaz, ama sperm sayısını ve hareketini düşürebilir. Kılavuzlara göre kimlere tedavi önerilir, sonrası ne beklenir?",
+      "Varikosel her erkekte kısırlık yapmaz. Kimlere tedavi önerilir, ameliyattan sonra gebelik ne zaman olur, sperm değerleri ve tüp bebek.",
     published: "2026-11-07",
-    updated: "2026-11-07",
+    updated: "2026-12-17",
     condition: {
+      typicalTest: ["Sperm analizi"],
       possibleComplication: "Sperm değerlerinde bozulma ve erkek kısırlığı",
     },
     h1: "Varikosel ve kısırlık",
-    lead: "Varikosel, erkek kaynaklı kısırlığın tedavi edilebilir nedenlerinden biridir. Ancak varikoseli olan her erkekte kısırlık görülmez.",
+    lead: "Varikosel, erkek kaynaklı kısırlığın tedavi edilebilir nedenlerinden biridir. Ancak varikoseli olan erkeklerin çoğu çocuk sahibi olabilir. Tedavi kararını varikoselin muayeneyle hissedilip hissedilmediği, sperm değerleri ve kadın partnerin durumu birlikte belirler.",
     summary:
-      "Sperm üretimine etkisi, kılavuzlara göre kimlere tedavi önerilir, tedavi sonrası beklenti.",
-    sources: ["eauSrh", "aua"],
-    related: ["varikosel-ameliyati", "varikosel-tedavisi", "varikosel-ameliyati-sonrasi"],
+      "Sperm değerlerine etkisi, kimlere tedavi önerilir, ameliyattan sonra gebelik ne zaman, tüp bebek ve DNA hasarı.",
+    sources: ["eauSrh", "aua", "asrmPart2", "nice", "cochraneVx2021"],
+    related: ["varikosel-ameliyati", "varikosel-ameliyati-sonrasi", "varikosel-tanisi"],
     blocks: [
-      { type: "h2", text: "Varikosel sperm üretimini nasıl etkiler?" },
-      {
-        type: "p",
-        text: "Testislerin sağlıklı sperm üretmesi için vücuttan biraz daha serin kalması gerekir. Genişlemiş damarlarda biriken kan testis ısısını artırabilir. Oksidatif stres, sperm DNA'sında hasar ve hormonal değişiklikler de olası etkiler arasında sayılır. Sonuçta sperm sayısı, hareketi ve şekli olumsuz etkilenebilir.",
-      },
       { type: "h2", text: "Her varikosel kısırlık yapar mı?" },
       {
         type: "p",
-        text: "Hayır. Varikoseli olan erkeklerin çoğu çocuk sahibi olabilir. Buna karşılık kısırlık nedeniyle başvuran erkeklerde varikosel, genel nüfusa göre belirgin şekilde daha sık görülür.",
-      },
-      { type: "h2", text: "Kılavuzlara göre kimlere tedavi önerilir?" },
-      {
-        type: "p",
-        text: "Avrupa (EAU) ve Amerikan (AUA/ASRM) üroloji kılavuzlarının genel yaklaşımı şöyledir:",
+        text: "Hayır. Varikoseli olan erkeklerin çoğu çocuk sahibi olabilir. Buna karşılık kısırlık nedeniyle başvuran erkeklerde varikosel belirgin şekilde daha sık görülür. Avrupa Üroloji Derneği'ne (EAU) göre varikosel:",
       },
       {
         type: "ul",
         items: [
-          "Muayeneyle hissedilen (klinik) varikoseli olan, sperm değerleri bozuk olan ve çocuk sahibi olmaya çalışan erkeklerde tedavi düşünülür.",
-          "Yalnızca ultrasonla görülen (subklinik) varikoselin kısırlık amacıyla tedavisi önerilmez.",
-          "Sperm değerleri normal olan erkeklerde, kısırlık amacıyla tedavi rutin olarak önerilmez.",
+          "erkeklerin yaklaşık yüzde 15'inde,",
+          "sperm analizi bozuk çıkan erkeklerin yüzde 25'inde,",
+          "kısırlık nedeniyle başvuran erkeklerin yüzde 35-40'ında görülür.",
         ],
       },
       {
         type: "p",
-        text: "Kadın partnerin yaşı ve doğurganlık durumu da kararı etkiler. Zaman kısıtlıysa tüp bebek gibi yardımcı üreme yöntemleri doğrudan tercih edilebilir. Bu nedenle değerlendirme çift olarak yapılmalıdır.",
+        text: "Hiç çocuğu olmayan erkeklerde (birincil kısırlık) bu oran yüzde 35-44, daha önce çocuğu olup sonra çocuk sahibi olamayan erkeklerde (ikincil kısırlık) yüzde 45-81 olarak bildirilmiştir. Varikoselin derecesi ve yaş arttıkça sperm değerleri kötüleşme eğilimindedir.",
       },
-      { type: "h2", text: "Tedaviden sonra ne beklenmeli?" },
+      { type: "h2", text: "Varikosel sperm üretimini nasıl etkiler?" },
       {
         type: "p",
-        text: "Tedavi edilen erkeklerin bir bölümünde sperm değerleri düzelir ve doğal yolla gebelik şansı artabilir. Sonuç garanti değildir. Değerlendirme için genellikle en az 3 ile 6 ay beklenir.",
+        text: "Varikoselin doğurganlığı tam olarak nasıl azalttığı bilinmiyor. EAU'ya göre testis ısısının artması, dokunun yeterince oksijen alamaması ve geri akan kandaki zararlı maddeler testis işlevini bozabilir. Bu etkiler oksidatif stresi ve sperm DNA'sındaki hasarı artırır. Sonuçta sperm sayısı, hareketi ve şekli olumsuz etkilenebilir.",
       },
-      { type: "h2", text: "Tüp bebek öncesinde varikosel tedavisi" },
+      { type: "h2", text: "Sperm analizinde hangi değerlere bakılır?" },
       {
         type: "p",
-        text: "Bazı çalışmalar, tüp bebek ya da mikroenjeksiyon öncesinde varikosel tedavisinin sonuçları iyileştirebileceğini düşündürmektedir. Kanıtlar henüz kesin değildir ve karar uzmanla birlikte verilir.",
+        text: "Sperm analizinde menideki sperm sayısı, hareketi ve şekli değerlendirilir. EAU kılavuzunda yer alan Dünya Sağlık Örgütü (DSÖ) 2021 alt referans değerleri şöyledir:",
+      },
+      {
+        type: "table",
+        headers: ["Ölçüm", "Alt referans değeri"],
+        rows: [
+          ["Meni hacmi", "1,4 mL"],
+          ["Toplam sperm sayısı", "39 milyon"],
+          ["Sperm yoğunluğu", "mL'de 16 milyon"],
+          ["Toplam hareketli sperm", "Yüzde 42"],
+          ["İleri doğru hareketli sperm", "Yüzde 30"],
+          ["Canlı sperm", "Yüzde 54"],
+          ["Normal şekilli sperm", "Yüzde 4"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Bu değerler 12 ülkeden yaklaşık 3.500 erkeğin sonuçlarına dayanır; bu erkeklerin eşleri, denemeye başladıktan sonraki 12 ay içinde doğal yolla gebe kalmıştır. Tablodaki sayılar bu erkeklerin en düşük yüzde 5'lik dilimidir. EAU'ya göre bu sınırlar doğurgan ile kısır erkeği birbirinden ayırmaz; tek bir değer de kısırlık tanısı koydurmaz. Sonuç normalse tek analiz yeterlidir, en az iki analizde bozuk çıkarsa ileri değerlendirme yapılır. Muayene, ultrason ve hormon testleri için [varikosel tanısı](/varikosel-tanisi) sayfasına bakın.",
+      },
+      { type: "h2", text: "Kılavuzlara göre kimlere tedavi önerilir?" },
+      {
+        type: "p",
+        text: "Avrupa, Amerikan ve İngiliz kılavuzları aynı noktada buluşur: Tedavi, muayeneyle hissedilen (klinik) varikoseli olan, sperm değerleri bozuk olan ve çocuk sahibi olmaya çalışan erkeklerde düşünülür.",
+      },
+      {
+        type: "table",
+        headers: ["Kılavuz", "Ne öneriyor?"],
+        rows: [
+          [
+            "Avrupa Üroloji Derneği (EAU)",
+            "Muayeneyle hissedilen varikoseli, bozuk sperm değerleri ve başka açıklaması olmayan kısırlığı olan erkeklerde, kadın partnerin yumurtalık rezervi iyiyse tedavi (güçlü öneri). Sperm analizi normal olan erkeklerde ve yalnızca ultrasonla görülen (subklinik) varikoselde tedavi yok (güçlü öneri).",
+          ],
+          [
+            "Amerikan Üroloji Derneği ve Amerikan Üreme Tıbbı Derneği (AUA/ASRM)",
+            "Çocuk sahibi olmaya çalışan, elle hissedilen varikoseli, kısırlığı ve bozuk sperm değerleri olan erkeklerde ameliyat düşünülmeli; menisinde hiç sperm olmayan (azospermik) erkekler bu öneriye dahil değil. Yalnızca görüntülemeyle saptanan, elle hissedilmeyen varikoselde ameliyat önerilmez (güçlü öneri).",
+          ],
+          [
+            "NICE (İngiltere, 2026)",
+            "Muayeneyle saptanan varikoseli olan, doğal yolla çocuk sahibi olmaya çalışan ve sperm değerleri düşük erkeklerde, kadın partnerin doğurganlık durumu da göz önüne alınarak radyolojik ya da cerrahi tedavi düşünülebilir.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Kadın partnerin yaşı ve yumurtalık rezervi kararı etkiler. AUA/ASRM'ye göre varikosel tedavisi tüp bebek gibi yöntemleri en az altı ay geciktirir; zaman kısıtlıysa yardımcı üreme yöntemleri doğrudan tercih edilebilir. Bu yüzden değerlendirme çift olarak yapılmalıdır.",
+      },
+      { type: "h2", text: "Tedavi gebelik şansını ne kadar artırır?" },
+      {
+        type: "p",
+        text: "Sonuç garanti değildir. 2021 tarihli Cochrane derlemesi (48 çalışma, 5.384 katılımcı) tedavi edilmeyen ya da tedavisi geciktirilen çiftlerde gebelik olasılığını yaklaşık yüzde 21, tedaviden sonra yüzde 22 ile 48 arasında hesaplamıştır; bu kanıtın kesinliği düşüktür. Tedavinin canlı doğum oranını artırıp artırmadığı ise belirsizdir: Bu soruyu yalnızca iki çalışma (204 kişi) incelemiş ve sonuçları farklı yönde çıkmıştır.",
+      },
+      {
+        type: "p",
+        text: "EAU'ya göre tedavi, sperm değerleri bozuk erkeklerde gebelik oranını ve sperm yoğunluğunu artırabilir; sperm hareketi ve şekli üzerindeki yararı daha az nettir. Yüksek dereceli varikosellerde düzelme daha belirgindir. Ameliyat yöntemlerine göre gebelik oranları için [ameliyattan sonra çocuk olur mu?](/varikosel-ameliyati#ameliyattan-sonra-cocuk-olur-mu) bölümüne bakın.",
+      },
+      { type: "h2", text: "Ameliyattan sonra ne zaman hamile kalınır?" },
+      {
+        type: "p",
+        text: "Hemen değil. EAU'ya göre sperm değerlerindeki düzelme ortalama iki sperm üretim döngüsü içinde ortaya çıkar; doğal yolla gebelik çoğunlukla ameliyattan 6 ile 12 ay sonra gerçekleşir. Bu yüzden ilk kontrol sperm analizi genellikle üç ay sonra yapılır. Ayrıntılar: [kontroller ve sperm analizi](/varikosel-ameliyati-sonrasi#kontroller-ve-sperm-analizi).",
+      },
+      { type: "h2", text: "Tüp bebekten önce varikosel tedavisi" },
+      {
+        type: "p",
+        text: "Tüp bebek ya da mikroenjeksiyon (ICSI) planlanan çiftlerde varikosel tedavisinin yeri tartışmalıdır. EAU'nun aktardığı, dört geriye dönük çalışmayı ve 870 mikroenjeksiyon denemesini birleştiren bir meta-analizde, mikroenjeksiyondan önce varikosel ameliyatı olan erkeklerin eşlerinde gebelik ve canlı doğum oranları daha yüksek bulunmuştur. EAU kanıtları, tedavinin yardımcı üreme yöntemlerinin sonuçlarını iyileştirebileceği düzeyinde değerlendirir.",
+      },
+      {
+        type: "p",
+        text: "Karar verirken ameliyatın tüp bebeği en az altı ay geciktireceği ve kadın partnerin yaşı göz önüne alınır.",
+      },
+      { type: "h2", text: "Sperm DNA hasarı" },
+      {
+        type: "p",
+        text: "Varikosel, sperm DNA'sındaki hasarın (DNA fragmantasyonu) artmasıyla ilişkilidir. EAU'nun aktardığı ve 1.070 erkeği kapsayan bir meta-analizde DNA hasarı ameliyattan sonra azalmış; azalma, başlangıçta hasarı yüksek olanlarda daha belirgin bulunmuştur.",
+      },
+      {
+        type: "p",
+        text: "EAU, DNA hasarı yüksek olan ve kısırlığının başka açıklaması bulunmayan ya da tüp bebek denemeleri başarısız olan erkeklerde ameliyatın düşünülebileceğini belirtir; tekrarlayan düşükler, embriyonun gelişmemesi ya da tutunmaması da buna dahildir. Bu zayıf bir öneridir. NICE ise sperm DNA bütünlüğünü düzeltmek için takviye, antioksidan ya da ilaç önermez.",
+      },
+      { type: "h2", text: "Spermsiz erkekte (azospermi) varikosel" },
+      {
+        type: "p",
+        text: "Menide hiç sperm bulunmayan ve bunun nedeni bir tıkanıklık olmayan erkeklerde (tıkanıklığa bağlı olmayan azospermi) kılavuzlar farklı vurgular yapar. EAU'nun aktardığı meta-analizlerde varikosel ameliyatından sonra bu erkeklerin yaklaşık yüzde 44'ünün (çalışmalara göre yüzde 21-55) menisinde sperm görülmüştür. EAU'ya göre kanıtın kalitesi düşüktür ve risk ile yarar hastayla ayrıntılı konuşulmalıdır.",
+      },
+      {
+        type: "p",
+        text: "AUA/ASRM, bu konuda kontrol gruplu ve yüksek kaliteli çalışma olmadığını vurgular. Aktardığı bir çalışmada ameliyattan sonra cerrahi sperm aramaya gerek bırakmayacak kadar hareketli sperm yalnızca erkeklerin yüzde 9,6'sında görülmüştür. Kılavuza göre bu çiftlere, tüp bebekten önce varikosel tedavisini destekleyen kesin bir kanıt olmadığı anlatılmalıdır.",
+      },
+      { type: "h2", text: "Varikosel testosteronu düşürür mü?" },
+      {
+        type: "p",
+        text: "EAU'ya göre varikoseli ve düşük testosteronu (hipogonadizm) olan erkekler tedaviden yararlanabilir. 712 erkeği kapsayan bir meta-analizde testosteron düzeyi ameliyattan sonra ortalama 34 ng/dL yükselmiş; testosteronu düşük olanlarda tedavi edilmeyenlere göre fark ortalama 106 ng/dL bulunmuştur. EAU bu sonuçların dikkatle yorumlanması gerektiğini ve tam yararın ileriye dönük randomize çalışmalarla doğrulanması gerektiğini belirtir.",
+      },
+      { type: "h2", text: "Vitamin ve takviyeler işe yarar mı?" },
+      {
+        type: "p",
+        text: "Antioksidan ve vitamin takviyelerinin varikosele bağlı kısırlıktaki yararı belirsizdir ve hiçbiri varikoseli düzeltmez. Çalışmalar ve kılavuzların görüşü için [vitaminler, çinko ve antioksidanlar](/varikosel-bitkisel-tedavi#vitaminler-cinko-ve-antioksidanlar) bölümüne bakın.",
+      },
+      { type: "h2", text: "Ne zaman doktora başvurmalı?" },
+      {
+        type: "p",
+        text: "EAU'ya göre kısırlık, düzenli ve korunmasız ilişkiye rağmen 12 ay içinde gebelik olmamasıdır. Bu süre dolduysa çift birlikte değerlendirilmelidir; erkekte muayene ve sperm analizi yapılır. Çocuk isteğinden bağımsız olarak varikosele bağlı ağrı ya da testiste küçülme varsa da bir üroloji uzmanına başvurun.",
       },
     ],
   },
@@ -1725,7 +1816,7 @@ export const ARTICLES = [
           },
           {
             q: "Varikosel kısırlık yapar mı?",
-            a: "Her zaman değil. Varikoseli olan erkeklerin çoğu çocuk sahibi olabilir. Bazı erkeklerde ise sperm sayısını, hareketini ve şeklini olumsuz etkileyebilir.",
+            a: "Her zaman değil. Varikoseli olan erkeklerin çoğu çocuk sahibi olabilir. Bazı erkeklerde ise sperm sayısını, hareketini ve şeklini olumsuz etkileyebilir. Ayrıntılar: [varikosel ve kısırlık](/varikosel-ve-kisirlik).",
           },
           {
             q: "Varikosel ameliyatı şart mı?",

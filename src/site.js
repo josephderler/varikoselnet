@@ -300,6 +300,18 @@ export const SOURCES = {
     label: "Garolla ve ark., Human Reproduction (2013): Saunanın sperm üretimine etkisi",
     url: "https://pubmed.ncbi.nlm.nih.gov/23411620/",
   },
+  cochraneVx2021: {
+    type: "study",
+    label:
+      "Persad ve ark., Cochrane Database of Systematic Reviews (2021): Kısırlıkta varikoselin cerrahi ya da radyolojik tedavisi, 48 çalışmanın derlemesi",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8408310/",
+  },
+  asrmPart2: {
+    type: "guideline",
+    label:
+      "AUA/ASRM: Erkeklerde kısırlığın tanı ve tedavisi, kılavuz bölüm II (ASRM sitesindeki açık metin)",
+    url: "https://www.asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-aua-asrm-guideline-part2/",
+  },
   tskSaglik: {
     type: "regulation",
     label:

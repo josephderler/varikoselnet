@@ -57,6 +57,14 @@ const QUESTIONS = [
     href: "/varikosel-ameliyati-sonrasi#damarlar-ne-zaman-kaybolur",
   },
   {
+    q: "Varikosel ameliyatından sonra ne zaman hamile kalınır?",
+    href: "/varikosel-ve-kisirlik#ameliyattan-sonra-ne-zaman-hamile-kalinir",
+  },
+  {
+    q: "Tüp bebekten önce varikosel ameliyatı gerekir mi?",
+    href: "/varikosel-ve-kisirlik#tup-bebekten-once-varikosel-tedavisi",
+  },
+  {
     q: "Varikosel askerliğe engel mi?",
     href: "/varikosel-askerlik-polis-pilot#varikosel-askerlige-engel-mi",
   },

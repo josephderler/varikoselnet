@@ -312,6 +312,12 @@ export const SOURCES = {
       "AUA/ASRM: Erkeklerde kısırlığın tanı ve tedavisi, kılavuz bölüm II (ASRM sitesindeki açık metin)",
     url: "https://www.asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-aua-asrm-guideline-part2/",
   },
+  whoIcd10: {
+    type: "regulation",
+    label:
+      "Dünya Sağlık Örgütü (DSÖ): ICD-10 hastalık sınıflaması, I86.1 Skrotal varisler (2019 sürümü)",
+    url: "https://icd.who.int/browse10/2019/en#/I86.1",
+  },
   tskSaglik: {
     type: "regulation",
     label:

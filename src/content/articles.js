@@ -22,19 +22,23 @@ export const ARTICLES = [
     condition: {
       associatedAnatomy: "Pampiniform pleksus",
       possibleComplication:
-        "Testiste küçülme, sperm değerlerinde bozulma ve çocuk sahibi olmada güçlük",
+        "Testiste küçülme, sperm değerlerinde bozulma, çocuk sahibi olmada güçlük ve düşük testosteron",
     },
     h1: "Varikosel nedir?",
-    lead: "Varikosel, skrotumun (testis torbası) içindeki toplardamarların genişleyip kıvrımlı hale gelmesidir. Bacaklardaki varislere benzer ve erkeklerde sık görülür.",
+    lead: "Varikosel, skrotumun (testis torbası) içindeki toplardamarların genişleyip kıvrımlı hale gelmesidir. Bacaklardaki varislere benzer ve erkeklerin yaklaşık yüzde 15'inde görülür. Çoğu zaman zararsızdır; ağrı, testiste küçülme ya da çocuk sahibi olmada güçlük yapıyorsa tedavi gündeme gelir.",
     summary:
-      "Testis toplardamarlarının genişlemesi. Ne kadar yaygın, neden sol tarafta, ne zaman önemli?",
-    sources: ["medlineplus", "eauSrh", "pauroso2011"],
+      "Testis toplardamarlarının genişlemesi. Ne kadar yaygın, neden sol tarafta, türleri, ne zaman önemli?",
+    sources: ["medlineplus", "eauSrh", "pauroso2011", "clevelandVaricocele", "whoIcd10"],
     related: ["varikosel-belirtileri", "varikosel-nedenleri", "varikosel-tanisi"],
     blocks: [
       { type: "h2", text: "Kısa tanım" },
       {
         type: "p",
-        text: "Testislerden kalbe kan taşıyan toplardamarlar, sperm kordonu boyunca uzanan ve pampiniform pleksus adı verilen bir damar ağı oluşturur. Bu damarların içindeki küçük kapakçıklar iyi çalışmadığında kan geriye doğru birikir. Damarlar zamanla genişler ve kıvrılır. Bu duruma varikosel denir.",
+        text: "Testislerden kalbe kan taşıyan toplardamarlar, sperm kordonu boyunca uzanan ve pampiniform pleksus adı verilen bir damar ağı oluşturur. Sperm kordonu, testisi yerinde tutan ve damarları taşıyan yapıdır. Bu damarların içindeki küçük kapakçıklar iyi çalışmadığında kan geriye doğru birikir. Damarlar zamanla genişler ve kıvrılır. Bu duruma varikosel denir.",
+      },
+      {
+        type: "p",
+        text: "Avrupa Üroloji Derneği (EAU) varikoseli doğuştan gelen ve sık görülen bir yapısal farklılık olarak tanımlar. Cleveland Clinic'e göre birçok varikoselin doğuştan olduğu düşünülür ve çoğu ergenlik yıllarında fark edilir. Bunun, ergenlikte cinsel organlara giden kan akımının artmasıyla ilgili olabileceği düşünülmektedir.",
       },
       {
         type: "figure",
@@ -48,16 +52,16 @@ export const ARTICLES = [
       { type: "h2", text: "Ne kadar yaygın?" },
       {
         type: "p",
-        text: "Avrupa Üroloji Derneği (EAU) verilerine göre varikosel erkeklerin yaklaşık yüzde 15'inde görülür. Çocuk sahibi olmakta güçlük çeken erkeklerde bu oran belirgin şekilde daha yüksektir.",
+        text: "EAU verilerine göre varikosel erkeklerin yaklaşık yüzde 15'inde görülür. Bu oran sperm analizi bozuk çıkan erkeklerde yüzde 25'e, kısırlık nedeniyle başvuran erkeklerde yüzde 35-40'a çıkar. Yine de varikoseli olan erkeklerin çoğu çocuk sahibi olabilir; ayrıntılar için [varikosel ve kısırlık](/varikosel-ve-kisirlik) sayfasına bakın.",
       },
       {
         type: "p",
-        text: "Varikosel çoğunlukla ergenlik döneminde ortaya çıkar ve yavaş gelişir. 15 ile 25 yaş arasındaki erkeklerde daha sık fark edilir.",
+        text: "MedlinePlus'a göre varikosel çoğunlukla yavaş gelişir ve 15 ile 25 yaş arasındaki erkeklerde daha sık görülür. 2011 tarihli bir ultrason çalışması ergenlerde yaklaşık yüzde 15, yetişkinlerde yüzde 10-15 sıklık bildirir.",
       },
       { type: "h2", text: "Neden çoğunlukla sol tarafta görülür?" },
       {
         type: "p",
-        text: "Varikosellerin büyük çoğunluğu sol taraftadır. Sol testis toplardamarı daha uzun bir yol izler ve sol böbrek toplardamarına neredeyse dik açıyla bağlanır. Bu yapı sol taraftaki damarlarda basıncı artırır. Varikosel her iki tarafta birden de görülebilir.",
+        text: "Kapakçık yetmezliğine bağlı varikosellerin yaklaşık yüzde 85'i sol taraftadır. Sol testis toplardamarı daha uzun bir yol izler ve sol böbrek toplardamarına neredeyse dik açıyla bağlanır; böbrek toplardamarındaki basınç geriye, testis toplardamarına yansır. Sağ testis toplardamarı ise alt ana toplardamara dar bir açıyla açılır ve buradaki akım boşalmayı kolaylaştırır. Varikosel her iki tarafta birden de görülebilir.",
       },
       {
         type: "figure",
@@ -68,22 +72,37 @@ export const ARTICLES = [
         caption:
           "Şematik çizim, kişiye karşıdan bakılıyormuş gibi çizilmiştir: kişinin sol tarafı görselin sağındadır. Sol testis toplardamarı sol böbrek toplardamarına dik açıyla bağlanır; sağdaki ise doğrudan alt ana toplardamara (vena kava) dar bir açıyla açılır. Kaynak: Pauroso ve ark., Journal of Ultrasound (2011).",
       },
+      { type: "h2", text: "Birincil ve ikincil varikosel" },
+      {
+        type: "p",
+        text: "Varikoselin büyük çoğunluğu birincildir: Neden, testis toplardamarındaki kapakçıkların yetersiz kalması ve kanın geriye akmasıdır. İkincil varikosel ise testis toplardamarındaki basıncı artıran başka bir durumdan kaynaklanır. 2011 tarihli ultrason çalışmasının saydığı nedenler arasında böbrekte idrar birikmesi (hidronefroz), karaciğer sirozuna bağlı damar basıncı artışı, karın içindeki ya da karın arka duvarındaki tümörler ve sol böbrek toplardamarının iki atardamar arasında sıkışması (fındıkkıran fenomeni) vardır.",
+      },
+      {
+        type: "p",
+        text: "Bu yüzden ileri yaşta aniden ortaya çıkan ya da yalnızca sağ tarafta görülen varikoselde karın ve böbrekler de incelenir. Risk faktörleri için [varikosel neden olur?](/varikosel-nedenleri) sayfasına bakın.",
+      },
+      { type: "h2", text: "Varikosel türleri ve dereceleri" },
+      {
+        type: "p",
+        text: "Muayeneyle elle hissedilen ya da görülen varikosele klinik varikosel, yalnızca Doppler ultrasonla saptanan varikosele subklinik varikosel denir. Klinik varikosel muayene bulgusuna göre 1, 2 ve 3. derece olarak sınıflandırılır; 3. derece dışarıdan görülen en büyük varikoseldir. Ultrason raporlarında görülen 4. ve 5. derece ise genellikle ayrı bir ultrason sınıflamasına aittir. Ayrıntılar: [varikosel dereceleri](/varikosel-dereceleri).",
+      },
       { type: "h2", text: "Varikosel tehlikeli mi?" },
       {
         type: "p",
-        text: "Varikosel çoğu zaman zararsızdır ve birçok erkekte hiçbir şikayete yol açmaz. Şu durumlarda önem kazanır:",
+        text: "Varikosel hayatı tehdit eden bir hastalık değildir ve çoğu zaman zararsızdır. MedlinePlus'a göre testis büyüklüğünde bir değişiklik ya da doğurganlıkla ilgili bir sorun yoksa çoğu zaman tedavi gerekmez. EAU'ya göre varikosel şu durumlarla ilişkili olabilir:",
       },
       {
         type: "ul",
         items: [
-          "Günlük yaşamı etkileyen ağrı ya da ağırlık hissi",
-          "Varikosel tarafındaki testisin küçülmesi",
+          "Varikosel tarafındaki testisin büyümesinde ve gelişmesinde geri kalma",
           "Sperm değerlerinde bozulma ve çocuk sahibi olmada güçlük",
+          "Ağrı ya da ağırlık hissi",
+          "Düşük testosteron (hipogonadizm)",
         ],
       },
       {
         type: "p",
-        text: "Bu durumlarda bir üroloji uzmanı, tedavinin gerekip gerekmediğini değerlendirir.",
+        text: "Bu durumlarda bir üroloji uzmanı, tedavinin gerekip gerekmediğini değerlendirir. Belirtiler için [varikosel belirtileri](/varikosel-belirtileri), tedavi seçenekleri için [varikosel tedavisi](/varikosel-tedavisi) sayfasına bakın.",
       },
       {
         type: "warn",
@@ -92,7 +111,17 @@ export const ARTICLES = [
       { type: "h2", text: "Varikosel ile varis aynı şey mi?" },
       {
         type: "p",
-        text: "Mekanizma benzerdir: İki durumda da toplardamar kapakçıkları yetersiz kalır ve damarlar genişler. Farkı yerleşim yeridir. Varikosel testis damarlarında görülür ve sperm üretimini etkileyebildiği için ayrıca değerlendirilir.",
+        text: "Mekanizma benzerdir: İki durumda da toplardamar kapakçıkları yetersiz kalır ve damarlar genişler. Farkı yerleşim yeridir. Varikosel testis damarlarında görülür ve sperm üretimini etkileyebildiği için ayrıca değerlendirilir. Dünya Sağlık Örgütü'nün hastalık sınıflamasında da varikosel, vücudun başka yerlerindeki varislerle aynı başlık altındadır.",
+      },
+      { type: "h2", text: "Varikoselin ICD-10 kodu nedir?" },
+      {
+        type: "p",
+        text: "Dünya Sağlık Örgütü'nün ICD-10 hastalık sınıflamasında varikosel, I86.1 (skrotal varisler) kodunun altında yer alır. Bu kod, dolaşım sistemi hastalıkları bölümündeki \"başka yerlerdeki varisler\" (I86) başlığına bağlıdır.",
+      },
+      { type: "h2", text: "Varikosel önlenebilir mi?" },
+      {
+        type: "p",
+        text: "Bilinen bir önleme yöntemi yoktur. Cleveland Clinic'e göre varikoselin neden geliştiği tam olarak bilinmediği için nasıl önleneceği de bilinmemektedir. Spor, ağır kaldırma ve iç çamaşırı hakkında doğru bilinen yanlışlar için [varikosel ve spor](/varikosel-ve-spor) sayfasına bakın.",
       },
     ],
   },
@@ -109,14 +138,15 @@ export const ARTICLES = [
         "Skrotumda dolgunluk ya da ağırlık hissi",
         "Künt, sızlayan testis ağrısı",
         "Elle hissedilen kıvrımlı damarlar",
+        "Testisin üstünde küçük bir yumru",
         "Testiste küçülme",
       ],
     },
     h1: "Varikosel belirtileri",
-    lead: "Birçok erkekte varikosel hiçbir belirti vermez. Çoğu zaman rutin bir muayenede ya da çocuk sahibi olamama nedeniyle yapılan araştırmada fark edilir.",
+    lead: "Birçok erkekte varikosel hiçbir belirti vermez; çoğu zaman rutin bir muayenede ya da çocuk sahibi olamama nedeniyle yapılan araştırmada fark edilir. Belirti verdiğinde en sık görülenler skrotumda ağırlık hissi, künt bir ağrı ve testisin üstünde ele gelen yumuşak, kıvrımlı damarlardır.",
     summary:
-      "Ağırlık hissi, künt ağrı, kıvrımlı damarlar, testiste küçülme. Hangi belirtide doktora gitmeli?",
-    sources: ["medlineplus", "eauSrh"],
+      "Ağırlık hissi, künt ağrı, kıvrımlı damarlar, testiste küçülme. Elle nasıl hissedilir, hangi belirtide doktora gitmeli?",
+    sources: ["medlineplus", "eauSrh", "clevelandVaricocele", "paickChoi2019", "nhsTesticularCancer"],
     related: ["varikosel-agrisi", "varikosel-fitik-hidrosel-farki", "varikosel-tanisi"],
     blocks: [
       { type: "h2", text: "Sık görülen belirtiler" },
@@ -125,20 +155,45 @@ export const ARTICLES = [
         items: [
           "Skrotumda dolgunluk ya da ağırlık hissi",
           "Genellikle sol tarafta, künt ve sızlayan bir ağrı",
-          "Uzun süre ayakta kalınca, sıcakta ya da ağır efordan sonra artan, sırtüstü yatınca azalan rahatsızlık",
+          "Uzun süre ayakta kalınca, ıkınınca ya da egzersizden sonra artan, sırtüstü yatınca azalan rahatsızlık",
           "Testisin üst kısmında elle hissedilen, yumuşak ve kıvrımlı bir yapı (sıklıkla 'solucan dolu torba' diye tarif edilir)",
+          "Testisin hemen üstünde küçük bir yumru ya da skrotumda ağrısız bir şişlik",
           "Büyük varikosellerde cilt altından görülebilen kıvrımlı damarlar",
         ],
+      },
+      { type: "h2", text: "Varikoselin çoğu belirti vermez" },
+      {
+        type: "p",
+        text: "Cleveland Clinic'e göre varikosellerin çoğu belirti vermez; MedlinePlus da bazı erkeklerde hiçbir şikayet olmadığını belirtir. Ağrı, varikoseli olan erkeklerin yaklaşık yüzde 2 ile 10'unda görülür. Belirti olmaması varikoselin önemsiz olduğu anlamına gelmez: Bazı erkeklerde tek bulgu, çocuk sahibi olamama nedeniyle yapılan araştırmada ortaya çıkar.",
+      },
+      { type: "h2", text: "Varikosel elle nasıl hissedilir?" },
+      {
+        type: "p",
+        text: "Büyük bir varikosel, testisin üstünde ve sperm kordonu boyunca yumuşak, kıvrımlı bir damar yumağı gibi hissedilir. Cleveland Clinic bu dokuyu spagettiye benzetir; Türkçede \"solucan dolu torba\" benzetmesi de kullanılır. Küçük varikoseller ise elle hiç fark edilmeyebilir.",
+      },
+      {
+        type: "p",
+        text: "Varikosel ayakta dururken ve ıkınırken belirginleşir. MedlinePlus'a göre sırtüstü yatınca görülmeyebilir ya da ele gelmeyebilir. Doktor da muayeneyi ayakta yapar ve sizden ıkınmanızı ister (Valsalva manevrası). Muayene bulgusuna göre verilen dereceler için [varikosel dereceleri](/varikosel-dereceleri#muayeneye-gore-dereceler) sayfasına bakın.",
       },
       { type: "h2", text: "Testiste küçülme" },
       {
         type: "p",
-        text: "Varikosel olan taraftaki testis zamanla diğerinden küçük kalabilir. Bu bulgu özellikle ergenlerde tedavi kararını etkileyen başlıca ölçütlerden biridir.",
+        text: "Varikosel olan taraftaki testis zamanla diğerinden küçük kalabilir. Bu bulgu özellikle ergenlerde tedavi kararını etkileyen başlıca ölçütlerden biridir. Avrupa Üroloji Derneği'ne (EAU) göre ergenlerde altı ay arayla yapılan iki kontrolde de iki testis arasında 2 mL'den ya da yüzde 20'den fazla hacim farkı bulunması tedavi nedenidir. Ayrıntılar: [ergenlerde varikosel](/ergenlerde-varikosel).",
       },
       { type: "h2", text: "Çocuk sahibi olmada güçlük" },
       {
         type: "p",
-        text: "Bazı erkeklerde tek belirti, çocuk sahibi olmakta yaşanan güçlüktür. Varikosel sperm sayısını, hareketini ve şeklini olumsuz etkileyebilir.",
+        text: "Bazı erkeklerde tek belirti, çocuk sahibi olmakta yaşanan güçlüktür. Varikosel sperm sayısını, hareketini ve şeklini olumsuz etkileyebilir. EAU'ya göre kısırlık nedeniyle başvuran erkeklerin yüzde 35-40'ında varikosel bulunur; yine de varikoseli olan erkeklerin çoğu çocuk sahibi olabilir. Ayrıntılar: [varikosel ve kısırlık](/varikosel-ve-kisirlik).",
+      },
+      { type: "h2", text: "Cinsel isteksizlik ya da sertleşme sorunu yapar mı?" },
+      {
+        type: "p",
+        text: "Cleveland Clinic'e göre varikoselin sertleşme sorununa yol açtığını kesin olarak söyleyecek kadar araştırma yoktur, ancak bir bağlantı olabilir. Büyük varikoseller ise düşük testosteron riskini artırabilir; düşük testosteron cinsel isteği azaltabilir. Testosteron ve tedaviyle ilgili veriler için [varikosel testosteronu düşürür mü?](/varikosel-ve-kisirlik#varikosel-testosteronu-dusurur-mu) bölümüne bakın.",
+      },
+      { type: "h2", text: "Belirtiler hangi yaşta başlar?" },
+      {
+        type: "p",
+        text: "Varikosel çoğunlukla yavaş gelişir. MedlinePlus'a göre 15 ile 25 yaş arasındaki erkeklerde daha sık görülür. Cleveland Clinic'e göre çoğu zaman ergenlik yıllarında fark edilir; bunun, ergenlikte cinsel organlara giden kan akımının artmasıyla ilgili olabileceği düşünülür. Gençlerde nasıl takip edildiği için [ergenlerde varikosel](/ergenlerde-varikosel) sayfasına bakın.",
       },
       { type: "h2", text: "Varikosel ağrısı nasıl bir ağrıdır?" },
       {
@@ -153,17 +208,21 @@ export const ARTICLES = [
       {
         type: "ul",
         items: [
-          "Skrotumda yeni fark ettiğiniz bir şişlik ya da kitle varsa",
+          "Skrotumda ya da testisinizde yeni fark ettiğiniz bir şişlik ya da yumru varsa",
           "Ağrı geçmiyor ya da günlük yaşamınızı etkiliyorsa",
           "İki testis arasında belirgin boyut farkı varsa",
           "Bir yıl boyunca düzenli ve korunmasız ilişkiye rağmen gebelik olmadıysa",
           "Varikosel aniden ortaya çıktıysa, yalnızca sağ taraftaysa ya da yatınca kaybolmuyorsa",
         ],
       },
+      {
+        type: "p",
+        text: "Yetişkinlerde üroloji uzmanına başvurabilirsiniz. Muayene, Doppler ultrason ve sperm analizinin nasıl yapıldığı için [varikosel tanısı](/varikosel-tanisi) sayfasına bakın.",
+      },
       { type: "h2", text: "Benzer belirti veren durumlar" },
       {
         type: "p",
-        text: "Skrotumdaki şişlik hidrosel (testis çevresinde sıvı birikmesi), epididim kisti, kasık fıtığı ya da testis tümörü gibi başka nedenlerden de kaynaklanabilir. Kesin ayrım muayene ve ultrason ile yapılır. Farklar için [varikosel, fıtık ve hidrosel farkı](/varikosel-fitik-hidrosel-farki) sayfasına bakın.",
+        text: "Skrotumdaki şişlik hidrosel (testis çevresinde sıvı birikmesi), epididim kisti, kasık fıtığı ya da testis tümörü gibi başka nedenlerden de kaynaklanabilir. Testis kanseri çoğunlukla ağrısızdır; bu yüzden ağrı olmasa da testisteki her yeni yumru muayene edilmelidir. Kesin ayrım muayene ve ultrason ile yapılır. Farklar için [varikosel, fıtık ve hidrosel farkı](/varikosel-fitik-hidrosel-farki) sayfasına bakın.",
       },
     ],
   },
@@ -1010,90 +1069,155 @@ export const ARTICLES = [
     navTitle: "Tedavi",
     title: "Varikosel Tedavisi: Nasıl Geçer, Ameliyat Şart mı?",
     description:
-      "Her varikosel tedavi gerektirmez. Kimlere önerilir, mikrocerrahi, laparoskopi ve embolizasyon nasıl farklıdır, riskleri nelerdir?",
+      "Her varikosel tedavi gerektirmez. Kimlere önerilir, tedavi edilmezse ne olur, mikrocerrahi, laparoskopi ve embolizasyon arasında nasıl seçim yapılır?",
     published: "2026-11-07",
-    updated: "2026-11-07",
+    updated: "2026-12-17",
     condition: {
       possibleTreatment: [
         "Mikrocerrahi varikoselektomi",
         "Laparoskopik varikoselektomi",
+        "Açık varikoselektomi",
         "Perkütan embolizasyon",
+        "Skleroterapi",
       ],
     },
     h1: "Varikosel tedavisi",
-    lead: "Her varikosel tedavi gerektirmez. Şikayeti olmayan, sperm değerleri normal olan ve testis büyüklüğü korunan erkeklerde genellikle izlem yeterlidir.",
+    lead: "Her varikosel tedavi gerektirmez. Şikayeti olmayan, sperm değerleri normal olan ve testis büyüklüğü korunan erkeklerde genellikle izlem yeterlidir. Tedavi gerektiğinde seçenekler ameliyat (en etkilisi mikrocerrahi) ve damarın içinden yapılan embolizasyondur; varikoseli ortadan kaldıran bir ilaç yoktur.",
     summary:
-      "Kimlere tedavi gerekir? Mikrocerrahi, laparoskopi ve embolizasyonun karşılaştırması.",
-    sources: ["eauSrh", "aua", "medlineplus"],
+      "Kimlere tedavi gerekir, tedavi edilmezse ne olur? Mikrocerrahi, laparoskopi ve embolizasyon arasında seçim.",
+    sources: [
+      "eauSrh",
+      "aua",
+      "asrmPart2",
+      "nice",
+      "cochraneVx2021",
+      "medlineplus",
+      "clevelandVaricocele",
+      "bausOpen",
+      "cuhLap",
+      "cuhEmbo",
+    ],
     related: [
       "varikosel-ameliyati",
       "varikosel-ameliyati-sonrasi",
       "varikosel-ve-kisirlik",
     ],
     blocks: [
-      { type: "h2", text: "Tedavi ne zaman düşünülür?" },
+      { type: "h2", text: "Kimlere tedavi gerekir?" },
       {
         type: "ul",
         items: [
-          "Muayeneyle hissedilen varikoseli olan, sperm değerleri bozuk olan ve çocuk sahibi olmaya çalışan erkeklerde",
-          "Geçmeyen ve günlük yaşamı etkileyen [ağrıda](/varikosel-agrisi)",
-          "Ergenlerde, varikosel tarafındaki testisin belirgin şekilde küçük kalmasında",
+          "Çocuk sahibi olmaya çalışan, muayeneyle hissedilen varikoseli ve bozuk sperm değerleri olan erkekler. Avrupa (EAU), Amerikan (AUA/ASRM) ve İngiliz (NICE) kılavuzları bu konuda aynı görüştedir. Ayrıntılar: [varikosel ve kısırlık](/varikosel-ve-kisirlik).",
+          "Geçmeyen ve günlük yaşamı etkileyen [ağrısı](/varikosel-agrisi) olanlar.",
+          "Ergenlerde, varikosel tarafındaki testisin altı ay arayla yapılan iki kontrolde de belirgin şekilde küçük kalması (EAU'ya göre 2 mL'den ya da yüzde 20'den fazla fark). Ayrıntılar: [ergenlerde varikosel](/ergenlerde-varikosel).",
+          "Belirgin varikoseli ve düşük testosteronu (hipogonadizm) olan erkekler: EAU'ya göre ameliyat önerilebilir, ancak yararının tam olarak ortaya konması için ileriye dönük randomize çalışmalar gerekir.",
         ],
       },
       {
         type: "p",
-        text: "Tedavi kararı kişiye özeldir ve bir üroloji uzmanıyla birlikte verilir.",
+        text: "Tedavi kararı kişiye özeldir ve bir üroloji uzmanıyla birlikte verilir. Cleveland Clinic'e göre şikayet yapmayan ve doğurganlığı etkilemeyen bir varikosel tedavi gerektirmeyebilir; tedavi olup olmamaya sonuçta kişi kendisi karar verir.",
+      },
+      { type: "h2", text: "Kimlere tedavi gerekmez?" },
+      {
+        type: "ul",
+        items: [
+          "Yalnızca ultrasonla görülen, elle hissedilmeyen (subklinik) varikoseli olanlar: EAU ve AUA/ASRM bu durumda kısırlık amacıyla tedaviyi önermez (güçlü öneri).",
+          "Sperm değerleri normal olan erkekler: EAU kısırlık amacıyla tedaviyi önermez (güçlü öneri).",
+          "Şikayeti olmayan, testis büyüklüğü korunan ve çocuk isteğiyle ilgili bir sorunu olmayan erkekler: MedlinePlus'a göre varikosel çoğu zaman zararsızdır ve testis büyüklüğünde bir değişiklik ya da doğurganlık sorunu yoksa çoğu zaman tedavi gerektirmez.",
+        ],
+      },
+      { type: "h2", text: "Tedavi olmazsam ne olur?" },
+      {
+        type: "p",
+        text: "Bu, varikoselin büyüklüğüne ve yol açtığı sorunlara bağlıdır. Cleveland Clinic'e göre şikayet yapmayan ve doğurganlığı etkilemeyen küçük bir varikosel için tedavi önerilmeyebilir; yüksek dereceli bir varikosel ise tedavi edilmezse testislere kalıcı zarar verebilir. Varikoseli olan birçok kişide hiç belirti olmaz, bazılarında yalnızca belirli etkinlikler sırasında hafif bir rahatsızlık görülür.",
+      },
+      {
+        type: "p",
+        text: "EAU'ya göre bazı erkeklerde varikosel, ergenlikten itibaren testiste ilerleyen bir hasarla ve buna bağlı olarak doğurganlıkta azalmayla ilişkilidir. Aynı kılavuz, varikoseli olan ergenlerin çoğunun ileride çocuk sahibi olmakta sorun yaşamadığını da vurgular.",
+      },
+      {
+        type: "p",
+        text: "MedlinePlus'a göre testisteki küçülme, çoğu zaman ancak ergenliğin erken döneminde yapılan ameliyatla düzelir. Bu yüzden gençlerde testis büyümesi düzenli olarak izlenir; çocuk isteği olan yetişkinlerde de sperm analizi yol gösterir.",
       },
       { type: "h2", text: "Ameliyatsız yaklaşım" },
       {
         type: "p",
-        text: "Hafif ağrısı olanlarda önce destekleyici yöntemler denenir: dar kesimli destekleyici iç çamaşırı ya da suspansuar, doktorun önerdiği ağrı kesiciler ve uzun süre ayakta kalmaya ara vermek. Bu yöntemler şikayetleri hafifletir ama genişlemiş damarları düzeltmez. Varikoseli ortadan kaldıran bir ilaç ya da krem yoktur. İlaç, takviye ve bitkisel yöntemler üzerine yapılan çalışmalar için [bitkisel tedavi ve ilaçlar](/varikosel-bitkisel-tedavi) sayfasına bakın.",
+        text: "Hafif ağrısı olanlarda önce destekleyici yöntemler denenir: dar kesimli destekleyici iç çamaşırı ya da suspansuar, havluya sarılmış buz ve doktorun önerdiği ağrı kesiciler. Cleveland Clinic buzu doğrudan cilde koymamayı ve bir seferde 15 dakikadan uzun uygulamamayı, ağrı kesiciye başlamadan önce doktora danışmayı önerir. Bu yöntemler şikayetleri hafifletir ama genişlemiş damarları düzeltmez. Ayrıntılar: [varikosel ağrısına evde ne iyi gelir?](/varikosel-agrisi#evde-ne-iyi-gelir)",
       },
-      { type: "h2", text: "Mikrocerrahi varikoselektomi" },
       {
         type: "p",
-        text: "Kasık bölgesinden ya da kasığın hemen altından yapılan küçük bir kesiyle, ameliyat mikroskobu altında genişlemiş toplardamarlar bağlanır. Mikroskop, testis atardamarının ve lenf damarlarının korunmasına yardımcı olur. Tekrarlama ve hidrosel oranları düşük olduğu için sık tercih edilen yöntemlerden biridir. Genellikle günübirlik yapılır. Yöntemlerin süreleri, tekrarlama ve yan etki oranları için [varikosel ameliyatı](/varikosel-ameliyati) sayfasına bakın.",
+        text: "Varikoseli ortadan kaldıran bir ilaç ya da krem yoktur. İlaç, takviye ve bitkisel yöntemler üzerine yapılan çalışmalar için [bitkisel tedavi ve ilaçlar](/varikosel-bitkisel-tedavi) sayfasına bakın.",
       },
-      { type: "h2", text: "Laparoskopik varikoselektomi" },
+      { type: "h2", text: "Tedavi seçenekleri" },
       {
         type: "p",
-        text: "Karın duvarındaki küçük deliklerden kamera ile girilerek damarlar karın içinde bağlanır. Genel anestezi gerektirir. İki taraflı varikoselde pratik bir seçenek olabilir.",
+        text: "Tedavinin amacı, kanın geri aktığı genişlemiş toplardamarları kapatmaktır. Kan, skrotumdaki diğer sağlıklı toplardamarlara yönelir. Bunun için iki yol vardır: damarların ameliyatla bağlanması ya da damarın içinden kapatılması.",
       },
-      { type: "h2", text: "Perkütan embolizasyon" },
+      { type: "h3", text: "Mikrocerrahi varikoselektomi" },
       {
         type: "p",
-        text: "Girişimsel radyolog tarafından yapılır. Kasıktaki ya da boyundaki bir toplardamardan ince bir kateterle girilir. Röntgen eşliğinde genişlemiş damar küçük bir spiral (koil) ya da tıkayıcı bir madde ile kapatılır. Kesi gerektirmez ve iyileşme hızlıdır. Röntgen ışını kullanılır ve damar yapısı nedeniyle her hastaya uygulanamayabilir.",
+        text: "Kasık bölgesinden ya da kasığın hemen altından yapılan küçük bir kesiyle, ameliyat mikroskobu altında genişlemiş toplardamarlar bağlanır. Mikroskop, testis atardamarının ve lenf damarlarının korunmasına yardımcı olur. EAU'ya göre ameliyat yöntemleri içinde en etkilisidir; tekrarlama ve yan etki oranları en düşüktür, ancak mikrocerrahi eğitimi gerektirir. Genellikle günübirlik yapılır.",
+      },
+      { type: "h3", text: "Laparoskopik ve açık ameliyat" },
+      {
+        type: "p",
+        text: "Laparoskopide karın duvarındaki küçük deliklerden kamerayla girilir ve damarlar karın içinde bağlanır; genel anestezi gerekir. Açık ameliyat ise mikroskop kullanmadan kasıktan ya da karın içinde daha yukarıdan yapılır. EAU'ya göre bu yöntemler geçerli seçeneklerdir, ancak tekrarlama ve hidrosel oranları mikrocerrahiden yüksektir.",
+      },
+      { type: "h3", text: "Embolizasyon ve skleroterapi" },
+      {
+        type: "p",
+        text: "Embolizasyonu girişimsel radyolog yapar: Kasıktaki ya da boyundaki bir toplardamardan ince bir kateterle girilir ve röntgen eşliğinde genişlemiş damar küçük spirallerle (koil) kapatılır. Skleroterapide ise damar, içine verilen ve damarı tıkayan bir ilaçla kapatılır. MedlinePlus'a göre embolizasyonda hastanede gece kalmak gerekmez ve kesi ameliyattan çok daha küçük olduğu için iyileşme daha hızlıdır. Röntgen ışını kullanılır ve damar yapısı nedeniyle işlem her hastada tamamlanamayabilir.",
+      },
+      {
+        type: "p",
+        text: "Yöntemlerin süreleri, anestezi türleri, tekrarlama ve yan etki oranları için [varikosel ameliyatı](/varikosel-ameliyati) sayfasına bakın.",
       },
       { type: "h2", text: "Yöntemlerin karşılaştırması" },
       {
         type: "table",
-        headers: ["Yöntem", "Kim yapar?", "Anestezi", "Öne çıkan özellik"],
+        headers: ["Yöntem", "Kim yapar?", "Anestezi", "Tekrarlama (EAU)", "Öne çıkan özellik"],
         rows: [
           [
             "Mikrocerrahi",
             "Üroloji uzmanı",
-            "Genel ya da bölgesel",
-            "Düşük tekrarlama ve hidrosel oranı",
+            "Genellikle genel; spinal de olabilir",
+            "%0,4",
+            "En düşük tekrarlama ve hidrosel oranı",
           ],
           [
             "Laparoskopik",
             "Üroloji uzmanı",
             "Genel",
-            "İki taraflı varikoselde pratik",
+            "%3-6",
+            "Karın içinden, kamerayla",
           ],
           [
             "Embolizasyon",
             "Girişimsel radyolog",
-            "Lokal, gerekirse sedasyon",
-            "Kesi yok, hızlı dönüş",
+            "Lokal (hasta uyanık)",
+            "%3-11",
+            "Damarın içinden, kateterle; iyileşme hızlı",
           ],
         ],
+      },
+      {
+        type: "p",
+        text: "Oranlar, Avrupa Üroloji Derneği kılavuzunun farklı çalışmalardan derlediği değerlerdir; ekipten ekibe değişir.",
+      },
+      { type: "h2", text: "Hangi yöntem daha iyi?" },
+      {
+        type: "p",
+        text: "EAU'ya göre yöntemleri karşılaştıran büyük, ileriye dönük randomize çalışma yoktur. 2021 tarihli Cochrane derlemesine göre kasık altından yapılan mikrocerrahi, diğer ameliyat yöntemlerine göre gebelik oranını muhtemelen biraz artırır ve tekrarlama riskini azaltır (orta kesinlikte kanıt). Ameliyatın embolizasyondan daha iyi ya da daha kötü olup olmadığı ise gebelik ve tekrarlama açısından belirsizdir.",
+      },
+      {
+        type: "p",
+        text: "Hangi yöntemin uygun olduğu kişiden kişiye değişir ve hekimle birlikte konuşulur. EAU, mikrocerrahinin özel bir eğitim gerektirdiğini, diğer yöntemlerin de geçerli seçenekler olduğunu belirtir. Cerrahınıza ya da girişimsel radyoloğunuza kendi tekrarlama ve yan etki oranlarını sorabilirsiniz.",
       },
       { type: "h2", text: "Olası riskler" },
       {
         type: "ul",
         items: [
-          "Varikoselin tekrarlaması (nüks)",
+          "Varikoselin tekrarlaması ya da geçmemesi",
           "Testis çevresinde sıvı birikmesi (hidrosel)",
           "Enfeksiyon, kanama ya da morarma",
           "Nadiren testis atardamarının zarar görmesi ve testiste küçülme",
@@ -1101,12 +1225,42 @@ export const ARTICLES = [
       },
       {
         type: "p",
-        text: "Risklerin sıklığı yönteme ve uygulayan ekibin deneyimine göre değişir.",
+        text: "Risklerin sıklığı yönteme ve uygulayan ekibin deneyimine göre değişir. Sıklıklar için [varikosel ameliyatı riskli mi?](/varikosel-ameliyati#varikosel-ameliyati-riskli-mi) bölümüne bakın.",
       },
       { type: "h2", text: "Tedaviden ne beklenmeli?" },
       {
+        type: "ul",
+        items: [
+          "Ağrı: EAU'nun aktardığı çalışmalarda ağrı, ameliyattan sonra hastaların yüzde 48 ile 90'ında geçmiştir; herkesin ağrısı tamamen geçmeyebilir.",
+          "Sperm değerleri: Düzelme hemen görülmez. EAU'ya göre düzelme ortalama iki sperm üretim döngüsü içinde ortaya çıkar. İngiliz Üroloji Cerrahları Derneği'ne (BAUS) göre kısırlık nedeniyle ameliyat olanlarda kontrol sperm analizi üç ay sonra yapılır; sperm sayısındaki düzelmenin görülmesi en az bu kadar sürer.",
+          "Gebelik: EAU'ya göre doğal yolla gebelik çoğunlukla ameliyattan 6 ile 12 ay sonra gerçekleşir. Cochrane derlemesine göre tedavi gebelik olasılığını artırabilir, ama sonuç garanti değildir.",
+          "İyileşme: Cleveland Clinic'e göre ameliyattan sonra çoğu kişi altı hafta içinde tamamen iyileşir. BAUS'a göre skrotumdaki şişkin damarlar zamanla belirginliğini yitirir, ama nadiren tamamen kaybolur.",
+        ],
+      },
+      {
         type: "p",
-        text: "Ağrı nedeniyle yapılan tedavide hastaların çoğunda şikayetler azalır, ancak herkesin ağrısı tamamen geçmeyebilir. Kısırlık nedeniyle yapılan tedavide düzelme hemen görülmez. Sperm üretimi yaklaşık üç ay sürdüğü için kontrol sperm analizi genellikle 3 ile 6 ay sonra yapılır.",
+        text: "İyileşme takvimi ve kontroller için [varikosel ameliyatı sonrası](/varikosel-ameliyati-sonrasi), tekrarlama için [varikosel tekrarlar mı?](/varikosel-ameliyati-sonrasi#varikosel-tekrarlar-mi) bölümüne bakın.",
+      },
+      { type: "h2", text: "Doktorunuza sorabileceğiniz sorular" },
+      {
+        type: "ul",
+        items: [
+          "Varikoselim tedavi gerektiriyor mu, yoksa izlemek yeterli mi?",
+          "Tedavi olmazsam şikayetlerim artar ya da varikosel büyür mü?",
+          "Evde şikayetlerimi hafifletmek için neler yapabilirim?",
+          "Varikosel doğurganlığımı etkiler mi, sperm analizi yaptırmalı mıyım?",
+          "Benim için hangi tedavi seçenekleri uygun, neden?",
+          "Tedavi doğurganlığımı ne kadar iyileştirebilir?",
+        ],
+      },
+      {
+        type: "p",
+        text: "Bu sorular Cleveland Clinic'in önerdiği sorulardan uyarlanmıştır. Ameliyat kararı verildiyse sorulabilecek ek sorular için [varikosel ameliyatı](/varikosel-ameliyati#ameliyattan-once-sorulabilecek-sorular) sayfasına bakın.",
+      },
+      { type: "h2", text: "Lazerle ya da ilaçla tedavi olur mu?" },
+      {
+        type: "p",
+        text: "Avrupa Üroloji Derneği kılavuzunda \"lazer\" adıyla ayrı bir varikosel tedavisi yer almaz; ayrıntılar için [lazerle varikosel ameliyatı olur mu?](/varikosel-ameliyati#lazerle-varikosel-ameliyati-olur-mu) bölümüne bakın. Varikoseli ortadan kaldırdığı kanıtlanmış bir ilaç da yoktur.",
       },
     ],
   },

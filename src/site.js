@@ -33,6 +33,10 @@ export const SITE = {
   // IndexNow anahtarı (Bing, Yandex ve diğer IndexNow motorları). Gizli değildir:
   // build sırasında dist/<anahtar>.txt olarak yayınlanır; scripts/indexnow.mjs kullanır.
   indexNowKey: "52aee0fe1ca76d72f666e34ec23e8c5f",
+  // Yandex Webmaster site doğrulaması (meta etiketi yöntemi). Gizli değildir;
+  // yalnızca ana sayfanın <head> bölümüne yazılır (seo.js). Dosya yöntemi bu
+  // sitede çalışmaz: cleanUrls, .html adreslerini yönlendirir.
+  yandexVerification: "dfd17deab1090959",
   // Satılık alan adları (sitede birlikte gösterilir)
   domainsForSale: ["varikosel.net", "varikosel.tr"],
   whatsappHandle: "@heryerdeyim",

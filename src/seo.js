@@ -165,6 +165,9 @@ export function buildHead(path) {
     `<meta name="twitter:image" content="${SITE.url}${og.path}" />`,
     `<meta name="twitter:image:alt" content="${esc(og.alt)}" />`,
   ];
+  if (isHome && SITE.yandexVerification) {
+    tags.push(`<meta name="yandex-verification" content="${SITE.yandexVerification}" />`);
+  }
   if (article) {
     tags.push(
       `<meta property="article:published_time" content="${article.published}" />`,

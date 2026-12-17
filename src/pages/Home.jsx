@@ -12,13 +12,12 @@ const GROUPS = [
     slugs: ["varikosel-nedir", "varikosel-belirtileri", "varikosel-nedenleri"],
   },
   {
-    title: "Tanı ve tedavi",
-    slugs: [
-      "varikosel-tanisi",
-      "varikosel-tedavisi",
-      "varikosel-ameliyati",
-      "varikosel-ameliyati-sonrasi",
-    ],
+    title: "Ağrı, tanı ve dereceler",
+    slugs: ["varikosel-agrisi", "varikosel-tanisi", "varikosel-dereceleri"],
+  },
+  {
+    title: "Tedavi ve ameliyat",
+    slugs: ["varikosel-tedavisi", "varikosel-ameliyati", "varikosel-ameliyati-sonrasi"],
   },
   {
     title: "Özel durumlar",
@@ -36,7 +35,19 @@ const QUESTIONS = [
     q: "Varikosel kısırlık yapar mı?",
     href: "/varikosel-ve-kisirlik#her-varikosel-kisirlik-yapar-mi",
   },
-  { q: "Varikosel kaç derecedir?", href: "/varikosel-tanisi#varikosel-dereceleri" },
+  { q: "Varikosel kaç derecedir?", href: "/varikosel-dereceleri#muayeneye-gore-dereceler" },
+  {
+    q: "Varikosel kaç mm olursa ameliyat gerekir?",
+    href: "/varikosel-dereceleri#kac-mm-olursa-ameliyat-gerekir",
+  },
+  {
+    q: "Varikosel ağrısı nereye vurur?",
+    href: "/varikosel-agrisi#varikosel-agrisi-nereye-vurur",
+  },
+  {
+    q: "Varikosel ağrısına evde ne iyi gelir?",
+    href: "/varikosel-agrisi#evde-ne-iyi-gelir",
+  },
   {
     q: "Varikosel ameliyatı şart mı?",
     href: "/sik-sorulan-sorular#varikosel-ameliyati-sart-mi",
@@ -52,10 +63,6 @@ const QUESTIONS = [
   {
     q: "Ameliyattan sonra damarlar ne zaman kaybolur?",
     href: "/varikosel-ameliyati-sonrasi#damarlar-ne-zaman-kaybolur",
-  },
-  {
-    q: "Varikosel ağrısı nasıl bir ağrıdır?",
-    href: "/varikosel-belirtileri#varikosel-agrisi-nasil-bir-agridir",
   },
 ];
 
@@ -83,9 +90,9 @@ export default function Home() {
             Varikosel rehberi
           </h1>
           <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
-            Belirtiler, dereceler, Doppler ultrason, ameliyat ve embolizasyon,
-            kısırlık ve ameliyat sonrası: uluslararası üroloji kılavuzlarına dayanan
-            sade bilgiler.
+            Belirtiler ve ağrı, dereceler ve Doppler ultrason, ameliyat ve
+            embolizasyon, kısırlık ve ameliyat sonrası: uluslararası üroloji
+            kılavuzlarına dayanan sade bilgiler.
           </p>
 
           <div className="mt-8 max-w-3xl rounded-2xl border border-primary/30 bg-card/70 p-6 backdrop-blur-sm">
@@ -197,9 +204,9 @@ export default function Home() {
           </h2>
           <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
             Bu sayfalar bir hastane, klinik ya da hekim tarafından yazılmamıştır.
-            Avrupa ve Amerikan üroloji derneklerinin kılavuzlarıyla ABD Ulusal Tıp
-            Kütüphanesi'nin hasta bilgilendirme metinlerinin sade bir Türkçe
-            özetidir. Her sayfanın sonunda kullanılan kaynaklar listelenir.
+            Başta Avrupa ve Amerikan üroloji derneklerinin kılavuzları olmak üzere
+            hasta bilgilendirme metinlerinin ve bilimsel çalışmaların sade bir
+            Türkçe özetidir. Her sayfanın sonunda kullanılan kaynaklar listelenir.
           </p>
           <a
             href={POLICY_PAGE.path}

@@ -39,7 +39,7 @@ export default function Article({ article }) {
 
       <article className="mt-8">
         <header>
-          <h1 className="font-serif text-4xl font-medium leading-tight tracking-tight text-foreground md:text-5xl">
+          <h1 className="text-balance font-serif text-4xl font-medium leading-tight tracking-tight text-foreground md:text-5xl">
             {article.h1}
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-muted-foreground">

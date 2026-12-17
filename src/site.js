@@ -57,6 +57,22 @@ export const SOURCES = {
     label: "MedlinePlus (ABD Ulusal Tıp Kütüphanesi): Varicocele",
     url: "https://medlineplus.gov/ency/article/001284.htm",
   },
+  medlineplusTesticlePain: {
+    type: "patient",
+    label: "MedlinePlus (ABD Ulusal Tıp Kütüphanesi): Testicle pain",
+    url: "https://medlineplus.gov/ency/article/003160.htm",
+  },
+  clevelandVaricocele: {
+    type: "patient",
+    label: "Cleveland Clinic: Varicocele",
+    url: "https://my.clevelandclinic.org/health/diseases/15239-varicocele",
+  },
+  esurUs: {
+    type: "guideline",
+    label:
+      "Avrupa Ürogenital Radyoloji Derneği (ESUR-SPIWG): Varikoselin ultrasonla değerlendirilmesi, sistematik derleme ve öneriler (Journal of Ultrasound, 2020)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7588576/",
+  },
   eauSrh: {
     type: "guideline",
     label:
@@ -122,6 +138,23 @@ export const SOURCES = {
     label:
       "Al-Kandari ve ark., Arab Journal of Urology (2018): 100 mikrocerrahi ameliyatlık seri",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5922226/",
+  },
+  pauroso2011: {
+    type: "study",
+    label:
+      "Pauroso ve ark., Journal of Ultrasound (2011): Günlük pratikte varikoselin ultrasonla değerlendirilmesi (Sarteschi sınıflaması)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3558097/",
+  },
+  paickChoi2019: {
+    type: "study",
+    label: "Paick ve Choi, World Journal of Men's Health (2019): Varikosel ve testis ağrısı, derleme",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6305863/",
+  },
+  parkPain2021: {
+    type: "study",
+    label:
+      "Park ve ark., World Journal of Men's Health (2021): Ağrılı varikoselde ameliyat sonucunu öngören etkenler, 14 çalışmanın meta-analizi",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8443985/",
   },
 };
 

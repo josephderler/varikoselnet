@@ -79,11 +79,11 @@ export const ARTICLES = [
   {
     slug: "varikosel-belirtileri",
     navTitle: "Belirtiler",
-    title: "Varikosel Belirtileri: Nasıl Anlaşılır, Ağrısı Nasıldır?",
+    title: "Varikosel Belirtileri Nelerdir? Nasıl Anlaşılır?",
     description:
       "Varikosel çoğu zaman belirti vermez. Ağırlık hissi, künt ağrı, kıvrımlı damarlar ve testiste küçülme: nasıl anlaşılır, ne zaman doktora gidilir?",
     published: "2026-11-07",
-    updated: "2026-11-07",
+    updated: "2026-12-17",
     condition: {
       signOrSymptom: [
         "Skrotumda dolgunluk ya da ağırlık hissi",
@@ -97,7 +97,7 @@ export const ARTICLES = [
     summary:
       "Ağırlık hissi, künt ağrı, kıvrımlı damarlar, testiste küçülme. Hangi belirtide doktora gitmeli?",
     sources: ["medlineplus", "eauSrh"],
-    related: ["varikosel-tanisi", "varikosel-tedavisi", "varikosel-nedir"],
+    related: ["varikosel-agrisi", "varikosel-tanisi", "varikosel-tedavisi"],
     blocks: [
       { type: "h2", text: "Sık görülen belirtiler" },
       {
@@ -123,7 +123,7 @@ export const ARTICLES = [
       { type: "h2", text: "Varikosel ağrısı nasıl bir ağrıdır?" },
       {
         type: "p",
-        text: "Varikosel ağrısı genellikle keskin değil, künt ve sızlayıcıdır. Gün içinde artıp yatınca hafifleyebilir. Ani başlayan şiddetli testis ağrısı varikosele bağlı değildir.",
+        text: "Varikosel ağrısı genellikle keskin değil, künt ve sızlayıcıdır. Gün içinde artıp yatınca hafifleyebilir. Ani başlayan şiddetli testis ağrısı varikoselin tipik belirtisi değildir. Ağrının nereye vurduğu, evde neyin iyi geldiği ve ameliyatın ağrıyı ne kadar geçirdiği için [varikosel ağrısı](/varikosel-agrisi) sayfasına bakın.",
       },
       {
         type: "warn",
@@ -206,13 +206,172 @@ export const ARTICLES = [
     ],
   },
   {
-    slug: "varikosel-tanisi",
-    navTitle: "Tanı ve dereceler",
-    title: "Varikosel Tanısı ve Dereceleri: Muayene ve Doppler Ultrason",
+    slug: "varikosel-agrisi",
+    navTitle: "Varikosel ağrısı",
+    title: "Varikosel Ağrısı: Nasıl Olur, Nereye Vurur, Ne İyi Gelir?",
     description:
-      "Varikosel nasıl teşhis edilir? Ayakta muayene, ıkınma testi, 1-3. derece ve subklinik varikosel, renkli Doppler ultrason ve sperm analizi.",
+      "Varikosel ağrısı genellikle künt ve sızlayıcıdır, ayakta kaldıkça artar. Nereye vurur, evde ne iyi gelir, hangi ağrı acildir, ameliyat ağrıyı geçirir mi?",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    condition: {
+      signOrSymptom: [
+        "Künt, sızlayan ya da zonklayan testis ağrısı",
+        "Skrotumda ağırlık hissi",
+      ],
+      possibleTreatment: ["Mikrocerrahi varikoselektomi", "Perkütan embolizasyon"],
+    },
+    h1: "Varikosel ağrısı",
+    lead: "Varikoseli olan erkeklerin çoğunda ağrı olmaz; ağrı yaklaşık yüzde 2 ile 10'unda görülür. Varikosel ağrısı genellikle künt, sızlayan ya da zonklayan bir ağrıdır. Testiste, skrotumda ya da kasıkta hissedilir; uzun süre ayakta kalınca ve efordan sonra artar, uzanınca çoğu zaman hafifler. Ani başlayan şiddetli testis ağrısı ise acil bir durumun işareti olabilir.",
+    summary:
+      "Nasıl bir ağrıdır, nereye vurur, evde ne iyi gelir, hangi ağrı acildir, ameliyat ağrıyı geçirir mi?",
+    sources: [
+      "paickChoi2019",
+      "parkPain2021",
+      "medlineplusTesticlePain",
+      "clevelandVaricocele",
+      "medlineplus",
+      "eauSrh",
+      "bausOpen",
+    ],
+    related: ["varikosel-belirtileri", "varikosel-tedavisi", "varikosel-ameliyati"],
+    blocks: [
+      { type: "h2", text: "Varikosel ağrısı nasıl bir ağrıdır?" },
+      {
+        type: "p",
+        text: "Varikosel ve testis ağrısı üzerine 2019 tarihli bir derlemeye göre ağrı çoğunlukla künt, sızlayan ya da zonklayan bir ağrıdır. Skrotumda ağırlık hissi olarak da tarif edilir. Nadiren ani, keskin ya da batıcı olabilir.",
+      },
+      {
+        type: "p",
+        text: "Ağrı ve ağırlık hissi egzersizle, hareketle ve uzun süre ayakta kalınca artar. Cleveland Clinic'e göre künt ağrı çoğu zaman uzanınca hafifler. Ağrı her gün aynı şiddette olmayabilir, gelip geçebilir.",
+      },
+      { type: "h2", text: "Varikosel ağrısı nereye vurur?" },
+      {
+        type: "p",
+        text: "Ağrı testiste, skrotumda ya da kasıkta hissedilir. Varikosellerin çoğu sol tarafta olduğu için ağrı da çoğunlukla soldadır. MedlinePlus'a göre testis ağrısı alt karna da yayılabilir.",
+      },
+      { type: "h3", text: "Bele, böbreğe ya da bacağa vurur mu?" },
+      {
+        type: "p",
+        text: "İncelediğimiz kaynaklarda bel, böbrek bölgesi ya da bacak ağrısı varikoselin belirtileri arasında sayılmaz. Öte yandan böbrek ya da idrar yolu taşı ve kasık fıtığı da testiste hissedilen ağrıya yol açabilir. İdrar yolundaki bir taş genellikle tek taraflı, dalgalar halinde gelen bir ağrı yapar. Bu tür ağrıları varikosele bağlamadan önce başka nedenlerin araştırılması gerekir.",
+      },
+      { type: "h2", text: "Hangi ağrı acildir?" },
+      {
+        type: "warn",
+        text: "Ani başlayan ya da şiddetli testis ağrısı, testisin kendi etrafında dönmesinin (torsiyon) işareti olabilir. Torsiyon en sık 10 ile 20 yaş arasında görülür ve hemen tedavi edilmesi gerekir; MedlinePlus'a göre ameliyat 4 saat içinde yapılırsa testislerin çoğu kurtarılabilir. Beklemeden 112'yi arayın ya da en yakın acil servise başvurun.",
+      },
+      {
+        type: "p",
+        text: "MedlinePlus şu durumlarda da beklemeden acil servise başvurmayı önerir:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Skrotuma darbe aldıktan bir saat sonra ağrı ya da şişlik hâlâ sürüyorsa",
+          "Ağrıya bulantı ya da kusma eşlik ediyorsa",
+        ],
+      },
+      {
+        type: "p",
+        text: "Skrotumda yeni bir şişlik ya da sertlik, ateş ya da skrotumda kızarıklık, sıcaklık ve dokununca hassasiyet varsa da hemen doktorunuzu arayın. Testis kanseri çoğunlukla ağrısızdır; bu yüzden ağrı olmasa da her şişlik muayene edilmelidir.",
+      },
+      { type: "h2", text: "Ağrının başka nedenleri" },
+      {
+        type: "p",
+        text: "Testis ağrısı her zaman varikoselden kaynaklanmaz; varikoseli olan birinde ağrının başka bir nedeni de olabilir. Ayırt edilmesi gereken başlıca durumlar şunlardır:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Testis ya da epididim iltihabı (orşit, epididimit)",
+          "Darbe, yaralanma ya da kasıkta kas zorlanması",
+          "Testis çevresinde sıvı birikmesi (hidrosel) ve epididim kisti (spermatosel)",
+          "Kasık fıtığı ve böbrek ya da idrar yolu taşı",
+          "Vazektomi ya da fıtık ameliyatından sonra gelişen ağrı",
+          "Testis tümörü (çoğunlukla ağrısızdır)",
+        ],
+      },
+      {
+        type: "p",
+        text: "Ayrım muayene, ultrason ve gerektiğinde idrar tetkikleriyle yapılır. Varikosel ağrısında tedaviye ameliyatsız yöntemlerle ve bir süre izlemle başlanmasının bir nedeni de budur: Küçük bir darbe ya da kas zorlanması gibi başka nedenlere bağlı ağrı bu sürede geçebilir.",
+      },
+      { type: "h2", text: "Evde ne iyi gelir?" },
+      {
+        type: "p",
+        text: "Varikosel ağrısında tedavi önce ameliyatsız yöntemlerle başlar. Kaynaklarda önerilen adımlar şunlardır:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Destekleyici iç çamaşırı ya da suspansuarla skrotumu desteklemek",
+          "Uzanırken skrotumun altına rulo yapılmış bir havlu koymak",
+          "Bir beze sarılmış buz uygulamak; buzu doğrudan cilde koymamak",
+          "Uzun süre ayakta kalmaya ara vermek, ağrıyı artıran ağır eforu bir süre azaltmak",
+          "Parasetamol ya da ibuprofen gibi reçetesiz ağrı kesiciler. Size uygun olanı doktorunuza ya da eczacınıza sorun; çocuklara aspirin verilmez.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Bu yöntemler şikayeti hafifletebilir ama genişlemiş damarları düzeltmez ve etkileri sınırlıdır. İki çalışmada ameliyatsız yöntemlerle ağrısı geçen ya da hafifleyen hasta oranı yüzde 4,2 (119 hastadan 5'i) ve yüzde 15,2 (99 hastadan 15'i) bulunmuştur.",
+      },
+      { type: "h3", text: "Hangi ilaç iyi gelir?" },
+      {
+        type: "p",
+        text: "Varikoseli ortadan kaldıran bir ilaç yoktur; ağrı kesiciler yalnızca şikayeti hafifletir. Toplardamar ilaçlarından mikronize saflaştırılmış flavonoid fraksiyonu (MPFF), ağrılı varikoseli olan 16 hastalık küçük bir çalışmada altı ay kullanılmış, güvenli ve etkili bulunmuştur. Derlemenin yazarlarına göre bu sonuç randomize ve plasebo kontrollü bir çalışmayla doğrulanmadan ilaç önerilemez.",
+      },
+      {
+        type: "p",
+        text: "Antioksidanlar, hormon ilaçları ve geleneksel Çin tıbbından bazı ürünler varikosele bağlı kısırlıkta denenmiştir; aynı derlemeye göre bunların varikosel ağrısına etkisini inceleyen bir çalışma yoktur. Bir ilaca ya da takviyeye başlamadan önce doktorunuza danışın.",
+      },
+      { type: "h2", text: "Varikosel ağrısı kaç gün sürer?" },
+      {
+        type: "p",
+        text: "Varikosel ağrısının belirli bir süresi yoktur. Genişlemiş damarlar kendiliğinden düzelmediği için ağrı dönem dönem tekrarlayabilir; gün içinde ayakta kaldıkça artıp dinlenince azalabilir. En az üç ay süren, sürekli ya da aralıklı olup günlük yaşamı etkileyen skrotum ağrısına kronik skrotum ağrısı denir.",
+      },
+      { type: "h2", text: "Ameliyat ağrıyı geçirir mi?" },
+      {
+        type: "p",
+        text: "Ameliyatsız yöntemlere yanıt vermeyen, makul bir izlem süresine rağmen geçmeyen ve günlük etkinlikleri kısıtlayan ağrıda ameliyat önerilebilir. Avrupa Üroloji Derneği'nin aktardığı çalışmalarda ağrı, ameliyattan sonra hastaların yüzde 48 ile 90'ında geçmiştir. 2019 tarihli derlemeye göre dikkatle seçilmiş ve varikoseli muayeneyle hissedilen hastalarda bu oran yüzde 80'e yaklaşır.",
+      },
+      {
+        type: "p",
+        text: "14 çalışmayı birleştiren bir meta-analizde ameliyattan sonra ağrının geçme olasılığı şöyle bulunmuştur:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Künt ağrısı olanlarda, çeken ya da keskin ağrısı olanlardan daha yüksek",
+          "Kasığın altından yapılan ameliyatta, karın içinde yukarıdan yapılan (yüksek) bağlamadan daha yüksek",
+          "Mikrocerrahide laparoskopiden daha yüksek",
+          "Varikoselin 1, 2 ya da 3. derece olmasına göre farksız",
+        ],
+      },
+      {
+        type: "p",
+        text: "Bazı çalışmalarda ameliyattan önce ağrısı daha uzun süredir devam edenlerde sonuçlar daha iyi bulunmuş; bir çalışmada vücut kitle indeksi 22'nin üzerinde olanlarda sonuçlar daha kötü bildirilmiştir.",
+      },
+      {
+        type: "p",
+        text: "Embolizasyon lokal anestezi ile yapılabilir. 2019 tarihli derlemeye göre yeri en iyi, tekrarlayan ya da geçmeyen varikoselde tanımlanmıştır ve tekrarlama oranı mikrocerrahiden yüksektir. Yöntemler, süreler ve riskler için [varikosel ameliyatı](/varikosel-ameliyati) sayfasına bakın.",
+      },
+      {
+        type: "p",
+        text: "Ameliyattan sonraki haftalarda da bir süre ağrı olabilir: İngiliz Üroloji Cerrahları Derneği'ne (BAUS) göre yaklaşık 10 hastadan birinde ameliyattan birkaç gün sonra başlayan ve birkaç hafta sürebilen bir ağrı görülür. Ayrıntılar: [varikosel ameliyatı sonrası](/varikosel-ameliyati-sonrasi).",
+      },
+      { type: "h2", text: "Varikosel var ama ağrı yok" },
+      {
+        type: "p",
+        text: "Varikosellerin çoğu ağrısızdır ve ağrısız varikoselin büyük kısmı tedavi gerektirmez. Ağrı olmaması ise her zaman tedaviye gerek olmadığı anlamına gelmez: Çocuk isteği varsa sperm değerleri, gençlerde testisin büyümesi önemlidir. Ayrıntılar: [varikosel ve kısırlık](/varikosel-ve-kisirlik), [ergenlerde varikosel](/ergenlerde-varikosel), [varikosel dereceleri](/varikosel-dereceleri).",
+      },
+    ],
+  },
+  {
+    slug: "varikosel-tanisi",
+    navTitle: "Tanı",
+    title: "Varikosel Tanısı: Muayene, Doppler Ultrason ve Sperm Analizi",
+    description:
+      "Varikosel nasıl teşhis edilir? Ayakta muayene ve ıkınma testi, renkli Doppler ultrason, sperm analizi ve hormon testleri: hangi tetkik ne işe yarar?",
     published: "2026-11-07",
-    updated: "2026-11-07",
+    updated: "2026-12-17",
     condition: {
       typicalTest: [
         "Ayakta fizik muayene ve Valsalva manevrası",
@@ -223,9 +382,9 @@ export const ARTICLES = [
     h1: "Varikosel nasıl teşhis edilir?",
     lead: "Varikosel tanısı çoğunlukla bir üroloji uzmanının muayenesiyle konur. Gerekirse renkli Doppler ultrason ile doğrulanır.",
     summary:
-      "Ayakta muayene, ıkınma testi, 1-3. derece, subklinik varikosel ve Doppler ultrason.",
+      "Ayakta muayene, ıkınma testi, Doppler ultrason, sperm analizi ve ek tetkikler.",
     sources: ["eauSrh", "aua", "medlineplus"],
-    related: ["varikosel-tedavisi", "varikosel-ve-kisirlik", "varikosel-belirtileri"],
+    related: ["varikosel-dereceleri", "varikosel-tedavisi", "varikosel-ve-kisirlik"],
     blocks: [
       { type: "h2", text: "Fizik muayene" },
       {
@@ -239,24 +398,11 @@ export const ARTICLES = [
       { type: "h2", text: "Varikosel dereceleri" },
       {
         type: "p",
-        text: "Muayeneyle saptanan (klinik) varikosel genellikle üç dereceye ayrılır:",
-      },
-      {
-        type: "table",
-        headers: ["Derece", "Muayene bulgusu"],
-        rows: [
-          ["1. derece", "Yalnızca ıkınırken elle hissedilir."],
-          ["2. derece", "Ayakta, ıkınmadan elle hissedilir ama dışarıdan görülmez."],
-          ["3. derece", "Skrotum cildinden dışarıdan görülebilir."],
-        ],
+        text: "Muayeneyle saptanan (klinik) varikosel üç dereceye ayrılır: 1. derece yalnızca ıkınırken elle hissedilir, 2. derece ıkınmadan da hissedilir ama görülmez, 3. derece skrotum cildinden dışarıdan görülür. Muayeneyle hissedilemeyen, yalnızca ultrasonla görülen genişlemeye subklinik varikosel denir. Güncel kılavuzlar, subklinik varikoselin kısırlık amacıyla tedavi edilmesini önermez.",
       },
       {
         type: "p",
-        text: "Muayeneyle hissedilemeyen, yalnızca ultrasonla görülen genişlemeye subklinik varikosel denir. Güncel kılavuzlar, subklinik varikoselin kısırlık amacıyla tedavi edilmesini önermez.",
-      },
-      {
-        type: "p",
-        text: "Derece varikoselin büyüklüğünü gösterir. Ağrının şiddeti ya da kısırlık riski her zaman dereceyle orantılı değildir.",
+        text: "Derecelerin ayrıntısı, ultrason raporlarında görülen 4. ve 5. derecenin ne anlama geldiği ve kaç milimetrenin varikosel sayıldığı için [varikosel dereceleri](/varikosel-dereceleri) sayfasına bakın.",
       },
       { type: "h2", text: "Renkli Doppler ultrason" },
       {
@@ -265,7 +411,7 @@ export const ARTICLES = [
       },
       {
         type: "p",
-        text: "Hangi damar genişliğinin varikosel sayılacağı merkezden merkeze değişebilir. Sonuç, muayene bulgusuyla birlikte yorumlanır.",
+        text: "Hangi damar genişliğinin varikosel sayılacağı merkezden merkeze değişebilir. Sonuç, muayene bulgusuyla birlikte yorumlanır. Ölçümün nasıl yapıldığı ve raporda nelerin yazdığı için [Doppler ultrason nasıl yapılır?](/varikosel-dereceleri#doppler-ultrason-nasil-yapilir) bölümüne bakın.",
       },
       { type: "h2", text: "Sperm analizi" },
       {
@@ -276,6 +422,187 @@ export const ARTICLES = [
       {
         type: "p",
         text: "Bazı hastalarda FSH, LH ve testosteron gibi hormon testleri istenebilir. Ani başlayan, sağ taraflı ya da yatınca kaybolmayan varikoselde karın ve böbreklerin görüntülenmesi gerekebilir.",
+      },
+    ],
+  },
+  {
+    slug: "varikosel-dereceleri",
+    navTitle: "Varikosel dereceleri",
+    title: "Varikosel Dereceleri: Kaç mm Olursa Ameliyat Gerekir?",
+    description:
+      "Varikosel 1, 2 ve 3. derece ne demek, ultrason raporundaki 4. ve 5. derece nedir? Kaç mm varikosel sayılır, reflü nedir, ameliyatı milimetre mi belirler?",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    condition: {
+      typicalTest: ["Ayakta fizik muayene ve Valsalva manevrası", "Renkli Doppler ultrason"],
+    },
+    h1: "Varikosel dereceleri ve damar çapı",
+    lead: "Varikosel muayenede 1, 2 ve 3. derece olarak sınıflandırılır; yalnızca ultrasonla görülen genişlemeye subklinik varikosel denir. Ultrason raporlarında görülen 4. ve 5. derece ise genellikle beş dereceli Sarteschi ultrason sınıflamasına aittir. Avrupa ve Amerikan üroloji kılavuzlarında ameliyat için bir milimetre sınırı yoktur: Karar muayene bulgusuna, sperm değerlerine, ağrıya ve gençlerde testis büyümesine göre verilir.",
+    summary:
+      "1-3. derece ve subklinik varikosel, ultrason raporundaki 4. ve 5. derece, kaç mm varikosel sayılır, reflü nedir?",
+    sources: ["eauSrh", "aua", "esurUs", "pauroso2011", "parkPain2021"],
+    related: ["varikosel-tanisi", "varikosel-ameliyati", "varikosel-ve-kisirlik"],
+    blocks: [
+      { type: "h2", text: "Muayeneye göre dereceler" },
+      {
+        type: "p",
+        text: "Doktor skrotumu hasta ayaktayken, sıcak bir odada elle inceler ve hastadan ıkınmasını ister (Valsalva manevrası). Avrupa Üroloji Derneği (EAU) kılavuzunda da kullanılan ve 1970'te Dubin ile Amelar'ın tanımladığı sınıflama şöyledir:",
+      },
+      {
+        type: "table",
+        headers: ["Derece", "Muayene bulgusu"],
+        rows: [
+          ["Subklinik", "Elle hissedilmez ve görülmez; yalnızca Doppler ultrasonla saptanır."],
+          ["1. derece", "Yalnızca ıkınırken elle hissedilir."],
+          ["2. derece", "Ikınmadan da elle hissedilir ama dışarıdan görülmez."],
+          ["3. derece", "Skrotum cildinden dışarıdan görülür ve elle hissedilir."],
+        ],
+      },
+      {
+        type: "p",
+        text: "1, 2 ve 3. derece varikoseller muayeneyle saptandığı için klinik varikosel olarak adlandırılır. Bu öznel bir değerlendirmedir ve sonucu muayene eden hekimin deneyimine bağlıdır.",
+      },
+      { type: "h2", text: "Derece neyi gösterir?" },
+      {
+        type: "p",
+        text: "Derece varikoselin büyüklüğünü anlatır. Avrupa Üroloji Derneği'ne göre derece ve yaş arttıkça sperm değerleri daha kötü olma eğilimindedir; tedaviden sonraki düzelme de yüksek derecelerde daha belirgindir.",
+      },
+      {
+        type: "p",
+        text: "Ağrıda durum farklıdır: 14 çalışmayı birleştiren bir meta-analizde ameliyattan sonra ağrının geçme oranı 1, 2 ve 3. derece varikoseller arasında farklı bulunmamıştır. Ayrıntılar: [varikosel ağrısı](/varikosel-agrisi).",
+      },
+      {
+        type: "p",
+        text: "Yalnızca ultrasonla görülen (subklinik) varikoselde Avrupa ve Amerikan üroloji kılavuzları kısırlık amacıyla tedavi önermez. Avrupa Ürogenital Radyoloji Derneği'nin (ESUR) çalışma grubu, subklinik varikoselin ameliyat olmamış ergenlerde ve sperm değerleri ile testis hacmi normal olan genç erkeklerde ultrasonla izlenmesini önerir.",
+      },
+      { type: "h2", text: "Ultrason raporunda 4. ve 5. derece ne demek?" },
+      {
+        type: "p",
+        text: "Muayene sınıflamasında 4. derece yoktur. Raporunuzda 4. ya da 5. derece yazıyorsa bu genellikle radyoloğun kullandığı beş dereceli Sarteschi ultrason sınıflamasıdır. Bu sınıflama damarların ayakta ve yatarken genişleyip genişlemediğine, testise göre nereye kadar uzandığına, reflünün özelliklerine ve testis büyüklüğüne bakar:",
+      },
+      {
+        type: "table",
+        headers: ["Ultrason derecesi", "Ultrason bulgusu"],
+        rows: [
+          [
+            "1. derece",
+            "Kasık kanalındaki damarlarda yalnızca ıkınırken reflü görülür; skrotumda genişlemiş damar görülmez.",
+          ],
+          [
+            "2. derece",
+            "Testisin arkasında, üst ucuna kadar uzanan küçük genişlemiş damarlar vardır. Yalnızca ıkınırken damarlar genişler ve testisin üst kısmında reflü görülür.",
+          ],
+          [
+            "3. derece",
+            "Ayakta, testisin alt ucuna kadar uzanan genişlemiş damarlar görülür; sırtüstü yatınca genişleme görülmez. Reflü yalnızca ıkınırken vardır.",
+          ],
+          [
+            "4. derece",
+            "Damarlar sırtüstü yatarken de geniştir; genişleme ayakta ve ıkınırken artar. Bu evrede testiste küçülme sık görülür.",
+          ],
+          [
+            "5. derece",
+            "Damarlar yüzüstü ve sırtüstü yatarken de belirgin şekilde geniştir. Reflü dinlenirken de vardır ve ıkınmakla artmaz.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Tablo, Sarteschi sınıflamasını aktaran 2011 tarihli bir ultrason çalışmasından özetlenmiştir. Bu sınıflamanın dört dereceli sadeleştirilmiş bir sürümü ve yalnızca reflüye bakan başka sınıflamalar da vardır. Raporunuzdaki derecenin hangi sınıflamaya göre verildiğini doktorunuza sorabilirsiniz.",
+      },
+      {
+        type: "p",
+        text: "ESUR çalışma grubu, Sarteschi sınıflamasının günlük pratikte yararlı olabileceğini belirtir. Aynı grubun 2020 tarihli değerlendirmesine göre ise evrensel olarak kabul görmüş bir ultrason sınıflaması yoktur ve bugüne kadarki bütün derecelendirme sistemleri, varikoselin sperm üretimini ne kadar etkileyeceğini ve tedaviden sonra ne kadar düzelme olacağını öngörmekte zayıf kalır.",
+      },
+      {
+        type: "p",
+        text: "Ultrason dereceleri muayene dereceleriyle aynı şey değildir; iki sınıflama farklı ölçütlere dayanır. Tedavi kılavuzları ise varikoselin muayeneyle hissedilip hissedilmediğine ve sperm değerlerine bakar.",
+      },
+      { type: "h2", text: "Kaç mm varikosel sayılır?" },
+      {
+        type: "p",
+        text: "Doppler ultrasonda genişlemiş damarların çapı milimetre olarak ölçülür. Ölçüm hastanın pozisyonuna, ıkınıp ıkınmadığına ve ölçülen yere göre değişir; bu yüzden raporda bunların da yazılması önerilir. ESUR çalışma grubu ölçümün ayakta ve ıkınırken, yeri ne olursa olsun en geniş damarda yapılmasını önerir. Bu şekilde ölçülen en geniş damarın 3 mm ya da daha geniş olması varikosel tanısı için yeterli kabul edilebilir.",
+      },
+      {
+        type: "p",
+        text: "Bu eşik kesin bir sınır değildir; çalışmalarda önerilen değerler 2,45 ile 3,8 mm arasında değişir. Bir çalışmada damar çapı 3-4 mm olan hastaların yarısında, 5-6 mm olanların ise hepsinde varikosel muayeneyle de hissedilmiştir.",
+      },
+      {
+        type: "p",
+        text: "Avrupa Üroloji Derneği'ne göre ayakta ve ıkınırken ölçülen en geniş damarın 3 mm'den geniş olması, 2 saniyeden uzun süren reflüyle birlikte, klinik olarak anlamlı varikoselle ilişkilidir.",
+      },
+      { type: "h2", text: "Kaç mm olursa ameliyat gerekir?" },
+      {
+        type: "p",
+        text: "Avrupa ve Amerikan üroloji kılavuzlarında ameliyat kararı için bir milimetre sınırı yoktur. Ölçüm tanıya yardım eder; tedavi kararını ise şunlar belirler:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Varikoselin muayeneyle hissedilip hissedilmediği: Amerikan Üroloji Derneği (AUA), yalnızca görüntülemeyle saptanan ve elle hissedilmeyen varikosel için ameliyat önermez.",
+          "Sperm değerleri ve çocuk isteği: Tedavi, muayeneyle hissedilen varikoseli olan, sperm değerleri bozuk olan ve çocuk sahibi olmaya çalışan erkeklerde düşünülür. Ayrıntılar: [varikosel ve kısırlık](/varikosel-ve-kisirlik).",
+          "Ağrı: Geçmeyen ve günlük yaşamı etkileyen ağrı da tedavi nedenidir. Ayrıntılar: [varikosel ağrısı](/varikosel-agrisi).",
+          "Gençlerde testis büyümesi: Avrupa Üroloji Derneği'ne göre varikosel tarafındaki testisin altı ay arayla yapılan iki kontrolde de belirgin şekilde küçük kalması (2 mL'den ya da yüzde 20'den fazla fark). Ayrıntılar: [ergenlerde varikosel](/ergenlerde-varikosel).",
+        ],
+      },
+      {
+        type: "p",
+        text: "Ameliyat yöntemleri, süreleri ve riskleri için [varikosel ameliyatı](/varikosel-ameliyati) sayfasına bakın.",
+      },
+      { type: "h3", text: "1. derece varikosel ameliyat gerektirir mi?" },
+      {
+        type: "p",
+        text: "Derece tek başına ameliyat nedeni değildir. 1. derece varikosel de muayeneyle hissedildiği için klinik varikosel sayılır; sperm değerleri bozuksa ve çocuk isteği varsa tedavi düşünülebilir. Şikayet yoksa ve sperm değerleri normalse genellikle izlem yeterlidir.",
+      },
+      { type: "h3", text: "3. derece varikosel tehlikeli mi?" },
+      {
+        type: "p",
+        text: "Büyük olması tek başına tehlikeli olduğu anlamına gelmez. Ancak yüksek derecelerde sperm değerleri daha kötü olma eğiliminde olduğu için, özellikle çocuk isteği varsa sperm analizi önem kazanır. Kararı yine muayene, sperm değerleri ve şikayetler belirler.",
+      },
+      {
+        type: "warn",
+        text: "Damar çapından daha önemli bazı işaretler vardır: Yalnızca sağ tarafta görülen, yakın zamanda ortaya çıkan, büyük olan ya da sırtüstü yatınca kaybolmayan varikoselde karın ve böbreklerin de ultrasonla incelenmesi gerekebilir. Böyle bir durumda gecikmeden doktora başvurun.",
+      },
+      { type: "h2", text: "Reflü ne demek?" },
+      {
+        type: "p",
+        text: "Reflü, kanın toplardamarlarda geriye, testise doğru akmasıdır. Renkli Doppler ultrasonda görülür, süresi spektral Doppler ile saniye olarak ölçülür. ESUR çalışma grubuna göre reflünün gösterilmesi ve değerlendirilmesi Doppler incelemesinin en önemli parçasıdır; ayakta ve ıkınırken 2 saniyeden uzun süren reflü anormal kabul edilir.",
+      },
+      {
+        type: "p",
+        text: "Raporda reflünün hızı da yer alabilir. ESUR'a göre bu ölçüm isteğe bağlıdır ve ameliyat kararında kullanılması için yeterli veri yoktur. Bazı raporlarda reflü ayrıca derecelendirilir (örneğin ıkınma bitmeden sona eren, ıkınma boyunca süren ya da dinlenirken de görülen reflü); bu dereceler de muayene dereceleriyle aynı şey değildir.",
+      },
+      { type: "h2", text: "Doppler ultrason nasıl yapılır?" },
+      {
+        type: "p",
+        text: "Ses dalgalarıyla çalışan, ağrısız ve radyasyon içermeyen bir incelemedir. ESUR'un önerdiği standart incelemede iki taraf da hem sırtüstü yatarken hem ayakta, normal nefes alırken ve ıkınırken incelenir. Sol tarafta varikoseli olanlarda iki taraflı inceleme, sağ taraftaki subklinik varikoseli de sıklıkla ortaya çıkarır.",
+      },
+      {
+        type: "p",
+        text: "Testis hacmi de ölçülür, çünkü testisin işleviyle ilişkilidir. Hacim testisin üç boyutundan hesaplanır; ESUR bunun için Lambert formülünü (uzunluk × genişlik × yükseklik × 0,71) önerir.",
+      },
+      {
+        type: "p",
+        text: "Ultrasona ne zaman gerek olduğu konusunda farklı yaklaşımlar vardır: Avrupa'da muayeneyle düşünülen varikoselin ultrasonla doğrulanması önerilir, ABD ve Asya'da ise rutin görüntüleme önerilmez. Avrupa Üroloji Derneği'ne göre tanı muayeneyle konur; muayene net değilse ya da tedaviden sonra sperm değerleri düzelmezse Doppler ultrason yapılır.",
+      },
+      { type: "h2", text: "Ultrason raporunda neler yazar?" },
+      {
+        type: "p",
+        text: "ESUR çalışma grubu raporda şu bilgilerin yer almasını önerir:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Testis hacimleri ve testis dokusunun görünümü",
+          "Varikosel dışında saptanan başka bulgular",
+          "Genişlemiş damarların varlığı ve testise göre yeri (kasık kanalı, testisin üstü, testisin çevresi ya da içi)",
+          "Ayakta ve ıkınırken ölçülen en geniş damarın çapı",
+          "Pozisyona ve ıkınmaya göre akımdaki değişiklikler ve reflünün süresi",
+        ],
+      },
+      {
+        type: "p",
+        text: "Raporun yorumu ve tedavi kararı için sonucu muayene bulgusu ve sperm analiziyle birlikte değerlendiren bir üroloji uzmanına başvurun.",
       },
     ],
   },
@@ -310,7 +637,7 @@ export const ARTICLES = [
         type: "ul",
         items: [
           "Muayeneyle hissedilen varikoseli olan, sperm değerleri bozuk olan ve çocuk sahibi olmaya çalışan erkeklerde",
-          "Geçmeyen ve günlük yaşamı etkileyen ağrıda",
+          "Geçmeyen ve günlük yaşamı etkileyen [ağrıda](/varikosel-agrisi)",
           "Ergenlerde, varikosel tarafındaki testisin belirgin şekilde küçük kalmasında",
         ],
       },
@@ -883,7 +1210,7 @@ export const ARTICLES = [
           },
           {
             q: "Varikosel ağrısını ne hafifletir?",
-            a: "Sırtüstü uzanmak, destekleyici iç çamaşırı kullanmak, uzun süre ayakta kalmaya ara vermek ve doktorun önerdiği ağrı kesiciler şikayetleri hafifletebilir. Geçmeyen ağrıda tedavi seçenekleri değerlendirilir.",
+            a: "Sırtüstü uzanmak, destekleyici iç çamaşırı kullanmak, uzun süre ayakta kalmaya ara vermek ve doktorun önerdiği ağrı kesiciler şikayetleri hafifletebilir. Geçmeyen ağrıda tedavi seçenekleri değerlendirilir. Ayrıntılar: [varikosel ağrısı](/varikosel-agrisi).",
           },
         ],
       },

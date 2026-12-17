@@ -6,6 +6,11 @@ import { SITE, SOURCES, formatTrDate } from "../site.js";
 const H2 = "mt-12 scroll-mt-24 font-serif text-2xl font-medium tracking-tight text-foreground md:text-3xl";
 const UL = "mt-4 list-disc space-y-2 pl-5 marker:text-primary";
 const LINK = "text-primary underline-offset-4 hover:underline";
+const SOURCE_GROUPS = [
+  { type: "guideline", title: "Kılavuzlar" },
+  { type: "patient", title: "Hasta bilgilendirme metinleri" },
+  { type: "study", title: "Bilimsel çalışmalar" },
+];
 
 export default function PolicyPage() {
   return (
@@ -59,18 +64,26 @@ export default function PolicyPage() {
 
           <h2 className={H2}>İçerik nasıl hazırlanıyor?</h2>
           <p className="mt-4">
-            Metinler aşağıdaki uluslararası kılavuzlar ve resmi hasta bilgilendirme
-            kaynakları esas alınarak hazırlanır:
+            Metinler başta uluslararası üroloji kılavuzları olmak üzere aşağıdaki
+            kaynaklar esas alınarak hazırlanır. Kılavuzlarla hasta bilgilendirme
+            metinleri ayrıştığında kılavuz esas alınır ve fark metinde belirtilir.
           </p>
-          <ul className={UL}>
-            {Object.entries(SOURCES).map(([k, s]) => (
-              <li key={k}>
-                <a href={s.url} target="_blank" rel="noopener noreferrer" className={LINK}>
-                  {s.label}
-                </a>
-              </li>
-            ))}
-          </ul>
+          {SOURCE_GROUPS.map((g) => (
+            <div key={g.type}>
+              <h3 className="mt-6 text-base font-semibold text-foreground">{g.title}</h3>
+              <ul className={UL}>
+                {Object.entries(SOURCES)
+                  .filter(([, s]) => s.type === g.type)
+                  .map(([k, s]) => (
+                    <li key={k}>
+                      <a href={s.url} target="_blank" rel="noopener noreferrer" className={LINK}>
+                        {s.label}
+                      </a>
+                    </li>
+                  ))}
+              </ul>
+            </div>
+          ))}
           <p className="mt-4">
             Her sayfanın sonunda o sayfada kullanılan kaynaklar ayrıca listelenir.
             Kaynaklarda karşılığı olmayan tedavi önerileri, ürün tavsiyeleri ya da

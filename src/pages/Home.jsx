@@ -13,7 +13,12 @@ const GROUPS = [
   },
   {
     title: "Tanı ve tedavi",
-    slugs: ["varikosel-tanisi", "varikosel-tedavisi", "varikosel-ameliyati-sonrasi"],
+    slugs: [
+      "varikosel-tanisi",
+      "varikosel-tedavisi",
+      "varikosel-ameliyati",
+      "varikosel-ameliyati-sonrasi",
+    ],
   },
   {
     title: "Özel durumlar",
@@ -37,8 +42,16 @@ const QUESTIONS = [
     href: "/sik-sorulan-sorular#varikosel-ameliyati-sart-mi",
   },
   {
+    q: "Varikosel ameliyatı kaç saat sürer?",
+    href: "/varikosel-ameliyati#varikosel-ameliyati-kac-saat-surer",
+  },
+  {
     q: "Ameliyattan sonra ne zaman işe ve spora dönülür?",
-    href: "/varikosel-ameliyati-sonrasi#gunluk-hayata-donus",
+    href: "/varikosel-ameliyati-sonrasi#iyilesme-takvimi",
+  },
+  {
+    q: "Ameliyattan sonra damarlar ne zaman kaybolur?",
+    href: "/varikosel-ameliyati-sonrasi#damarlar-ne-zaman-kaybolur",
   },
   {
     q: "Varikosel ağrısı nasıl bir ağrıdır?",

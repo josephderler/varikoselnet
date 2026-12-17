@@ -1,7 +1,7 @@
 import ArticleBody from "../components/ArticleBody.jsx";
 import SaleCta from "../components/SaleCta.jsx";
 import { ARTICLES } from "../content/articles.js";
-import { SOURCES, formatTrDate, slugify } from "../site.js";
+import { SOURCES, formatTrDate, plainText, slugify } from "../site.js";
 
 function readingMinutes(article) {
   const text = article.blocks
@@ -12,7 +12,7 @@ function readingMinutes(article) {
         : (b.rows ?? []).flat().join(" ")),
     )
     .join(" ");
-  return Math.max(1, Math.round(text.split(/\s+/).length / 180));
+  return Math.max(1, Math.round(plainText(text).split(/\s+/).length / 180));
 }
 
 export default function Article({ article }) {

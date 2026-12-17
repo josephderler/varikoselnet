@@ -49,26 +49,90 @@ export const SITE = {
     encodeURIComponent("Merhaba, varikosel.net'te bir hata bildirmek istiyorum: "),
 };
 
+// type: guideline (kılavuz) | patient (hasta bilgilendirme metni) | study (bilimsel çalışma).
+// Yayın ilkeleri sayfası kaynakları bu gruplara göre listeler.
 export const SOURCES = {
   medlineplus: {
+    type: "patient",
     label: "MedlinePlus (ABD Ulusal Tıp Kütüphanesi): Varicocele",
     url: "https://medlineplus.gov/ency/article/001284.htm",
   },
   eauSrh: {
+    type: "guideline",
     label:
       "Avrupa Üroloji Derneği (EAU): Cinsel ve Üreme Sağlığı Kılavuzu",
     url: "https://uroweb.org/guidelines/sexual-and-reproductive-health",
   },
   eauPaed: {
+    type: "guideline",
     label: "Avrupa Üroloji Derneği (EAU): Çocuk Ürolojisi Kılavuzu",
     url: "https://uroweb.org/guidelines/paediatric-urology",
   },
   aua: {
+    type: "guideline",
     label:
       "Amerikan Üroloji Derneği (AUA/ASRM): Erkek İnfertilitesi Kılavuzu (2020, 2024 güncellemesi)",
     url: "https://www.auanet.org/guidelines-and-quality/guidelines/male-infertility",
   },
+  nice: {
+    type: "guideline",
+    label:
+      "NICE (İngiltere Ulusal Sağlık ve Bakım Mükemmeliyet Enstitüsü): Fertility problems, NG257 (2026)",
+    url: "https://www.nice.org.uk/guidance/ng257",
+  },
+  bausOpen: {
+    type: "patient",
+    label:
+      "İngiliz Üroloji Cerrahları Derneği (BAUS): Kasıktan varikosel ameliyatı hasta bilgilendirmesi (2024)",
+    url: "https://www.baus.org.uk/_userfiles/pages/files/patients/leaflets/Varico%20open.pdf",
+  },
+  cuhLap: {
+    type: "patient",
+    label: "Cambridge Üniversite Hastaneleri (NHS): Laparoskopik varikosel ameliyatı",
+    url: "https://www.cuh.nhs.uk/patient-information/laparoscopic-varicocele-ligation/",
+  },
+  cuhEmbo: {
+    type: "patient",
+    label: "Cambridge Üniversite Hastaneleri (NHS): Varikosel embolizasyonu",
+    url: "https://www.cuh.nhs.uk/patient-information/having-a-varicocele-embolisation/",
+  },
+  rbhEmbo: {
+    type: "patient",
+    label: "Royal Berkshire NHS: Varikosel embolizasyonu sonrası bakım (2025)",
+    url: "https://www.royalberkshire.nhs.uk/media/uqcmlrdf/varicocele-embolisation-aftercare_sep25.pdf",
+  },
+  taysideEmbo: {
+    type: "patient",
+    label: "NHS Tayside: Varikosel embolizasyonu, eve dönüş bilgileri (2025)",
+    url: "https://www.nhstaysidecdn.scot.nhs.uk/NHSTaysideWeb/idcplg?IdcService=GET_SECURE_FILE&Rendition=web&RevisionSelectionMethod=LatestReleased&dDocName=PROD_385987&noSaveAs=1",
+  },
+  clevelandVx: {
+    type: "patient",
+    label: "Cleveland Clinic: Varicocelectomy (2026)",
+    url: "https://my.clevelandclinic.org/health/treatments/24234-varicocelectomy",
+  },
+  alKandari2007: {
+    type: "study",
+    label:
+      "Al-Kandari ve ark., Urology (2007): Açık, laparoskopik ve mikrocerrahi ameliyatı karşılaştıran randomize çalışma",
+    url: "https://pubmed.ncbi.nlm.nih.gov/17382134/",
+  },
+  alKandari2018: {
+    type: "study",
+    label:
+      "Al-Kandari ve ark., Arab Journal of Urology (2018): 100 mikrocerrahi ameliyatlık seri",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5922226/",
+  },
 };
+
+// Metin içi bağlantı sözdizimi: [görünen metin](/site-ici-yol#bolum).
+// Yalnızca site içi yollar ("/" ile başlayan) bağlantıya dönüşür.
+export const INLINE_LINK = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+
+// Bağlantı sözdizimini atıp düz metin döndürür (JSON-LD, okuma süresi).
+export function plainText(text) {
+  return String(text).replace(INLINE_LINK, "$1");
+}
 
 export function slugify(text) {
   const map = { ç: "c", ğ: "g", ı: "i", ö: "o", ş: "s", ü: "u", İ: "i" };

@@ -1,4 +1,27 @@
-import { slugify } from "../site.js";
+import { INLINE_LINK, slugify } from "../site.js";
+
+// Metindeki [metin](/yol) parçalarını site içi bağlantıya çevirir.
+function renderInline(text) {
+  const re = new RegExp(INLINE_LINK.source, "g");
+  const out = [];
+  let last = 0;
+  let m;
+  while ((m = re.exec(text))) {
+    if (m.index > last) out.push(text.slice(last, m.index));
+    out.push(
+      <a
+        key={m.index}
+        href={m[2]}
+        className="text-primary underline underline-offset-4 decoration-primary/40 hover:decoration-primary"
+      >
+        {m[1]}
+      </a>,
+    );
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return out.length === 1 ? out[0] : out;
+}
 
 export default function ArticleBody({ blocks }) {
   return (
@@ -15,17 +38,27 @@ export default function ArticleBody({ blocks }) {
                 {b.text}
               </h2>
             );
+          case "h3":
+            return (
+              <h3
+                key={i}
+                id={slugify(b.text)}
+                className="mt-8 scroll-mt-24 font-serif text-xl font-medium text-foreground"
+              >
+                {b.text}
+              </h3>
+            );
           case "p":
             return (
               <p key={i} className="mt-4">
-                {b.text}
+                {renderInline(b.text)}
               </p>
             );
           case "ul":
             return (
               <ul key={i} className="mt-4 list-disc space-y-2 pl-5 marker:text-primary">
                 {b.items.map((it, j) => (
-                  <li key={j}>{it}</li>
+                  <li key={j}>{renderInline(it)}</li>
                 ))}
               </ul>
             );
@@ -37,14 +70,16 @@ export default function ArticleBody({ blocks }) {
                 className="mt-6 rounded-xl border border-amber-400/30 bg-amber-400/10 p-4 text-[15px] text-amber-100"
               >
                 <strong className="font-semibold text-amber-200">Dikkat: </strong>
-                {b.text}
+                {renderInline(b.text)}
               </aside>
             );
           case "table":
+            // Dar ekranda her satır bir kart olur: sütun başlığı hücrenin üstünde
+            // görünür, yatay kaydırma gerekmez. sm ve üstünde normal tablo.
             return (
               <div key={i} className="mt-6 overflow-x-auto rounded-xl border border-border">
-                <table className="w-full min-w-[520px] text-left text-[15px]">
-                  <thead className="bg-card text-foreground">
+                <table className="block w-full text-left text-[15px] sm:table sm:min-w-[520px]">
+                  <thead className="hidden bg-card text-foreground sm:table-header-group">
                     <tr>
                       {b.headers.map((h) => (
                         <th key={h} scope="col" className="px-4 py-3 font-semibold">
@@ -53,16 +88,26 @@ export default function ArticleBody({ blocks }) {
                       ))}
                     </tr>
                   </thead>
-                  <tbody>
+                  <tbody className="block sm:table-row-group">
                     {b.rows.map((row, r) => (
-                      <tr key={r} className="border-t border-border">
+                      <tr
+                        key={r}
+                        className="block border-t border-border pb-2 first:border-t-0 sm:table-row sm:pb-0 sm:first:border-t"
+                      >
                         {row.map((cell, c) =>
                           c === 0 ? (
-                            <th key={c} scope="row" className="px-4 py-3 font-medium text-foreground">
+                            <th
+                              key={c}
+                              scope="row"
+                              className="block bg-card/60 px-4 py-2 font-semibold text-foreground sm:table-cell sm:bg-transparent sm:py-3 sm:font-medium"
+                            >
                               {cell}
                             </th>
                           ) : (
-                            <td key={c} className="px-4 py-3">
+                            <td key={c} className="block px-4 py-1.5 sm:table-cell sm:py-3">
+                              <span className="block text-xs font-medium text-muted-foreground sm:hidden">
+                                {b.headers[c]}
+                              </span>
                               {cell}
                             </td>
                           ),
@@ -84,7 +129,7 @@ export default function ArticleBody({ blocks }) {
                     >
                       {f.q}
                     </h2>
-                    <p className="mt-2">{f.a}</p>
+                    <p className="mt-2">{renderInline(f.a)}</p>
                   </div>
                 ))}
               </div>

@@ -300,9 +300,9 @@ export const ARTICLES = [
       "Kimlere tedavi gerekir? Mikrocerrahi, laparoskopi ve embolizasyonun karşılaştırması.",
     sources: ["eauSrh", "aua", "medlineplus"],
     related: [
+      "varikosel-ameliyati",
       "varikosel-ameliyati-sonrasi",
       "varikosel-ve-kisirlik",
-      "ergenlerde-varikosel",
     ],
     blocks: [
       { type: "h2", text: "Tedavi ne zaman düşünülür?" },
@@ -326,7 +326,7 @@ export const ARTICLES = [
       { type: "h2", text: "Mikrocerrahi varikoselektomi" },
       {
         type: "p",
-        text: "Kasık bölgesinden ya da kasığın hemen altından yapılan küçük bir kesiyle, ameliyat mikroskobu altında genişlemiş toplardamarlar bağlanır. Mikroskop, testis atardamarının ve lenf damarlarının korunmasına yardımcı olur. Tekrarlama ve hidrosel oranları düşük olduğu için sık tercih edilen yöntemlerden biridir. Genellikle günübirlik yapılır.",
+        text: "Kasık bölgesinden ya da kasığın hemen altından yapılan küçük bir kesiyle, ameliyat mikroskobu altında genişlemiş toplardamarlar bağlanır. Mikroskop, testis atardamarının ve lenf damarlarının korunmasına yardımcı olur. Tekrarlama ve hidrosel oranları düşük olduğu için sık tercih edilen yöntemlerden biridir. Genellikle günübirlik yapılır. Yöntemlerin süreleri, tekrarlama ve yan etki oranları için [varikosel ameliyatı](/varikosel-ameliyati) sayfasına bakın.",
       },
       { type: "h2", text: "Laparoskopik varikoselektomi" },
       {
@@ -385,59 +385,328 @@ export const ARTICLES = [
     ],
   },
   {
+    slug: "varikosel-ameliyati",
+    navTitle: "Varikosel ameliyatı",
+    title: "Varikosel Ameliyatı: Nasıl Yapılır, Süresi ve Riskleri",
+    description:
+      "Varikosel ameliyatı nasıl yapılır, kaç saat sürer, riskli mi? Mikrocerrahi, laparoskopi, açık ameliyat ve embolizasyonun tekrarlama ve yan etki oranları.",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    condition: {
+      possibleTreatment: [
+        "Mikrocerrahi varikoselektomi",
+        "Laparoskopik varikoselektomi",
+        "Açık varikoselektomi",
+        "Perkütan embolizasyon",
+      ],
+    },
+    h1: "Varikosel ameliyatı",
+    lead: "Varikosel ameliyatı (varikoselektomi), genişlemiş testis toplardamarlarının bağlanarak ya da klipslenerek kapatılmasıdır. Çoğunlukla günübirlik yapılır. Avrupa Üroloji Derneği kılavuzuna göre en düşük tekrarlama ve yan etki oranları, ameliyat mikroskobuyla yapılan mikrocerrahide görülür.",
+    summary:
+      "Kimlere yapılır, yöntemler, kaç saat sürer, tekrarlama ve yan etki oranları, ameliyattan önce sorulacaklar.",
+    sources: [
+      "eauSrh",
+      "aua",
+      "nice",
+      "bausOpen",
+      "cuhLap",
+      "cuhEmbo",
+      "clevelandVx",
+      "alKandari2007",
+      "alKandari2018",
+    ],
+    related: ["varikosel-ameliyati-sonrasi", "varikosel-tedavisi", "varikosel-ve-kisirlik"],
+    blocks: [
+      { type: "h2", text: "Kimlere ameliyat önerilir?" },
+      {
+        type: "p",
+        text: "Varikoseli olan herkesin ameliyat olması gerekmez. Avrupa (EAU) ve Amerikan (AUA/ASRM) üroloji kılavuzlarına ve İngiltere'nin ulusal kılavuzu NICE'a göre tedavi genel olarak şu durumlarda gündeme gelir:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Muayeneyle hissedilen bir varikoseli olan, sperm değerleri bozuk olan ve çocuk sahibi olmaya çalışan erkekler. Kadın partnerin yaşı ve doğurganlığı da karara katılır.",
+          "Ergenlerde (Avrupa Üroloji Derneği'ne göre): varikosel tarafındaki testisin altı ay arayla yapılan iki kontrolde de belirgin şekilde küçük kalması (2 mL'den ya da yüzde 20'den fazla fark).",
+        ],
+      },
+      {
+        type: "p",
+        text: "Geçmeyen ve günlük yaşamı etkileyen ağrı da tedavi nedenidir. Avrupa Üroloji Derneği'nin aktardığı çalışmalarda ağrı, ameliyattan sonra hastaların yüzde 48 ile 90'ında geçmiştir.",
+      },
+      {
+        type: "p",
+        text: "Yalnızca ultrasonla görülen (subklinik) varikoselde ve sperm değerleri normal olan erkeklerde kısırlık amacıyla ameliyat önerilmez. Ayrıntılar: [varikosel ve kısırlık](/varikosel-ve-kisirlik), [ergenlerde varikosel](/ergenlerde-varikosel).",
+      },
+      { type: "h2", text: "Ameliyatta ne yapılır?" },
+      {
+        type: "p",
+        text: "Amaç, testisten kanı geri taşıyan genişlemiş toplardamarları bağlamak ya da klipslemek, testisi besleyen atardamarı ve lenf damarlarını korumaktır. Kapatılan damarlardaki kan, skrotumdaki diğer sağlıklı toplardamarlara yönelir.",
+      },
+      { type: "h2", text: "Ameliyat yöntemleri" },
+      { type: "h3", text: "Mikrocerrahi varikoselektomi" },
+      {
+        type: "p",
+        text: "Kasıkta ya da kasığın hemen altında açılan küçük bir kesiden, ameliyat mikroskobu altında yapılır. Mikroskop, çok sayıda küçük toplardamarın tek tek bağlanmasını ve atardamarın korunmasını kolaylaştırır; bazı cerrahlar atardamarı bulmak için ameliyat sırasında Doppler ultrason da kullanır. 100 hastalık bir seride her sperm kordonunda ortalama 14 toplardamar bulunmuştur.",
+      },
+      { type: "h3", text: "Laparoskopik varikoselektomi" },
+      {
+        type: "p",
+        text: "Karın duvarındaki birkaç küçük delikten kamerayla girilir ve toplardamarlar karın içinde klipslenir ya da bağlanır. Genel anestezi gerekir. Ameliyattan sonra omuz ucunda geçici ağrı ve karında şişkinlik sık görülür.",
+      },
+      { type: "h3", text: "Açık ameliyat" },
+      {
+        type: "p",
+        text: "Mikroskop kullanmadan kasıktan ya da karın içinde daha yukarıdan (retroperitoneal, yüksek bağlama) yapılır. Avrupa Üroloji Derneği'ne göre bu yöntemlerde tekrarlama ve hidrosel oranları mikrocerrahiden yüksektir; yine de geçerli seçenekler olarak kabul edilir.",
+      },
+      { type: "h3", text: "Robot yardımlı ameliyat" },
+      {
+        type: "p",
+        text: "Robot yardımlı ameliyatın sonuçlarının mikrocerrahiye benzer olduğu bildirilmiştir; Avrupa Üroloji Derneği daha geniş çalışmalara ihtiyaç olduğunu belirtir.",
+      },
+      { type: "h3", text: "Embolizasyon: ameliyatsız seçenek" },
+      {
+        type: "p",
+        text: "Girişimsel radyolog, çoğunlukla kasıktaki (bazen boyun ya da koldaki) bir toplardamardan ince bir kateterle girer ve röntgen eşliğinde genişlemiş damarı küçük metal spirallerle (koil) tıkar. Lokal anestezi yeterlidir, kesi gerekmez. Damar yapısı nedeniyle her hastada kateter doğru yere ilerletilemeyebilir: Avrupa Üroloji Derneği'nin derlediği çalışmalarda işlemin teknik olarak tamamlanamadığı hasta oranı yüzde 7 ile 27 arasındadır.",
+      },
+      { type: "h2", text: "Hangi anestezi kullanılır?" },
+      {
+        type: "ul",
+        items: [
+          "Mikrocerrahi ve kasıktan açık ameliyat: genellikle genel anestezi; spinal (belden) anestezi de bir seçenektir.",
+          "Laparoskopi: genel anestezi.",
+          "Embolizasyon: giriş yerine lokal anestezi; hasta işlem boyunca uyanıktır.",
+        ],
+      },
+      { type: "h2", text: "Varikosel ameliyatı kaç saat sürer?" },
+      {
+        type: "p",
+        text: "Cleveland Clinic'in verdiği genel süreler şöyledir: mikrocerrahi bir ila üç saat, açık ameliyat en az bir saat, laparoskopi 30-40 dakika. Embolizasyon genellikle yaklaşık bir saat sürer; hazırlık ve gözlemle birlikte hastanede toplam üç-dört saat geçer. Mikrocerrahide çok sayıda küçük damar tek tek bağlanır; üç yöntemi karşılaştıran randomize bir çalışmada da en uzun ameliyat süresi bu grupta ölçülmüştür.",
+      },
+      {
+        type: "p",
+        text: "Çoğu hasta ameliyattan birkaç saat sonra eve döner. Laparoskopiden sonra bir gün hastanede kalınabilir; Cambridge Üniversite Hastaneleri'nde ortalama kalış bir gündür.",
+      },
+      { type: "h2", text: "Yöntemlerin karşılaştırması" },
+      {
+        type: "table",
+        headers: ["Yöntem", "Tekrarlama ya da kalıcılık", "Hidrosel", "Öne çıkan diğer riskler"],
+        rows: [
+          [
+            "Mikrocerrahi (kasık ya da kasık altı)",
+            "%0,4",
+            "%0,44",
+            "Skrotumda kan toplanması (hematom)",
+          ],
+          [
+            "Laparoskopi",
+            "%3-6",
+            "%7-43",
+            "Testis atardamarının zarar görmesine bağlı testiste küçülme, kanama, yara enfeksiyonu; nadiren bağırsak, damar ya da sinir yaralanması",
+          ],
+          [
+            "Açık, kasıktan",
+            "%2,6-13",
+            "%7,3",
+            "Testiste küçülme, testis ve epididim iltihabı, yara sorunları, sinir hasarı",
+          ],
+          [
+            "Açık, yüksek bağlama (retroperitoneal)",
+            "%15-29",
+            "%5-10",
+            "Testiste küçülme, skrotumda ödem",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Tablodaki oranlar, Avrupa Üroloji Derneği kılavuzunun farklı çalışmalardan derlediği değerlerdir. Yöntemleri doğrudan karşılaştıran büyük randomize çalışma yoktur.",
+      },
+      {
+        type: "p",
+        text: "Embolizasyonda tekrarlama ya da kalıcılık yüzde 3-11 olarak bildirilmiştir. Bir meta-analizde tekrarlama ameliyatla benzer bulunmuş; hidrosel ameliyattan daha az, testis ve epididim iltihabı ise daha sık görülmüştür.",
+      },
+      {
+        type: "p",
+        text: "Hastalar için hazırlanan İngiliz Üroloji Cerrahları Derneği (BAUS) broşürü, mikrocerrahide varikoselin geçmeme riskini daha temkinli olarak 10'da 1 ile 50'de 1 arasında verir. Sonuçlar ekipten ekibe değiştiği için cerrahınıza kendi tekrarlama ve hidrosel oranlarını sorabilirsiniz.",
+      },
+      {
+        type: "p",
+        text: "120 hastayı üç yönteme rastgele dağıtan bir çalışmada hidrosel mikrocerrahi grubunda hiç görülmemiş; açık ameliyatta 52 varikoselin 7'sinde (yüzde 13), laparoskopide 50 varikoselin 10'unda (yüzde 20) gelişmiştir. Bir yıl içindeki gebelik oranları mikrocerrahide yüzde 40, açık ameliyatta yüzde 28, laparoskopide yüzde 30 bulunmuş; bu fark istatistiksel olarak anlamlı değildir.",
+      },
+      { type: "h2", text: "Varikosel ameliyatı riskli mi?" },
+      {
+        type: "p",
+        text: "Ameliyat genellikle güvenlidir ve ciddi sorunlar seyrektir. BAUS'un kasıktan yapılan (çoğu zaman mikroskopla) ameliyat için verdiği sıklıklar şöyledir:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sık (2 ile 10 hastadan birinde): birkaç gün süren skrotum şişliği, yaradan birkaç gün sonra berrak sarı sıvı sızması, varikoselin dış görünüşünün başta pek değişmemesi. Şikayetler ise genellikle geçer.",
+          "Yaklaşık 10 hastadan birinde: ameliyattan birkaç gün sonra başlayan ve birkaç hafta sürebilen ağrı. Nedeni, bağlanan damarlardaki pıhtı ve hafif iltihaplanmadır.",
+          "Ara sıra (10 ile 50 hastadan birinde): varikoselin geçmemesi, testis çevresinde cerrahi olarak boşaltılması gereken kan toplanması.",
+          "Seyrek (50 ile 250 hastadan birinde): testisin kan akımı etkilenirse testiste hasar ya da küçülme, aylar sonra testis çevresinde sıvı birikmesi (hidrosel), anesteziye ya da kalp ve damar sistemine bağlı ciddi sorunlar.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Laparoskopide omuz ucunda geçici ağrı ve karında şişkinlik sık görülür; nadiren karın içindeki organların ya da damarların yaralanması gibi riskler vardır. Embolizasyonda giriş yerinde morarma, kontrast maddeye tepki, çok nadiren damar hasarı ya da koilin yerinden oynaması görülebilir; işlem az miktarda röntgen ışını içerir.",
+      },
+      { type: "h2", text: "Lazerle varikosel ameliyatı olur mu?" },
+      {
+        type: "p",
+        text: "Avrupa Üroloji Derneği kılavuzunun varikosel tedavileri tablosunda \"lazer\" adıyla ayrı bir yöntem yer almaz. Tabloda mikrocerrahi, açık ameliyat, laparoskopi ve damar içinden tıkama (embolizasyon ya da skleroterapi) sayılır. Size \"lazer\" ya da \"kesisiz\" diye bir yöntem önerilirse, bunun hangi teknik olduğunu ve tekrarlama ile yan etki oranlarını sorun.",
+      },
+      { type: "h2", text: "Ameliyattan sonra çocuk olur mu?" },
+      {
+        type: "p",
+        text: "Uygun hastalarda tedavi sperm değerlerini ve doğal yolla gebelik şansını artırabilir, ama sonuç garanti değildir. Avrupa Üroloji Derneği'nin aktardığı 2021 tarihli Cochrane derlemesine (5.384 katılımcı) göre tedavi, tedavi etmemeye ya da geciktirmeye kıyasla gebelik oranını artırabilir.",
+      },
+      {
+        type: "p",
+        text: "AUA/ASRM kılavuzunun aktardığı bir meta-analizde tedavi edilmeyen erkeklerde gebelik oranı yüzde 17 kabul edilmiş, kasık altından yapılan mikrocerrahiyle bu oran yüzde 42 (güven aralığı yüzde 26-61) olarak hesaplanmıştır.",
+      },
+      {
+        type: "p",
+        text: "Düzelme zaman alır: ilk kontrol sperm analizi genellikle üç ay sonra yapılır, doğal gebelik çoğunlukla ameliyattan 6-12 ay sonra gerçekleşir. Ameliyat, tüp bebek gibi tedavileri en az altı ay geciktirdiği için kadın partnerin yaşı karar verirken önemlidir. Ayrıntılar: [varikosel ve kısırlık](/varikosel-ve-kisirlik).",
+      },
+      { type: "h2", text: "Ameliyattan önce sorulabilecek sorular" },
+      {
+        type: "ul",
+        items: [
+          "Hangi yöntemi öneriyorsunuz, neden? Mikroskop kullanılacak mı?",
+          "Bu yöntemle kendi tekrarlama ve hidrosel oranlarınız nedir?",
+          "Hangi anestezi uygulanacak, aynı gün eve dönebilecek miyim?",
+          "İşe, spora ve cinsel ilişkiye ne zaman dönebilirim?",
+          "Ameliyat çocuk sahibi olmak için yapılıyorsa kontrol sperm analizi ne zaman yapılacak? Eşimin yaşı ve durumu kararı nasıl etkiliyor?",
+          "Benim için embolizasyon uygun bir seçenek mi?",
+        ],
+      },
+      { type: "h2", text: "Ameliyattan sonra" },
+      {
+        type: "p",
+        text: "İlk günler, işe, spora ve cinsel ilişkiye dönüş, damarların ne zaman küçüldüğü ve kontroller için [varikosel ameliyatı sonrası](/varikosel-ameliyati-sonrasi) sayfasına bakın.",
+      },
+    ],
+  },
+  {
     slug: "varikosel-ameliyati-sonrasi",
     navTitle: "Ameliyat sonrası",
     title: "Varikosel Ameliyatı Sonrası: İyileşme, Spor ve Kontroller",
     description:
-      "Varikosel ameliyatı sonrası ilk günler, işe ve spora dönüş, hangi belirtilerde doktora başvurulacağı ve kontrol sperm analizinin zamanı.",
+      "Varikosel ameliyatı sonrası ilk günler, işe, spora ve cinsel ilişkiye dönüş, damarların ne zaman küçüldüğü ve kontrol sperm analizinin zamanı.",
     published: "2026-11-07",
-    updated: "2026-11-07",
+    updated: "2026-12-17",
     h1: "Varikosel ameliyatı sonrası iyileşme",
-    lead: "Varikosel ameliyatı ve embolizasyon çoğunlukla günübirlik yapılır ve iyileşme genellikle hızlıdır. Aşağıdakiler genel bilgidir. Ameliyatı yapan ekibin size özel önerileri her zaman önceliklidir.",
+    lead: "Varikosel ameliyatı ve embolizasyon çoğunlukla günübirlik yapılır, iyileşme genellikle hızlıdır. Aşağıdakiler İngiliz ve Amerikan hasta bilgilendirme metinlerinden derlenmiş genel bilgilerdir. Ameliyatı yapan ekibin size özel önerileri her zaman önceliklidir.",
     summary:
-      "İlk günler, işe ve spora dönüş, uyarı işaretleri ve kontrol sperm analizi.",
-    sources: ["medlineplus", "eauSrh"],
-    related: ["varikosel-tedavisi", "varikosel-ve-kisirlik", "sik-sorulan-sorular"],
+      "İyileşme takvimi, işe, spora ve cinsel ilişkiye dönüş, damarlar ne zaman küçülür, kontrol sperm analizi.",
+    sources: ["bausOpen", "clevelandVx", "cuhLap", "rbhEmbo", "taysideEmbo", "eauSrh"],
+    related: ["varikosel-ameliyati", "varikosel-ve-kisirlik", "sik-sorulan-sorular"],
     blocks: [
+      { type: "h2", text: "İyileşme takvimi" },
+      {
+        type: "table",
+        headers: ["Zaman", "Ameliyat (mikrocerrahi, açık, laparoskopi)", "Embolizasyon"],
+        rows: [
+          [
+            "Aynı gün",
+            "Çoğu hasta birkaç saat içinde eve döner; laparoskopiden sonra bir gün kalınabilir.",
+            "Yaklaşık bir saatlik işlem ve kısa bir gözlemden sonra eve dönülür.",
+          ],
+          [
+            "İlk 1-3 gün",
+            "Kasıkta ve skrotumda şişlik ve morarma olur; buz ve destekleyici iç çamaşırı rahatlatır.",
+            "Giriş yerindeki ağrı ve morarma 24-48 saatte azalır; ilk 24 saat yük kaldırılmaz.",
+          ],
+          [
+            "İlk hafta",
+            "Masa başı işe çoğu kişi birkaç gün içinde döner. En az bir hafta cinsel ilişki ve mastürbasyondan kaçınılır.",
+            "Günlük işlerin çoğuna 24 saat içinde dönülür. Bir hafta ağır kaldırma ve yoğun spor yapılmaz.",
+          ],
+          [
+            "2-3. hafta",
+            "Ağır kaldırma ve yoğun spordan kaçınılır.",
+            "Kapatılan damardaki iltihaba bağlı kasık ya da skrotum ağrısı çoğunlukla iki hafta içinde geçer.",
+          ],
+          [
+            "1-2. ay",
+            "Morarma 3-4 haftada geçer; şişlik ve hassasiyet 6-8 haftaya kadar sürebilir.",
+            "Kontrol ultrasonu 4-8 hafta sonra yapılabilir.",
+          ],
+          [
+            "3. ay ve sonrası",
+            "Kısırlık için yapıldıysa ilk kontrol sperm analizi yapılır; doğal gebelik çoğunlukla 6-12 ay içinde olur.",
+            "Varikoselde belirgin bir farkın görülmesi birkaç ay sürebilir.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Süreler hastaneden hastaneye değişir. Tablo; İngiliz Üroloji Cerrahları Derneği (BAUS), İngiltere'deki NHS hastaneleri ve Cleveland Clinic'in hasta bilgilendirmelerinin özetidir.",
+      },
       { type: "h2", text: "İlk günler" },
       {
         type: "ul",
         items: [
-          "Hafif ağrı, şişlik ve morarma beklenen durumlardır.",
-          "İlk 24 saatte buz uygulaması şişliği azaltabilir. Buzu doğrudan cilde değil, bir beze sararak uygulayın.",
-          "Destekleyici iç çamaşırı ya da suspansuar rahatlık sağlar.",
-          "Ağrı için doktorunuzun önerdiği ilaçları kullanın.",
+          "Kasıkta ve skrotumda birkaç gün süren şişlik ve morarma beklenen bir durumdur.",
+          "Buzu bir beze sarıp seferde 10 dakikaya kadar uygulayabilir, gün içinde tekrarlayabilirsiniz. Buzu doğrudan cilde koymayın.",
+          "Destekleyici iç çamaşırı, suspansuar ya da dar bir bisiklet taytı rahatlık sağlar.",
+          "Ağrı için parasetamol ya da ibuprofen gibi basit ağrı kesiciler çoğu zaman yeterlidir; doktorunuzun önerisine uyun.",
+          "Kendiliğinden eriyen dikişler genellikle 2-3 haftada kaybolur, alınmaları gerekmez. Banyo ve pansuman için ameliyatı yapan ekibin talimatlarına uyun.",
+          "Embolizasyondan sonra giriş yerini 24-48 saat kuru tutun; sonrasında normal şekilde yıkanabilirsiniz.",
         ],
       },
-      { type: "h2", text: "Günlük hayata dönüş" },
+      { type: "h2", text: "İşe dönüş" },
       {
         type: "p",
-        text: "Masa başı işe çoğu kişi birkaç gün içinde dönebilir. Ağır kaldırma, yoğun spor ve bisiklet gibi etkinlikler için genellikle birkaç hafta beklenmesi önerilir. Spora ve cinsel ilişkiye dönüş zamanını doktorunuz belirler.",
+        text: "Masa başı çalışanların çoğu birkaç gün içinde işe döner. İşiniz ağır kaldırma ya da yoğun fiziksel çaba gerektiriyorsa daha uzun beklemeniz gerekebilir; dönüş zamanını ekibinizle konuşun. Embolizasyondan sonra günlük işlerin çoğuna 24 saat içinde dönülebilir.",
       },
-      { type: "h2", text: "Yara bakımı" },
+      { type: "h2", text: "Spor ve ağır kaldırma" },
       {
         type: "p",
-        text: "Banyo, pansuman ve dikişlerle ilgili talimatları ameliyatı yapan ekipten alın. Embolizasyonda kesi olmadığı için yalnızca kateterin girdiği küçük nokta takip edilir.",
+        text: "BAUS, ameliyattan sonraki ilk iki-üç hafta ağır kaldırma ve yoğun spordan kaçınmayı önerir. Cleveland Clinic en az iki hafta boyunca yaklaşık 4,5 kilogramdan ağır yük kaldırmamayı önerir. Laparoskopiden sonra tam iyileşme 10-14 gün sürer; çoğu kişi iki-dört haftada normal etkinliklerine döner. Embolizasyondan sonra bir hafta ağır kaldırma ve yoğun spor önerilmez.",
+      },
+      { type: "h2", text: "Cinsel ilişki" },
+      {
+        type: "p",
+        text: "Cleveland Clinic, dikişlerin iyileşmesi için en az bir hafta cinsel ilişki ve mastürbasyondan kaçınmayı önerir. Sizin için doğru zamanı ameliyatı yapan ekip belirler.",
+      },
+      { type: "h2", text: "Damarlar ne zaman kaybolur?" },
+      {
+        type: "p",
+        text: "Hemen değil. BAUS'a göre skrotumdaki damarlar ameliyattan hemen sonra, içlerindeki kan pıhtılaştığı ve hafifçe iltihaplandığı için bir süre daha belirgin ve hassas olabilir. Zamanla küçülürler ama nadiren tamamen kaybolurlar. Şikayetlerin geçmesi için damarların tamamen kaybolması gerekmez.",
+      },
+      {
+        type: "p",
+        text: "Embolizasyondan sonra da varikoselde belirgin bir farkın görülmesi birkaç ay sürebilir; şişliğin hemen inmemesi beklenen bir durumdur.",
       },
       { type: "h2", text: "Hangi durumlarda doktorunuzu aramalısınız?" },
       {
         type: "ul",
         items: [
-          "38 derecenin üzerinde ateş",
-          "Yarada artan kızarıklık, sıcaklık ya da akıntı",
-          "Hızla büyüyen şişlik ya da şiddetli ağrı",
-          "İdrar yapmada güçlük",
+          "38 derece ve üzerinde ateş ya da titreme",
+          "Yarada artan kızarıklık, sıcaklık, zonklama ya da renkli akıntı",
+          "Gün geçtikçe artan şişlik, morarma ya da ağrı",
+          "Bastırmaya rağmen durmayan kanama",
         ],
+      },
+      {
+        type: "warn",
+        text: "Embolizasyondan sonra göğüs ağrısı olursa beklemeden 112'yi arayın ya da acil servise başvurun. Çok nadir de olsa koil yerinden oynayabilir.",
       },
       { type: "h2", text: "Kontroller ve sperm analizi" },
       {
         type: "p",
-        text: "Kısırlık nedeniyle tedavi olanlarda kontrol sperm analizi genellikle 3. ve 6. aylarda yapılır. Sperm değerlerindeki düzelme bazı erkeklerde daha uzun sürebilir.",
+        text: "Kısırlık nedeniyle tedavi olduysanız ilk kontrol sperm analizi genellikle üç ay sonra yapılır; sperm değerlerinde düzelmenin görülmesi en az bu kadar sürer. Avrupa Üroloji Derneği'ne göre düzelme ortalama iki sperm üretim döngüsü içinde ortaya çıkar, doğal gebelik çoğunlukla ameliyattan 6-12 ay sonra gerçekleşir.",
+      },
+      {
+        type: "p",
+        text: "Kontrol zamanı hastaneye göre değişir. Örneğin Cambridge Üniversite Hastaneleri laparoskopiden sonraki kontrolü 6-12 hafta içinde, Royal Berkshire embolizasyondan sonraki kontrol ultrasonunu 4-8 hafta içinde planlar.",
       },
       { type: "h2", text: "Varikosel tekrarlar mı?" },
       {
         type: "p",
-        text: "Tedaviden sonra varikosel bazı hastalarda tekrarlayabilir. Kontrollerde muayene ve gerekirse ultrason ile değerlendirilir. Tekrarlama durumunda embolizasyon ya da yeniden ameliyat seçenek olabilir.",
+        text: "Bazı hastalarda tekrarlayabilir. Oran yönteme göre değişir ve en düşük oranlar mikrocerrahide bildirilmiştir; rakamlar için [yöntemlerin karşılaştırması](/varikosel-ameliyati#yontemlerin-karsilastirmasi) bölümüne bakın. Ameliyattan sonra sperm değerleri düzelmezse kalan ya da tekrarlayan varikoseli görmek için Doppler ultrason yapılabilir. Tekrarlama durumunda embolizasyon ya da yeniden ameliyat seçenek olabilir.",
       },
     ],
   },
@@ -457,7 +726,7 @@ export const ARTICLES = [
     summary:
       "Sperm üretimine etkisi, kılavuzlara göre kimlere tedavi önerilir, tedavi sonrası beklenti.",
     sources: ["eauSrh", "aua"],
-    related: ["varikosel-tedavisi", "varikosel-tanisi", "varikosel-ameliyati-sonrasi"],
+    related: ["varikosel-ameliyati", "varikosel-tedavisi", "varikosel-ameliyati-sonrasi"],
     blocks: [
       { type: "h2", text: "Varikosel sperm üretimini nasıl etkiler?" },
       {

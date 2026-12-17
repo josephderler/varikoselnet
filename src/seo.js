@@ -1,6 +1,6 @@
 import { ARTICLES, findArticle } from "./content/articles.js";
 import { POLICY_PAGE, STATIC_PAGES, findStaticPage } from "./content/pages.js";
-import { SITE } from "./site.js";
+import { SITE, plainText } from "./site.js";
 
 export const NOT_FOUND_PATH = "/404";
 export const ROUTES = [
@@ -205,7 +205,7 @@ export function buildHead(path) {
         mainEntity: faq.items.map((f) => ({
           "@type": "Question",
           name: f.q,
-          acceptedAnswer: { "@type": "Answer", text: f.a },
+          acceptedAnswer: { "@type": "Answer", text: plainText(f.a) },
         })),
       });
     }

@@ -29,7 +29,9 @@ npm run preview  # build çıktısını yerelde aç
   IndexNow anahtar dosyası; uzun title / description için uyarı.
 - `scripts/indexnow.mjs` — yayından sonra URL'leri IndexNow'a (Bing, Yandex) bildirir.
 - `vercel.json` — alan adının önceki sitesinden kalan adresler için 308 yönlendirmeleri.
-- `src/components/Hero.jsx` — 21st.dev "Coming Soon 2" (Hirael, MIT) tasarımından uyarlandı.
+- `src/index.css` — sade beyaz tema: renkler ve yazı tipleri tek yerde (`@theme`). Şematik
+  görseller (`public/gorseller/*.svg`) ve paylaşım görselleri (`og.png`, `og-satilik.png`)
+  aynı renklerle çizilir.
 
 ## Vercel
 

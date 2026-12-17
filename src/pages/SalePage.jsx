@@ -22,21 +22,21 @@ export default function SalePage() {
     <main>
       <Hero />
 
-      <section aria-labelledby="neden" className="mx-auto max-w-6xl px-5 pt-8">
-        <h2 id="neden" className="font-serif text-3xl font-medium tracking-tight text-foreground md:text-4xl">
+      <section aria-labelledby="neden" className="mx-auto max-w-6xl px-5 pt-16 md:pt-20">
+        <h2 id="neden" className="font-serif text-3xl font-medium tracking-tight text-foreground">
           Neden varikosel.net ve varikosel.tr?
         </h2>
-        <ul className="mt-8 grid gap-4 md:grid-cols-3">
+        <ul className="mt-6 grid gap-x-10 gap-y-6 border-t border-border pt-6 md:grid-cols-3">
           {REASONS.map((r) => (
-            <li key={r.title} className="rounded-2xl border border-border bg-card/60 p-6">
-              <h3 className="font-medium text-foreground">{r.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{r.text}</p>
+            <li key={r.title}>
+              <h3 className="font-semibold text-foreground">{r.title}</h3>
+              <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">{r.text}</p>
             </li>
           ))}
         </ul>
       </section>
 
-      <div className="mx-auto max-w-6xl px-5 pt-24">
+      <div className="mx-auto max-w-6xl px-5 pt-16 md:pt-20">
         <SaleCta />
       </div>
     </main>

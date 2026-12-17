@@ -2,7 +2,6 @@ import { useEffect, useRef } from "react";
 import { ARTICLES } from "../content/articles.js";
 import { GUIDE_GROUPS } from "../content/groups.js";
 import { POLICY_PAGE, SALE_PAGE } from "../content/pages.js";
-import { SITE } from "../site.js";
 
 const NAV = [
   { href: "/varikosel-nedir", label: "Varikosel nedir?" },
@@ -66,7 +65,7 @@ function MobileMenu({ path }) {
 
   return (
     <details ref={ref} className="group md:hidden">
-      <summary className="flex size-11 cursor-pointer list-none items-center justify-center rounded-full border border-border text-foreground transition hover:bg-card focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary [&::-webkit-details-marker]:hidden">
+      <summary className="flex size-11 cursor-pointer list-none items-center justify-center rounded-md border border-border text-foreground transition-colors hover:bg-card focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary [&::-webkit-details-marker]:hidden">
         <span className="sr-only">Menü</span>
         <svg
           aria-hidden="true"
@@ -97,17 +96,15 @@ function MobileMenu({ path }) {
       >
         {MENU_GROUPS.map((g) => (
           <div key={g.title} className="mt-6">
-            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-              {g.title}
-            </p>
-            <ul className="mt-2">
+            <p className="px-3 text-sm font-semibold text-muted-foreground">{g.title}</p>
+            <ul className="mt-1">
               {g.links.map((l) => (
                 <li key={l.href}>
                   <a
                     href={l.href}
                     onClick={close}
                     aria-current={l.href === path ? "page" : undefined}
-                    className="block rounded-lg px-3 py-2.5 text-[15px] text-foreground transition hover:bg-card aria-[current=page]:text-primary"
+                    className="block rounded-md px-3 py-2.5 text-[16px] text-foreground transition-colors hover:bg-card aria-[current=page]:font-semibold aria-[current=page]:text-primary"
                   >
                     {l.label}
                   </a>
@@ -123,29 +120,23 @@ function MobileMenu({ path }) {
 
 export default function Header({ path = "/" }) {
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-border/60 bg-background/75 backdrop-blur-md">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5">
-        <div className="flex items-center gap-2">
-          <a href="/" aria-label="varikosel.net ana sayfa">
-            <span className="font-serif text-lg font-semibold tracking-tight text-foreground">
-              varikosel<span className="text-primary">.net</span>
-            </span>
-          </a>
-          <a
-            href="/satilik"
-            className="hidden rounded-full border border-primary/40 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider text-primary transition hover:bg-primary/10 sm:inline"
-          >
-            satılık
-          </a>
-        </div>
+        <a
+          href="/"
+          aria-label="varikosel.net ana sayfa"
+          className="font-serif text-xl font-semibold tracking-tight text-foreground"
+        >
+          varikosel<span className="font-medium text-muted-foreground">.net</span>
+        </a>
         <nav aria-label="Ana menü" className="hidden md:block">
-          <ul className="flex items-center gap-6 text-sm text-muted-foreground">
+          <ul className="flex items-center gap-7 text-[15px] text-muted-foreground">
             {NAV.map((n) => (
               <li key={n.href}>
                 <a
                   href={n.href}
                   aria-current={n.href === path ? "page" : undefined}
-                  className="transition hover:text-foreground aria-[current=page]:text-foreground"
+                  className="transition-colors hover:text-foreground aria-[current=page]:font-medium aria-[current=page]:text-foreground"
                 >
                   {n.label}
                 </a>
@@ -153,14 +144,14 @@ export default function Header({ path = "/" }) {
             ))}
           </ul>
         </nav>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-3">
           <a
-            href={SITE.whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-full bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition hover:opacity-90"
+            href={SALE_PAGE.path}
+            aria-current={SALE_PAGE.path === path ? "page" : undefined}
+            className="text-sm font-semibold text-primary underline decoration-primary/40 underline-offset-4 transition-colors hover:decoration-primary"
           >
-            Teklif ver
+            <span className="sm:hidden">Satılık</span>
+            <span className="hidden sm:inline">Alan adı satılık</span>
           </a>
           <MobileMenu path={path} />
         </div>

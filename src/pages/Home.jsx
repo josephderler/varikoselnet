@@ -1,4 +1,3 @@
-import Sparkles from "../components/Sparkles.jsx";
 import SaleCta from "../components/SaleCta.jsx";
 import { ARTICLES } from "../content/articles.js";
 import { GUIDE_GROUPS } from "../content/groups.js";
@@ -84,45 +83,35 @@ const QUESTIONS = [
 
 const SHORT_ANSWER_SOURCES = ["eauSrh", "medlineplus"];
 
+const LINK = "font-semibold text-primary underline decoration-primary/40 underline-offset-4 transition-colors hover:decoration-primary";
+
 export default function Home() {
   const bySlug = Object.fromEntries(ARTICLES.map((a) => [a.slug, a]));
 
   return (
     <main>
-      <section className="relative isolate overflow-hidden pt-32">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[560px] [mask-image:radial-gradient(60%_60%_at_50%_0%,black,transparent)]"
-        >
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,color-mix(in_oklch,var(--color-primary)_40%,transparent),transparent_70%)] opacity-40" />
-          <Sparkles density={3} size={1.3} />
-        </div>
-
-        <div className="anim-fade-up mx-auto max-w-6xl px-5">
-          <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-primary">
-            Kaynaklı Türkçe rehber
-          </p>
-          <h1 className="mt-3 max-w-3xl font-serif text-5xl font-medium leading-[1.05] tracking-tight text-foreground sm:text-6xl">
+      <section className="mx-auto max-w-6xl px-5 pt-28 md:pt-32">
+        <div className="max-w-3xl">
+          <p className="text-sm font-semibold text-muted-foreground">Kaynaklı Türkçe rehber</p>
+          <h1 className="mt-2 font-serif text-4xl font-medium leading-[1.08] tracking-tight text-foreground sm:text-5xl">
             Varikosel rehberi
           </h1>
-          <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
+          <p className="mt-5 text-pretty text-lg leading-relaxed text-muted-foreground">
             Belirtiler ve ağrı, dereceler ve Doppler ultrason, ameliyat ve
             embolizasyon, ilaçlar ve bitkisel yöntemler, spor ve kısırlık:
             uluslararası üroloji kılavuzlarına ve bilimsel çalışmalara dayanan
             sade bilgiler.
           </p>
 
-          <div className="mt-8 max-w-3xl rounded-2xl border border-primary/30 bg-card/70 p-6 backdrop-blur-sm">
-            <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-primary">
-              Kısa yanıt
-            </p>
-            <p className="mt-3 text-lg leading-relaxed text-foreground">
+          <div className="mt-8 rounded-md border border-l-4 border-border border-l-primary bg-card px-6 py-5">
+            <p className="text-sm font-semibold text-foreground">Kısa yanıt</p>
+            <p className="mt-2 text-[17px] leading-relaxed text-foreground">
               Varikosel, testisleri saran toplardamarların genişlemesidir ve
               erkeklerin yaklaşık yüzde 15'inde görülür. Çoğu zaman zararsızdır ve
               tedavi gerektirmez. Ağrı, testiste küçülme ya da sperm değerlerinde
               bozulma varsa tedavi seçenekleri bir üroloji uzmanıyla değerlendirilir.
             </p>
-            <p className="mt-3 text-xs text-muted-foreground">
+            <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
               Kaynak:{" "}
               {SHORT_ANSWER_SOURCES.map((k, i) => (
                 <span key={k}>
@@ -143,13 +132,13 @@ export default function Home() {
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a
               href="/varikosel-nedir"
-              className="rounded-full bg-primary px-6 py-3 text-center text-sm font-semibold text-primary-foreground transition hover:opacity-90"
+              className="rounded-md bg-primary px-5 py-3 text-center text-[15px] font-semibold text-primary-foreground transition-opacity hover:opacity-90"
             >
               Rehbere başla
             </a>
             <a
               href="/sik-sorulan-sorular"
-              className="rounded-full border border-border px-6 py-3 text-center text-sm font-medium text-foreground transition hover:bg-card"
+              className="rounded-md border border-border px-5 py-3 text-center text-[15px] font-semibold text-foreground transition-colors hover:bg-card"
             >
               Sık sorulan sorular
             </a>
@@ -157,39 +146,25 @@ export default function Home() {
         </div>
       </section>
 
-      <section aria-labelledby="rehber" className="mx-auto max-w-6xl px-5 pt-20">
-        <h2 id="rehber" className="scroll-mt-24 font-serif text-3xl font-medium tracking-tight text-foreground md:text-4xl">
+      <section aria-labelledby="rehber" className="mx-auto max-w-6xl px-5 pt-16 md:pt-20">
+        <h2 id="rehber" className="scroll-mt-24 font-serif text-3xl font-medium tracking-tight text-foreground">
           Rehberdeki konular
         </h2>
         {GUIDE_GROUPS.map((g) => (
-          <div key={g.title} className="mt-10">
-            <h3 className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-              {g.title}
-            </h3>
-            <ul
-              className={
-                g.slugs.length === 2
-                  ? "mt-4 grid gap-4 sm:grid-cols-2"
-                  : "mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
-              }
-            >
+          <div key={g.title} className="mt-8 border-t border-border pt-5">
+            <h3 className="text-[15px] font-semibold text-foreground">{g.title}</h3>
+            <ul className="mt-4 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
               {g.slugs
                 .map((s) => bySlug[s])
                 .filter(Boolean)
                 .map((a) => (
                   <li key={a.slug}>
-                    <a
-                      href={`/${a.slug}`}
-                      className="group block h-full rounded-2xl border border-border bg-card/60 p-6 transition hover:border-primary/50"
-                    >
-                      <span className="block font-serif text-xl font-medium text-foreground">
+                    <a href={`/${a.slug}`} className="group block">
+                      <span className="block font-serif text-lg font-medium text-primary underline-offset-4 group-hover:underline">
                         {a.navTitle}
                       </span>
-                      <span className="mt-2 block text-sm leading-relaxed text-muted-foreground">
+                      <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">
                         {a.summary}
-                      </span>
-                      <span className="mt-4 inline-block text-sm text-primary">
-                        Oku <span aria-hidden="true">→</span>
                       </span>
                     </a>
                   </li>
@@ -199,58 +174,49 @@ export default function Home() {
         ))}
       </section>
 
-      <section aria-labelledby="sorular" className="mx-auto max-w-6xl px-5 pt-20">
-        <h2 id="sorular" className="font-serif text-3xl font-medium tracking-tight text-foreground md:text-4xl">
+      <section aria-labelledby="sorular" className="mx-auto max-w-6xl px-5 pt-16 md:pt-20">
+        <h2 id="sorular" className="font-serif text-3xl font-medium tracking-tight text-foreground">
           En çok sorulanlar
         </h2>
-        <ul className="mt-8 grid gap-3 md:grid-cols-2">
+        <ul className="mt-6 grid border-b border-border md:grid-cols-2 md:gap-x-10">
           {QUESTIONS.map((x) => (
-            <li key={x.href}>
+            <li key={x.href} className="border-t border-border">
               <a
                 href={x.href}
-                className="flex h-full items-center justify-between gap-4 rounded-xl border border-border bg-card/60 px-5 py-4 text-foreground transition hover:border-primary/50"
+                className="block py-3.5 text-[16px] text-foreground underline-offset-4 transition-colors hover:text-primary hover:underline"
               >
-                <span>{x.q}</span>
-                <span aria-hidden="true" className="text-primary">
-                  →
-                </span>
+                {x.q}
               </a>
             </li>
           ))}
         </ul>
-        <a
-          href="/sik-sorulan-sorular"
-          className="mt-6 inline-block text-sm text-primary underline-offset-4 hover:underline"
-        >
-          Bütün sık sorulan sorular <span aria-hidden="true">→</span>
+        <a href="/sik-sorulan-sorular" className={`mt-5 inline-block text-sm ${LINK}`}>
+          Bütün sık sorulan sorular
         </a>
       </section>
 
-      <section aria-labelledby="nasil" className="mx-auto max-w-6xl px-5 pt-20">
-        <div className="rounded-2xl border border-border bg-card/60 p-6 md:p-8">
+      <section aria-labelledby="nasil" className="mx-auto max-w-6xl px-5 pt-16 md:pt-20">
+        <div className="max-w-3xl border-t border-border pt-8">
           <h2 id="nasil" className="font-serif text-2xl font-medium text-foreground">
             Bu rehber nasıl hazırlanıyor?
           </h2>
-          <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+          <p className="mt-3 leading-relaxed text-muted-foreground">
             Bu sayfalar bir hastane, klinik ya da hekim tarafından yazılmamıştır.
             Başta Avrupa ve Amerikan üroloji derneklerinin kılavuzları olmak üzere
             hasta bilgilendirme metinlerinin ve bilimsel çalışmaların sade bir
             Türkçe özetidir. Her sayfanın sonunda kullanılan kaynaklar listelenir.
           </p>
-          <a
-            href={POLICY_PAGE.path}
-            className="mt-4 inline-block text-sm text-primary underline-offset-4 hover:underline"
-          >
-            Yayın ilkelerini oku <span aria-hidden="true">→</span>
+          <a href={POLICY_PAGE.path} className={`mt-4 inline-block text-sm ${LINK}`}>
+            Yayın ilkelerini oku
           </a>
+          <p className="mt-6 text-xs text-muted-foreground">
+            Bu bilgiler genel bilgilendirme amaçlıdır ve tıbbi tanı ya da tedavinin
+            yerine geçmez.
+          </p>
         </div>
-        <p className="mt-6 text-xs text-muted-foreground">
-          Bu bilgiler genel bilgilendirme amaçlıdır ve tıbbi tanı ya da tedavinin
-          yerine geçmez.
-        </p>
       </section>
 
-      <div className="mx-auto max-w-6xl px-5 pt-20">
+      <div className="mx-auto max-w-6xl px-5 pt-16 md:pt-20">
         <SaleCta compact showDetails />
       </div>
     </main>

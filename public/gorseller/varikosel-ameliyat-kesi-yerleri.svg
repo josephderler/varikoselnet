@@ -2,56 +2,56 @@
 <title>Varikosel ameliyatında kesi yerleri</title>
 <desc>Şematik çizim, kişiye karşıdan bakış: kişinin sağı görselin solunda. Sol testis toplardamarı skrotumdan kasık kanalı boyunca yukarı, karın arka duvarına uzanır. Kesi yerleri numaralıdır: 1 kasığın hemen altı (mikrocerrahi), 2 kasık (açık ameliyat ya da mikrocerrahi), 3 kasığın üstü (yüksek bağlama, retroperitoneal), 4 göbek altı ve karın altındaki küçük delikler (laparoskopi).</desc>
 <defs>
-<linearGradient id="fadeTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12151c" stop-opacity="1"/><stop offset="1" stop-color="#12151c" stop-opacity="0"/></linearGradient>
-<linearGradient id="fadeBottom" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12151c" stop-opacity="0"/><stop offset="1" stop-color="#12151c" stop-opacity="1"/></linearGradient>
+<linearGradient id="fadeTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeBottom" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#ffffff" stop-opacity="1"/></linearGradient>
 </defs>
-<rect width="560" height="740" fill="#12151c"/>
-<text x="96" y="34" font-size="18" font-weight="600" fill="#a1a1aa" text-anchor="middle">Kişinin sağı</text>
-<text x="464" y="34" font-size="18" font-weight="600" fill="#a1a1aa" text-anchor="middle">Kişinin solu</text>
-<path d="M176 56C168 130 140 220 136 320C134 400 144 480 152 560L232 560C236 512 248 470 262 446L298 446C312 470 324 512 328 560L408 560C416 480 426 400 424 320C420 220 392 130 384 56Z" fill="#1b2029"/>
-<path d="M176 56C168 130 140 220 136 320C134 400 144 480 152 560" fill="none" stroke="#8b8b94" stroke-width="2"/>
-<path d="M384 56C392 130 420 220 424 320C426 400 416 480 408 560" fill="none" stroke="#8b8b94" stroke-width="2"/>
-<path d="M232 560C236 512 248 470 262 446" fill="none" stroke="#8b8b94" stroke-width="2"/>
-<path d="M328 560C324 512 312 470 298 446" fill="none" stroke="#8b8b94" stroke-width="2"/>
-<ellipse cx="280" cy="150" rx="5" ry="7" fill="none" stroke="#8b8b94" stroke-width="2"/>
-<text x="292" y="155" font-size="13" font-weight="500" fill="#a1a1aa">göbek</text>
-<path d="M168 312L262 382" stroke="#a1a1aa" stroke-width="1.6" fill="none" stroke-dasharray="7 6" stroke-linecap="round" opacity="0.85"/>
-<path d="M392 312L298 382" stroke="#a1a1aa" stroke-width="1.6" fill="none" stroke-dasharray="7 6" stroke-linecap="round" opacity="0.85"/>
-<text x="221" y="339" font-size="13" font-weight="500" fill="#a1a1aa" text-anchor="middle" transform="rotate(36.7 221 339)">kasık</text>
-<path d="M304 416L306 368L345 335C352 312 358 288 356 260C354 220 350 180 344 130C341 100 338 76 336 56" fill="none" stroke="#12151c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M304 416L306 368L345 335C352 312 358 288 356 260C354 220 350 180 344 130C341 100 338 76 336 56" fill="none" stroke="#7dd3e0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M250 416C240 430 234 456 238 482C242 504 262 512 280 506C298 512 318 504 322 482C326 456 320 430 310 416C300 406 260 406 250 416Z" fill="#1b2029" stroke="#8b8b94" stroke-width="2"/>
-<path d="M280 418L280 504" stroke="#8b8b94" stroke-width="1.4" fill="none" opacity="0.45" stroke-linecap="round"/>
-<ellipse cx="262" cy="480" rx="11" ry="16" fill="#232935" stroke="#8b8b94" stroke-width="1.6"/>
-<ellipse cx="299" cy="484" rx="11" ry="16" fill="#232935" stroke="#8b8b94" stroke-width="1.6"/>
-<path d="M296 466L297.7 463.2L297.9 460.1L293.9 456.6L294.5 453.6L299.8 451.2L302.1 448.5L298.3 445L295.1 441.5L298 438.8L303.1 436.4L302.9 433.3L298.3 429.7L297.2 426.5L301.7 424.1L303 421.2L302 418" fill="none" stroke="#12151c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M296 466L297.7 463.2L297.9 460.1L293.9 456.6L294.5 453.6L299.8 451.2L302.1 448.5L298.3 445L295.1 441.5L298 438.8L303.1 436.4L302.9 433.3L298.3 429.7L297.2 426.5L301.7 424.1L303 421.2L302 418" fill="none" stroke="#7dd3e0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M306 466L305.8 463L302.9 460L305.4 457L310.4 454L307.6 451L302 448L303.4 445L309.3 442L309.4 439L303.5 436L302 433L307.5 430L310.4 427L305.7 424L304.4 421L306 418" fill="none" stroke="#12151c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M306 466L305.8 463L302.9 460L305.4 457L310.4 454L307.6 451L302 448L303.4 445L309.3 442L309.4 439L303.5 436L302 433L307.5 430L310.4 427L305.7 424L304.4 421L306 418" fill="none" stroke="#7dd3e0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect width="560" height="740" fill="#ffffff"/>
+<text x="96" y="34" font-size="18" font-weight="600" fill="#5d636c" text-anchor="middle">Kişinin sağı</text>
+<text x="464" y="34" font-size="18" font-weight="600" fill="#5d636c" text-anchor="middle">Kişinin solu</text>
+<path d="M176 56C168 130 140 220 136 320C134 400 144 480 152 560L232 560C236 512 248 470 262 446L298 446C312 470 324 512 328 560L408 560C416 480 426 400 424 320C420 220 392 130 384 56Z" fill="#f2f3f1"/>
+<path d="M176 56C168 130 140 220 136 320C134 400 144 480 152 560" fill="none" stroke="#8c929a" stroke-width="2"/>
+<path d="M384 56C392 130 420 220 424 320C426 400 416 480 408 560" fill="none" stroke="#8c929a" stroke-width="2"/>
+<path d="M232 560C236 512 248 470 262 446" fill="none" stroke="#8c929a" stroke-width="2"/>
+<path d="M328 560C324 512 312 470 298 446" fill="none" stroke="#8c929a" stroke-width="2"/>
+<ellipse cx="280" cy="150" rx="5" ry="7" fill="none" stroke="#8c929a" stroke-width="2"/>
+<text x="292" y="155" font-size="13" font-weight="500" fill="#5d636c">göbek</text>
+<path d="M168 312L262 382" stroke="#5d636c" stroke-width="1.6" fill="none" stroke-dasharray="7 6" stroke-linecap="round" opacity="0.85"/>
+<path d="M392 312L298 382" stroke="#5d636c" stroke-width="1.6" fill="none" stroke-dasharray="7 6" stroke-linecap="round" opacity="0.85"/>
+<text x="221" y="339" font-size="13" font-weight="500" fill="#5d636c" text-anchor="middle" transform="rotate(36.7 221 339)">kasık</text>
+<path d="M304 416L306 368L345 335C352 312 358 288 356 260C354 220 350 180 344 130C341 100 338 76 336 56" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M304 416L306 368L345 335C352 312 358 288 356 260C354 220 350 180 344 130C341 100 338 76 336 56" fill="none" stroke="#13808c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 416C240 430 234 456 238 482C242 504 262 512 280 506C298 512 318 504 322 482C326 456 320 430 310 416C300 406 260 406 250 416Z" fill="#f2f3f1" stroke="#8c929a" stroke-width="2"/>
+<path d="M280 418L280 504" stroke="#8c929a" stroke-width="1.4" fill="none" opacity="0.45" stroke-linecap="round"/>
+<ellipse cx="262" cy="480" rx="11" ry="16" fill="#e9ebee" stroke="#8c929a" stroke-width="1.6"/>
+<ellipse cx="299" cy="484" rx="11" ry="16" fill="#e9ebee" stroke="#8c929a" stroke-width="1.6"/>
+<path d="M296 466L297.7 463.2L297.9 460.1L293.9 456.6L294.5 453.6L299.8 451.2L302.1 448.5L298.3 445L295.1 441.5L298 438.8L303.1 436.4L302.9 433.3L298.3 429.7L297.2 426.5L301.7 424.1L303 421.2L302 418" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M296 466L297.7 463.2L297.9 460.1L293.9 456.6L294.5 453.6L299.8 451.2L302.1 448.5L298.3 445L295.1 441.5L298 438.8L303.1 436.4L302.9 433.3L298.3 429.7L297.2 426.5L301.7 424.1L303 421.2L302 418" fill="none" stroke="#13808c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M306 466L305.8 463L302.9 460L305.4 457L310.4 454L307.6 451L302 448L303.4 445L309.3 442L309.4 439L303.5 436L302 433L307.5 430L310.4 427L305.7 424L304.4 421L306 418" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M306 466L305.8 463L302.9 460L305.4 457L310.4 454L307.6 451L302 448L303.4 445L309.3 442L309.4 439L303.5 436L302 433L307.5 430L310.4 427L305.7 424L304.4 421L306 418" fill="none" stroke="#13808c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="100" y="54" width="360" height="46" fill="url(#fadeTop)"/><rect x="100" y="512" width="360" height="50" fill="url(#fadeBottom)"/>
-<text x="280" y="530" font-size="14" font-weight="500" fill="#a1a1aa" text-anchor="middle">Skrotum</text>
-<path d="M321 382L299 398" stroke="#12151c" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M321 382L299 398" stroke="#f4c97a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
-<path d="M309 365L343 337" stroke="#12151c" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M309 365L343 337" stroke="#f4c97a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
-<path d="M334 287L374 279" stroke="#12151c" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M334 287L374 279" stroke="#f4c97a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
-<path d="M275 171L285 171" stroke="#12151c" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M275 171L285 171" stroke="#f4c97a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
-<path d="M217 258L227 258" stroke="#12151c" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M217 258L227 258" stroke="#f4c97a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
-<path d="M275 252L285 252" stroke="#12151c" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M275 252L285 252" stroke="#f4c97a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
-<circle cx="342" cy="402" r="12" fill="#12151c" stroke="#f4c97a" stroke-width="2"/><text x="342" y="407" font-size="14" font-weight="700" fill="#f4f4f5" text-anchor="middle">1</text>
-<circle cx="310" cy="330" r="12" fill="#12151c" stroke="#f4c97a" stroke-width="2"/><text x="310" y="335" font-size="14" font-weight="700" fill="#f4f4f5" text-anchor="middle">2</text>
-<circle cx="392" cy="264" r="12" fill="#12151c" stroke="#f4c97a" stroke-width="2"/><text x="392" y="269" font-size="14" font-weight="700" fill="#f4f4f5" text-anchor="middle">3</text>
-<path d="M245.4 198.5L276.9 173.5" stroke="#a1a1aa" stroke-width="1.4" fill="none" />
-<path d="M232.9 217.6L223 254.1" stroke="#a1a1aa" stroke-width="1.4" fill="none" />
-<path d="M244.3 214.7L277.2 249.1" stroke="#a1a1aa" stroke-width="1.4" fill="none" />
-<circle cx="236" cy="206" r="12" fill="#12151c" stroke="#f4c97a" stroke-width="2"/><text x="236" y="211" font-size="14" font-weight="700" fill="#f4f4f5" text-anchor="middle">4</text>
-<text x="432" y="150" font-size="16" font-weight="600" fill="#f4f4f5">Sol testis</text>
-<text x="432" y="170" font-size="16" font-weight="600" fill="#f4f4f5">toplardamarı</text>
-<path d="M428 164L352 164" stroke="#a1a1aa" stroke-width="1.4" fill="none" />
-<circle cx="348" cy="164" r="3.2" fill="#f4f4f5"/>
-<path d="M24 580L536 580" stroke="#262b36" stroke-width="1.5" fill="none" />
-<circle cx="36" cy="607" r="11" fill="#12151c" stroke="#f4c97a" stroke-width="2"/><text x="36" y="612" font-size="14" font-weight="700" fill="#f4f4f5" text-anchor="middle">1</text>
-<text x="58" y="612" font-size="17" font-weight="700" fill="#f4f4f5">Kasığın hemen altı:<tspan font-weight="500" fill="#a1a1aa"> mikrocerrahi</tspan></text>
-<circle cx="36" cy="637" r="11" fill="#12151c" stroke="#f4c97a" stroke-width="2"/><text x="36" y="642" font-size="14" font-weight="700" fill="#f4f4f5" text-anchor="middle">2</text>
-<text x="58" y="642" font-size="17" font-weight="700" fill="#f4f4f5">Kasık:<tspan font-weight="500" fill="#a1a1aa"> açık ameliyat ya da mikrocerrahi</tspan></text>
-<circle cx="36" cy="667" r="11" fill="#12151c" stroke="#f4c97a" stroke-width="2"/><text x="36" y="672" font-size="14" font-weight="700" fill="#f4f4f5" text-anchor="middle">3</text>
-<text x="58" y="672" font-size="17" font-weight="700" fill="#f4f4f5">Kasığın üstü:<tspan font-weight="500" fill="#a1a1aa"> yüksek bağlama (retroperitoneal)</tspan></text>
-<circle cx="36" cy="697" r="11" fill="#12151c" stroke="#f4c97a" stroke-width="2"/><text x="36" y="702" font-size="14" font-weight="700" fill="#f4f4f5" text-anchor="middle">4</text>
-<text x="58" y="702" font-size="17" font-weight="700" fill="#f4f4f5">Göbek altı ve karın altı:<tspan font-weight="500" fill="#a1a1aa"> laparoskopi</tspan></text>
-<text x="546" y="726" font-size="13" font-weight="500" fill="#a1a1aa" text-anchor="end" opacity="0.75">varikosel.net · şematik</text>
+<text x="280" y="530" font-size="14" font-weight="500" fill="#5d636c" text-anchor="middle">Skrotum</text>
+<path d="M321 382L299 398" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M321 382L299 398" stroke="#c27c0e" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<path d="M309 365L343 337" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M309 365L343 337" stroke="#c27c0e" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<path d="M334 287L374 279" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M334 287L374 279" stroke="#c27c0e" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<path d="M275 171L285 171" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M275 171L285 171" stroke="#c27c0e" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<path d="M217 258L227 258" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M217 258L227 258" stroke="#c27c0e" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<path d="M275 252L285 252" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M275 252L285 252" stroke="#c27c0e" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<circle cx="342" cy="402" r="12" fill="#ffffff" stroke="#c27c0e" stroke-width="2"/><text x="342" y="407" font-size="14" font-weight="700" fill="#1c1f23" text-anchor="middle">1</text>
+<circle cx="310" cy="330" r="12" fill="#ffffff" stroke="#c27c0e" stroke-width="2"/><text x="310" y="335" font-size="14" font-weight="700" fill="#1c1f23" text-anchor="middle">2</text>
+<circle cx="392" cy="264" r="12" fill="#ffffff" stroke="#c27c0e" stroke-width="2"/><text x="392" y="269" font-size="14" font-weight="700" fill="#1c1f23" text-anchor="middle">3</text>
+<path d="M245.4 198.5L276.9 173.5" stroke="#5d636c" stroke-width="1.4" fill="none" />
+<path d="M232.9 217.6L223 254.1" stroke="#5d636c" stroke-width="1.4" fill="none" />
+<path d="M244.3 214.7L277.2 249.1" stroke="#5d636c" stroke-width="1.4" fill="none" />
+<circle cx="236" cy="206" r="12" fill="#ffffff" stroke="#c27c0e" stroke-width="2"/><text x="236" y="211" font-size="14" font-weight="700" fill="#1c1f23" text-anchor="middle">4</text>
+<text x="432" y="150" font-size="16" font-weight="600" fill="#1c1f23">Sol testis</text>
+<text x="432" y="170" font-size="16" font-weight="600" fill="#1c1f23">toplardamarı</text>
+<path d="M428 164L352 164" stroke="#5d636c" stroke-width="1.4" fill="none" />
+<circle cx="348" cy="164" r="3.2" fill="#1c1f23"/>
+<path d="M24 580L536 580" stroke="#e5e5e0" stroke-width="1.5" fill="none" />
+<circle cx="36" cy="607" r="11" fill="#ffffff" stroke="#c27c0e" stroke-width="2"/><text x="36" y="612" font-size="14" font-weight="700" fill="#1c1f23" text-anchor="middle">1</text>
+<text x="58" y="612" font-size="17" font-weight="700" fill="#1c1f23">Kasığın hemen altı:<tspan font-weight="500" fill="#5d636c"> mikrocerrahi</tspan></text>
+<circle cx="36" cy="637" r="11" fill="#ffffff" stroke="#c27c0e" stroke-width="2"/><text x="36" y="642" font-size="14" font-weight="700" fill="#1c1f23" text-anchor="middle">2</text>
+<text x="58" y="642" font-size="17" font-weight="700" fill="#1c1f23">Kasık:<tspan font-weight="500" fill="#5d636c"> açık ameliyat ya da mikrocerrahi</tspan></text>
+<circle cx="36" cy="667" r="11" fill="#ffffff" stroke="#c27c0e" stroke-width="2"/><text x="36" y="672" font-size="14" font-weight="700" fill="#1c1f23" text-anchor="middle">3</text>
+<text x="58" y="672" font-size="17" font-weight="700" fill="#1c1f23">Kasığın üstü:<tspan font-weight="500" fill="#5d636c"> yüksek bağlama (retroperitoneal)</tspan></text>
+<circle cx="36" cy="697" r="11" fill="#ffffff" stroke="#c27c0e" stroke-width="2"/><text x="36" y="702" font-size="14" font-weight="700" fill="#1c1f23" text-anchor="middle">4</text>
+<text x="58" y="702" font-size="17" font-weight="700" fill="#1c1f23">Göbek altı ve karın altı:<tspan font-weight="500" fill="#5d636c"> laparoskopi</tspan></text>
+<text x="546" y="726" font-size="13" font-weight="500" fill="#5d636c" text-anchor="end" opacity="0.75">varikosel.net · şematik</text>
 </svg>

@@ -3,9 +3,9 @@ import { SITE, SOURCES, formatTrDate } from "../site.js";
 
 // Yayın ilkeleri: içeriğin kim tarafından, hangi kaynaklarla ve nasıl
 // hazırlandığını açıkça anlatır (hekim kontrolü yoktur; bu açıkça yazılır).
-const H2 = "mt-12 scroll-mt-24 font-serif text-2xl font-medium tracking-tight text-foreground md:text-3xl";
-const UL = "mt-4 list-disc space-y-2 pl-5 marker:text-primary";
-const LINK = "text-primary underline-offset-4 hover:underline";
+const H2 = "mt-12 scroll-mt-24 font-serif text-2xl font-medium leading-snug tracking-tight text-foreground md:text-[28px]";
+const UL = "mt-4 list-disc space-y-2 pl-5 marker:text-muted-foreground";
+const LINK = "text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary";
 const SOURCE_GROUPS = [
   { type: "guideline", title: "Kılavuzlar" },
   { type: "patient", title: "Hasta bilgilendirme metinleri" },
@@ -16,11 +16,11 @@ const SOURCE_GROUPS = [
 
 export default function PolicyPage() {
   return (
-    <main className="mx-auto max-w-3xl px-5 pb-8 pt-28">
+    <main className="mx-auto max-w-3xl px-5 pb-8 pt-24 md:pt-28">
       <nav aria-label="Konum" className="text-sm text-muted-foreground">
         <ol className="flex flex-wrap items-center gap-2">
           <li>
-            <a href="/" className="hover:text-foreground">
+            <a href="/" className="underline-offset-4 hover:text-foreground hover:underline">
               Ana sayfa
             </a>
           </li>
@@ -31,9 +31,9 @@ export default function PolicyPage() {
         </ol>
       </nav>
 
-      <article className="mt-8">
+      <article className="mt-6">
         <header>
-          <h1 className="font-serif text-4xl font-medium leading-tight tracking-tight text-foreground md:text-5xl">
+          <h1 className="font-serif text-4xl font-medium leading-tight tracking-tight text-foreground md:text-[44px]">
             Yayın ilkeleri
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
@@ -41,13 +41,13 @@ export default function PolicyPage() {
             bağımsız bir rehberdir. Bu sayfa içeriğin hangi kaynaklarla, nasıl
             hazırlandığını ve nasıl güncellendiğini anlatır.
           </p>
-          <p className="mt-4 text-xs text-muted-foreground">
+          <p className="mt-4 text-[13px] text-muted-foreground">
             Son güncelleme:{" "}
             <time dateTime={POLICY_PAGE.updated}>{formatTrDate(POLICY_PAGE.updated)}</time>
           </p>
         </header>
 
-        <div className="text-[17px] leading-relaxed text-foreground/85">
+        <div className="text-[17px] leading-[1.75] text-foreground/90">
           <h2 className={H2}>Bu site nedir, ne değildir?</h2>
           <ul className={UL}>
             <li>
@@ -124,16 +124,16 @@ export default function PolicyPage() {
             href={SITE.whatsappReportUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-5 inline-block rounded-full border border-border px-5 py-2.5 text-sm text-foreground transition hover:bg-card"
+            className="mt-5 inline-block rounded-md border border-border px-5 py-2.5 text-[15px] font-semibold text-foreground transition-colors hover:bg-card"
           >
             WhatsApp ile hata bildir
           </a>
 
           <aside
             role="note"
-            className="mt-12 rounded-xl border border-amber-400/30 bg-amber-400/10 p-4 text-[15px] text-amber-100"
+            className="mt-12 rounded-md border border-amber-300 bg-amber-50 p-4 text-[15px] leading-relaxed text-amber-950"
           >
-            <strong className="font-semibold text-amber-200">Önemli: </strong>
+            <strong className="font-semibold">Önemli: </strong>
             Bu sitedeki bilgiler genel bilgilendirme amaçlıdır; tanı ya da tedavinin
             yerine geçmez. Ani ve şiddetli testis ağrısı acil bir durumun işareti
             olabilir: beklemeden 112'yi arayın ya da en yakın acil servise başvurun.

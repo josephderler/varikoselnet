@@ -25,7 +25,7 @@ function renderInline(text) {
 
 export default function ArticleBody({ blocks }) {
   return (
-    <div className="text-[17px] leading-relaxed text-foreground/85">
+    <div className="text-[17px] leading-[1.75] text-foreground/90">
       {blocks.map((b, i) => {
         switch (b.type) {
           case "h2":
@@ -33,7 +33,7 @@ export default function ArticleBody({ blocks }) {
               <h2
                 key={i}
                 id={slugify(b.text)}
-                className="mt-12 scroll-mt-24 font-serif text-2xl font-medium tracking-tight text-foreground md:text-3xl"
+                className="mt-12 scroll-mt-24 font-serif text-2xl font-medium leading-snug tracking-tight text-foreground md:text-[28px]"
               >
                 {b.text}
               </h2>
@@ -56,7 +56,7 @@ export default function ArticleBody({ blocks }) {
             );
           case "ul":
             return (
-              <ul key={i} className="mt-4 list-disc space-y-2 pl-5 marker:text-primary">
+              <ul key={i} className="mt-4 list-disc space-y-2 pl-5 marker:text-muted-foreground">
                 {b.items.map((it, j) => (
                   <li key={j}>{renderInline(it)}</li>
                 ))}
@@ -67,9 +67,9 @@ export default function ArticleBody({ blocks }) {
               <aside
                 key={i}
                 role="note"
-                className="mt-6 rounded-xl border border-amber-400/30 bg-amber-400/10 p-4 text-[15px] text-amber-100"
+                className="mt-6 rounded-md border border-amber-300 bg-amber-50 p-4 text-[15px] leading-relaxed text-amber-950"
               >
-                <strong className="font-semibold text-amber-200">Dikkat: </strong>
+                <strong className="font-semibold">Dikkat: </strong>
                 {renderInline(b.text)}
               </aside>
             );
@@ -77,8 +77,8 @@ export default function ArticleBody({ blocks }) {
             // Dar ekranda her satır bir kart olur: sütun başlığı hücrenin üstünde
             // görünür, yatay kaydırma gerekmez. sm ve üstünde normal tablo.
             return (
-              <div key={i} className="mt-6 overflow-x-auto rounded-xl border border-border">
-                <table className="block w-full text-left text-[15px] sm:table sm:min-w-[520px]">
+              <div key={i} className="mt-6 overflow-x-auto rounded-md border border-border">
+                <table className="block w-full text-left text-[15px] leading-relaxed sm:table sm:min-w-[520px]">
                   <thead className="hidden bg-card text-foreground sm:table-header-group">
                     <tr>
                       {b.headers.map((h) => (
@@ -99,7 +99,7 @@ export default function ArticleBody({ blocks }) {
                             <th
                               key={c}
                               scope="row"
-                              className="block bg-card/60 px-4 py-2 font-semibold text-foreground sm:table-cell sm:bg-transparent sm:py-3 sm:font-medium"
+                              className="block bg-card px-4 py-2 font-semibold text-foreground sm:table-cell sm:bg-transparent sm:py-3 sm:font-medium"
                             >
                               {cell}
                             </th>
@@ -119,12 +119,12 @@ export default function ArticleBody({ blocks }) {
               </div>
             );
           case "figure":
-            // Şematik çizim (public/gorseller altında SVG). Görselin zemini kart
-            // rengiyle aynıdır; geniş ekranda 560 px'te kalır ve ortalanır.
+            // Şematik çizim (public/gorseller altında SVG). Görselin zemini sayfa
+            // zeminiyle aynıdır (beyaz); geniş ekranda 560 px'te kalır ve ortalanır.
             return (
               <figure
                 key={i}
-                className="mt-8 overflow-hidden rounded-2xl border border-border bg-card"
+                className="mt-8 overflow-hidden rounded-md border border-border bg-background"
               >
                 <img
                   src={b.src}
@@ -135,7 +135,7 @@ export default function ArticleBody({ blocks }) {
                   decoding="async"
                   className="mx-auto block h-auto w-full max-w-[560px]"
                 />
-                <figcaption className="border-t border-border px-5 py-4 text-sm leading-relaxed text-muted-foreground">
+                <figcaption className="border-t border-border bg-card px-5 py-4 text-sm leading-relaxed text-muted-foreground">
                   {renderInline(b.caption)}
                 </figcaption>
               </figure>
@@ -143,7 +143,7 @@ export default function ArticleBody({ blocks }) {
           case "quote":
             // Mevzuat metninden aynen alıntı; kaynağı altında bağlantılı yazar.
             return (
-              <figure key={i} className="mt-6 rounded-xl border border-border bg-card/60 p-5">
+              <figure key={i} className="mt-6 border-l-4 border-border bg-card px-5 py-4">
                 <blockquote cite={b.url} className="text-[16px] leading-relaxed text-foreground">
                   <p>“{b.text}”</p>
                 </blockquote>
@@ -161,9 +161,9 @@ export default function ArticleBody({ blocks }) {
             );
           case "faq":
             return (
-              <div key={i} className="mt-4 divide-y divide-border rounded-2xl border border-border">
+              <div key={i} className="mt-4 divide-y divide-border border-y border-border">
                 {b.items.map((f, j) => (
-                  <div key={j} className="p-5">
+                  <div key={j} className="py-6">
                     <h2
                       id={slugify(f.q)}
                       className="scroll-mt-24 font-serif text-xl font-medium text-foreground"

@@ -22,11 +22,11 @@ export default function Article({ article }) {
     .filter(Boolean);
 
   return (
-    <main className="mx-auto max-w-3xl px-5 pb-8 pt-28">
+    <main className="mx-auto max-w-3xl px-5 pb-8 pt-24 md:pt-28">
       <nav aria-label="Konum" className="text-sm text-muted-foreground">
         <ol className="flex flex-wrap items-center gap-2">
           <li>
-            <a href="/" className="hover:text-foreground">
+            <a href="/" className="underline-offset-4 hover:text-foreground hover:underline">
               Ana sayfa
             </a>
           </li>
@@ -37,15 +37,15 @@ export default function Article({ article }) {
         </ol>
       </nav>
 
-      <article className="mt-8">
+      <article className="mt-6">
         <header>
-          <h1 className="text-balance font-serif text-4xl font-medium leading-tight tracking-tight text-foreground md:text-5xl">
+          <h1 className="text-balance font-serif text-4xl font-medium leading-tight tracking-tight text-foreground md:text-[44px]">
             {article.h1}
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
             {article.lead}
           </p>
-          <p className="mt-4 text-xs text-muted-foreground">
+          <p className="mt-4 text-[13px] text-muted-foreground">
             Son güncelleme:{" "}
             <time dateTime={article.updated}>{formatTrDate(article.updated)}</time> · Okuma
             süresi yaklaşık {readingMinutes(article)} dakika
@@ -53,15 +53,15 @@ export default function Article({ article }) {
         </header>
 
         {headings.length >= 3 ? (
-          <nav
-            aria-label="Bu sayfada"
-            className="mt-8 rounded-2xl border border-border bg-card/60 p-5"
-          >
+          <nav aria-label="Bu sayfada" className="mt-8 border-l-2 border-border pl-5">
             <p className="text-sm font-semibold text-foreground">Bu sayfada</p>
-            <ul className="mt-3 grid gap-1.5 text-sm text-muted-foreground">
+            <ul className="mt-2 grid gap-1.5 text-[15px]">
               {headings.map((h) => (
                 <li key={h.text}>
-                  <a href={`#${slugify(h.text)}`} className="hover:text-foreground">
+                  <a
+                    href={`#${slugify(h.text)}`}
+                    className="text-primary underline-offset-4 hover:underline"
+                  >
                     {h.text}
                   </a>
                 </li>
@@ -74,20 +74,23 @@ export default function Article({ article }) {
 
         <aside
           role="note"
-          className="mt-12 rounded-xl border border-border bg-card/60 p-5 text-sm leading-relaxed text-muted-foreground"
+          className="mt-12 rounded-md border border-border bg-card p-5 text-sm leading-relaxed text-muted-foreground"
         >
           <strong className="text-foreground">Tıbbi bilgilendirme notu: </strong>
           Bu sayfa genel bilgilendirme amaçlıdır ve tıbbi tanı ya da tedavinin
           yerine geçmez. İçerik, aşağıdaki kaynaklardaki genel bilgilerin sade bir
           özetidir ve kişiye özel bir hekim değerlendirmesi değildir. Şikayetleriniz
           için bir üroloji uzmanına başvurun. İçeriğin nasıl hazırlandığını{" "}
-          <a href="/yayin-ilkeleri" className="text-primary underline-offset-4 hover:underline">
+          <a
+            href="/yayin-ilkeleri"
+            className="text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary"
+          >
             yayın ilkelerinde
           </a>{" "}
           anlatıyoruz.
         </aside>
 
-        <section aria-labelledby="kaynaklar" className="mt-8">
+        <section aria-labelledby="kaynaklar" className="mt-8 border-t border-border pt-6">
           <h2 id="kaynaklar" className="text-sm font-semibold text-foreground">
             Kaynaklar
           </h2>
@@ -117,15 +120,14 @@ export default function Article({ article }) {
           <h2 id="ilgili" className="font-serif text-2xl font-medium text-foreground">
             İlgili konular
           </h2>
-          <ul className="mt-5 grid gap-4 sm:grid-cols-3">
+          <ul className="mt-5 grid gap-x-8 gap-y-5 border-t border-border pt-5 sm:grid-cols-3">
             {related.map((r) => (
               <li key={r.slug}>
-                <a
-                  href={`/${r.slug}`}
-                  className="block h-full rounded-2xl border border-border bg-card/60 p-5 transition hover:border-primary/50"
-                >
-                  <span className="font-medium text-foreground">{r.navTitle}</span>
-                  <span className="mt-2 block text-sm text-muted-foreground">
+                <a href={`/${r.slug}`} className="group block">
+                  <span className="block font-serif text-lg font-medium text-primary underline-offset-4 group-hover:underline">
+                    {r.navTitle}
+                  </span>
+                  <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">
                     {r.summary}
                   </span>
                 </a>

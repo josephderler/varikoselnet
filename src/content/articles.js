@@ -1424,7 +1424,7 @@ export const ARTICLES = [
     description:
       "Varikosel ameliyatı nasıl yapılır, kaç saat sürer, riskli mi? Mikrocerrahi, laparoskopi, açık ameliyat ve embolizasyonun tekrarlama ve yan etki oranları.",
     published: "2026-12-17",
-    updated: "2026-12-17",
+    updated: "2026-12-18",
     condition: {
       possibleTreatment: [
         "Mikrocerrahi varikoselektomi",
@@ -1447,6 +1447,7 @@ export const ARTICLES = [
       "clevelandVx",
       "alKandari2007",
       "alKandari2018",
+      "gonzalez2014",
     ],
     related: ["varikosel-ameliyati-sonrasi", "varikosel-tedavisi", "varikosel-ve-kisirlik"],
     blocks: [
@@ -1476,6 +1477,19 @@ export const ARTICLES = [
         text: "Amaç, testisten kanı geri taşıyan genişlemiş toplardamarları bağlamak ya da klipslemek, testisi besleyen atardamarı ve lenf damarlarını korumaktır. Kapatılan damarlardaki kan, skrotumdaki diğer sağlıklı toplardamarlara yönelir.",
       },
       { type: "h2", text: "Ameliyat yöntemleri" },
+      {
+        type: "p",
+        text: "Yöntemler, damarlara hangi düzeyden ulaşıldığına göre ayrılır. 2014 tarihli bir makalede önerilen adlandırmaya göre damarlara kasığın hemen altından, kasıktan, kasığın üstünden (retroperitoneal) ya da laparoskopiyle ulaşılabilir; embolizasyon ise damarın içinden yapılan ayrı bir yoldur. Cleveland Clinic'e göre kasıktan yapılan ameliyatta damarlara kasık kanalından, laparoskopide ise karın altındaki birkaç küçük kesiden ulaşılır.",
+      },
+      {
+        type: "figure",
+        src: "/gorseller/varikosel-ameliyat-kesi-yerleri.svg",
+        width: 560,
+        height: 740,
+        alt: "Şematik çizim: Karşıdan bakışla karın altı, kasıklar ve skrotum. Sol testis toplardamarı skrotumdan kasık kanalı boyunca yukarı, karın arka duvarına uzanır. Numaralı kesi yerleri: 1 kasığın hemen altı (mikrocerrahi), 2 kasık (açık ameliyat ya da mikrocerrahi), 3 kasığın üstü (yüksek bağlama), 4 göbeğin altında ve karın altında küçük delikler (laparoskopi).",
+        caption:
+          "Şematik çizim, ölçekli değildir; kişinin sol tarafı görselin sağındadır. Sol taraftaki bir varikosel için yaklaşık kesi yerleri gösterilmiştir; kesinin yeri ve boyu cerraha göre değişir. Cambridge Üniversite Hastaneleri'ne göre laparoskopide kamera göbeğin altından sokulur; diğer deliklerin yeri çizimde örnek olarak gösterilmiştir.",
+      },
       { type: "h3", text: "Mikrocerrahi varikoselektomi" },
       {
         type: "p",

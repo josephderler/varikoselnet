@@ -391,6 +391,12 @@ export const SOURCES = {
       "Li ve ark., Reproductive Biology and Endocrinology (2021): Boy, kilo ve vücut kitle indeksinin varikosele etkisi, 18 çalışmanın meta-analizi",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7816346/",
   },
+  gonzalez2014: {
+    type: "study",
+    label:
+      "González, Frontiers in Pediatrics (2014): Varikosel ameliyatlarını adlandırmak için bir terim önerisi (damarlara ulaşılan yola göre)",
+    url: "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2014.00047/full",
+  },
   tskSaglik: {
     type: "regulation",
     label:

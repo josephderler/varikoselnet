@@ -49,7 +49,8 @@ export const SITE = {
     encodeURIComponent("Merhaba, varikosel.net'te bir hata bildirmek istiyorum: "),
 };
 
-// type: guideline (kılavuz) | patient (hasta bilgilendirme metni) | study (bilimsel çalışma).
+// type: guideline (kılavuz) | patient (hasta bilgilendirme metni) | study (bilimsel çalışma)
+// | regulation (mevzuat ve resmî kurum sayfası).
 // Yayın ilkeleri sayfası kaynakları bu gruplara göre listeler.
 export const SOURCES = {
   medlineplus: {
@@ -298,6 +299,36 @@ export const SOURCES = {
     type: "study",
     label: "Garolla ve ark., Human Reproduction (2013): Saunanın sperm üretimine etkisi",
     url: "https://pubmed.ncbi.nlm.nih.gov/23411620/",
+  },
+  tskSaglik: {
+    type: "regulation",
+    label:
+      "Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı Sağlık Yeteneği Yönetmeliği (Resmî Gazete, 11.11.2016, sayı 29885; güncel metin)",
+    url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20169431&MevzuatTur=21&MevzuatTertip=5",
+  },
+  tskSaglikTam: {
+    type: "regulation",
+    label:
+      "Sağlık Yeteneği Yönetmeliği, ekleriyle birlikte tam metin: hastalıklar listesi, sınıflandırma çizelgeleri ve personel adayları değerlendirme çizelgesi (PDF)",
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.20169431.pdf",
+  },
+  egmSaglik: {
+    type: "regulation",
+    label:
+      "Emniyet Teşkilatı Sağlık Şartları Yönetmeliği (Resmî Gazete, 3.1.2018, sayı 30290; güncel metin)",
+    url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24288&MevzuatTur=7&MevzuatTertip=5",
+  },
+  egmSaglikEk: {
+    type: "regulation",
+    label:
+      "Emniyet Teşkilatı Sağlık Şartları Yönetmeliği ekleri: sağlık bilgi formu (Ek-2) ve hastalık branşlarının sınıflandırılması (Ek-3) (Word belgesi)",
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.24288-Ek.docx",
+  },
+  shgmSaglik: {
+    type: "regulation",
+    label:
+      "Sivil Havacılık Genel Müdürlüğü (SHGM): Havacılık sağlık birimi ve SHT-MED talimatı (İngilizce)",
+    url: "https://web.shgm.gov.tr/en/preview/7307-aeromedical-section-coordination-unit-ams-aeromedical-section",
   },
 };
 

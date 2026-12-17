@@ -1,33 +1,13 @@
 import Sparkles from "../components/Sparkles.jsx";
 import SaleCta from "../components/SaleCta.jsx";
 import { ARTICLES } from "../content/articles.js";
+import { GUIDE_GROUPS } from "../content/groups.js";
 import { POLICY_PAGE } from "../content/pages.js";
 import { SOURCES } from "../site.js";
 
 // Rehber öncelikli ana sayfa. Alan adı satışı /satilik sayfasında; burada
-// yalnızca sayfa sonunda kısa bir kutu olarak yer alır.
-const GROUPS = [
-  {
-    title: "Temel bilgiler",
-    slugs: ["varikosel-nedir", "varikosel-belirtileri", "varikosel-nedenleri"],
-  },
-  {
-    title: "Ağrı, spor ve bitkisel yöntemler",
-    slugs: ["varikosel-agrisi", "varikosel-ve-spor", "varikosel-bitkisel-tedavi"],
-  },
-  {
-    title: "Tanı ve ayırt etme",
-    slugs: ["varikosel-tanisi", "varikosel-dereceleri", "varikosel-fitik-hidrosel-farki"],
-  },
-  {
-    title: "Tedavi ve ameliyat",
-    slugs: ["varikosel-tedavisi", "varikosel-ameliyati", "varikosel-ameliyati-sonrasi"],
-  },
-  {
-    title: "Özel durumlar",
-    slugs: ["varikosel-ve-kisirlik", "ergenlerde-varikosel", "sik-sorulan-sorular"],
-  },
-];
+// yalnızca sayfa sonunda kısa bir kutu olarak yer alır. Konu grupları
+// src/content/groups.js içinde (telefon menüsüyle ortak).
 
 // Arama önerilerinde en sık geçen sorular; her biri yanıtın bulunduğu bölüme gider.
 const QUESTIONS = [
@@ -75,6 +55,14 @@ const QUESTIONS = [
   {
     q: "Ameliyattan sonra damarlar ne zaman kaybolur?",
     href: "/varikosel-ameliyati-sonrasi#damarlar-ne-zaman-kaybolur",
+  },
+  {
+    q: "Varikosel askerliğe engel mi?",
+    href: "/varikosel-askerlik-polis-pilot#varikosel-askerlige-engel-mi",
+  },
+  {
+    q: "Varikosel polisliğe engel mi?",
+    href: "/varikosel-askerlik-polis-pilot#varikosel-polislige-engel-mi",
   },
 ];
 
@@ -157,7 +145,7 @@ export default function Home() {
         <h2 id="rehber" className="scroll-mt-24 font-serif text-3xl font-medium tracking-tight text-foreground md:text-4xl">
           Rehberdeki konular
         </h2>
-        {GROUPS.map((g) => (
+        {GUIDE_GROUPS.map((g) => (
           <div key={g.title} className="mt-10">
             <h3 className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
               {g.title}
@@ -208,6 +196,12 @@ export default function Home() {
             </li>
           ))}
         </ul>
+        <a
+          href="/sik-sorulan-sorular"
+          className="mt-6 inline-block text-sm text-primary underline-offset-4 hover:underline"
+        >
+          Bütün sık sorulan sorular <span aria-hidden="true">→</span>
+        </a>
       </section>
 
       <section aria-labelledby="nasil" className="mx-auto max-w-6xl px-5 pt-20">

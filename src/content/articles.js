@@ -1,5 +1,7 @@
 // Bilgilendirme içerikleri. Kaynaklar: src/site.js SOURCES.
-// Blok tipleri: h2, p, ul, note, warn, table, faq
+// Blok tipleri: h2, h3, p, ul, warn, table, faq, figure, quote
+// figure: { src, alt, caption, width, height } (public/gorseller altında şematik SVG)
+// quote: { text, source, url } (mevzuat gibi bir metinden aynen alıntı)
 //
 // published / updated: sayfanın yayın ve son içerik güncellemesi (YYYY-AA-GG).
 // "updated" yalnızca metin gerçekten değiştiğinde ilerletilir; sayfada, JSON-LD
@@ -16,7 +18,7 @@ export const ARTICLES = [
     description:
       "Varikosel, testisleri saran toplardamarların genişlemesidir ve erkeklerin yaklaşık %15'inde görülür. Neden çoğunlukla solda olur, ne zaman tehlikelidir?",
     published: "2026-11-07",
-    updated: "2026-11-07",
+    updated: "2026-12-17",
     condition: {
       associatedAnatomy: "Pampiniform pleksus",
       possibleComplication:
@@ -26,13 +28,22 @@ export const ARTICLES = [
     lead: "Varikosel, skrotumun (testis torbası) içindeki toplardamarların genişleyip kıvrımlı hale gelmesidir. Bacaklardaki varislere benzer ve erkeklerde sık görülür.",
     summary:
       "Testis toplardamarlarının genişlemesi. Ne kadar yaygın, neden sol tarafta, ne zaman önemli?",
-    sources: ["medlineplus", "eauSrh"],
+    sources: ["medlineplus", "eauSrh", "pauroso2011"],
     related: ["varikosel-belirtileri", "varikosel-nedenleri", "varikosel-tanisi"],
     blocks: [
       { type: "h2", text: "Kısa tanım" },
       {
         type: "p",
         text: "Testislerden kalbe kan taşıyan toplardamarlar, sperm kordonu boyunca uzanan ve pampiniform pleksus adı verilen bir damar ağı oluşturur. Bu damarların içindeki küçük kapakçıklar iyi çalışmadığında kan geriye doğru birikir. Damarlar zamanla genişler ve kıvrılır. Bu duruma varikosel denir.",
+      },
+      {
+        type: "figure",
+        src: "/gorseller/varikosel-normal-ve-genislemis-damarlar.svg",
+        width: 560,
+        height: 476,
+        alt: "Şematik çizim: Solda normal testis ve sperm kordonu boyunca uzanan ince toplardamarlar, sağda varikoselde genişlemiş ve kıvrımlı toplardamarlar. Her iki çizimde testis, epididim ve skrotum gösterilmiştir.",
+        caption:
+          "Şematik çizim, ölçekli değildir. Varikoselde testisin üstünde, sperm kordonu boyunca uzanan toplardamar ağı (pampiniform pleksus) genişler ve kıvrılır.",
       },
       { type: "h2", text: "Ne kadar yaygın?" },
       {
@@ -47,6 +58,15 @@ export const ARTICLES = [
       {
         type: "p",
         text: "Varikosellerin büyük çoğunluğu sol taraftadır. Sol testis toplardamarı daha uzun bir yol izler ve sol böbrek toplardamarına neredeyse dik açıyla bağlanır. Bu yapı sol taraftaki damarlarda basıncı artırır. Varikosel her iki tarafta birden de görülebilir.",
+      },
+      {
+        type: "figure",
+        src: "/gorseller/varikosel-sol-taraf-damar-yapisi.svg",
+        width: 560,
+        height: 552,
+        alt: "Şematik çizim: Sol testis toplardamarı yukarı doğru uzanıp sol böbrek toplardamarına dik açıyla bağlanır; sağ testis toplardamarı ise alt ana toplardamara (vena kava) dar bir açıyla açılır. Ortada vena kava ve aort, iki yanda böbrekler görülür.",
+        caption:
+          "Şematik çizim, kişiye karşıdan bakılıyormuş gibi çizilmiştir: kişinin sol tarafı görselin sağındadır. Sol testis toplardamarı sol böbrek toplardamarına dik açıyla bağlanır; sağdaki ise doğrudan alt ana toplardamara (vena kava) dar bir açıyla açılır. Kaynak: Pauroso ve ark., Journal of Ultrasound (2011).",
       },
       { type: "h2", text: "Varikosel tehlikeli mi?" },
       {
@@ -692,6 +712,15 @@ export const ARTICLES = [
         ],
       },
       {
+        type: "figure",
+        src: "/gorseller/varikosel-dereceleri-sema.svg",
+        width: 560,
+        height: 690,
+        alt: "Şematik çizim: Dört küçük çizimde subklinik, 1., 2. ve 3. derece varikosel. Damarlar dereceyle birlikte genişler; her çizimin altında o derecenin muayene bulgusu yazar.",
+        caption:
+          "Şematik çizim. Derece, damarların çizimdeki büyüklüğüne göre değil muayene bulgusuna göre belirlenir: yalnızca ultrasonla görülen (subklinik), ıkınırken elle hissedilen (1), ıkınmadan da elle hissedilen (2) ve dışarıdan görülen (3) varikosel.",
+      },
+      {
         type: "p",
         text: "1, 2 ve 3. derece varikoseller muayeneyle saptandığı için klinik varikosel olarak adlandırılır. Bu öznel bir değerlendirmedir ve sonucu muayene eden hekimin deneyimine bağlıdır.",
       },
@@ -911,6 +940,15 @@ export const ARTICLES = [
             "Ani ve şiddetli ağrı; bulantı ve kusma olabilir. En sık 10 ile 20 yaş arasında görülür. Acil bir durumdur.",
           ],
         ],
+      },
+      {
+        type: "figure",
+        src: "/gorseller/skrotum-sisliklerinin-yerleri.svg",
+        width: 560,
+        height: 624,
+        alt: "Şematik çizim: Skrotumdaki şişliklerin tipik yerleri. Kasık fıtığı kasık kanalından skrotuma doğru iner; varikosel testisin üstünde sperm kordonu boyunca, spermatosel testisin üstünde, hidrosel testisin çevresinde, testis kanseri testisin içinde yer alır.",
+        caption:
+          "Şematik çizim: şişliklerin tipik yerleri. Gerçekte bir kişide çoğunlukla bunlardan yalnızca biri bulunur. Şişliğin yeri tek başına tanı koydurmaz; kesin ayrım muayene ve ultrasonla yapılır.",
       },
       { type: "h2", text: "Varikosel mi, fıtık mı?" },
       {
@@ -1516,13 +1554,161 @@ export const ARTICLES = [
     ],
   },
   {
+    // Mevzuat özeti: metinler 2026-12-17'de mevzuat.gov.tr'deki güncel
+    // hâllerinden (ekler dahil) okunarak yazıldı. Yönetmelik değişirse bu sayfa
+    // yeniden kontrol edilir ve "updated" ilerletilir.
+    slug: "varikosel-askerlik-polis-pilot",
+    navTitle: "Askerlik, polislik ve pilotluk",
+    title: "Varikosel Askerliğe, Polisliğe ve Pilotluğa Engel mi?",
+    description:
+      "Askerlik, askeri okul, jandarma, polislik ve pilotluk sağlık şartlarında varikosel nasıl geçiyor? Yönetmelik metinlerinin özeti ve dikkat edilecekler.",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    h1: "Varikosel askerliğe, polisliğe ve pilotluğa engel mi?",
+    lead: "Askerlik, askeri okullar ve polislik için aranan sağlık şartları Resmî Gazete'de yayımlanan yönetmeliklerle belirlenir. Bu yönetmeliklere göre varikosel çoğu durumda tek başına engel sayılmaz; testiste küçülme gibi bazı durumlarda ise sonuç değişebilir. Kesin kararı her zaman muayene ve raporlara bakan yetkili kurul verir.",
+    summary:
+      "Askerlik, askeri okul, jandarma, polislik ve pilotluk sağlık şartlarında varikosel nasıl değerlendirilir?",
+    sources: ["tskSaglik", "tskSaglikTam", "egmSaglik", "egmSaglikEk", "shgmSaglik", "eauSrh"],
+    related: ["varikosel-dereceleri", "varikosel-ameliyati", "varikosel-ameliyati-sonrasi"],
+    blocks: [
+      { type: "h2", text: "Kısa yanıt" },
+      {
+        type: "ul",
+        items: [
+          "Askerlik: 3. derece ve altındaki varikosel, testislerin hormon üretimini bozmamışsa askerliğe elverişli sayılır. Varikosel ya da ameliyatı tek başına askerlikten muafiyet nedeni değildir.",
+          "Askeri okullar ve askeri personel alımı: Testiste küçülmeye yol açmamış varikosel ve varikosel ameliyatı; askeri öğrenci, subay, astsubay, uzman erbaş, sözleşmeli erbaş ve er alımına engel değildir. Jandarma ve sahil güvenlik alımlarında da aynı yönetmelik uygulanır.",
+          "Polislik: Polis okullarına öğrenci alımında varikoselin varlığı da başarılı ameliyatı da sağlam kabul edilir.",
+          "Pilotluk: Askeri pilotlukta yönetmeliğin uçuculara ait hükümlerinde varikosel için ayrı bir kısıtlama yoktur. Sivil pilotlukta Sivil Havacılık Genel Müdürlüğü'nün sağlık talimatı uygulanır.",
+        ],
+      },
+      {
+        type: "warn",
+        text: "Bu sayfa yönetmelik metinlerinin sade bir özetidir, hukuki danışmanlık değildir. Bilgiler 17 Aralık 2026'da yönetmeliklerin mevzuat.gov.tr'deki güncel metinlerinden kontrol edilmiştir. Yönetmelikler değişebilir ve başvuru kılavuzları ek şartlar içerebilir. Kesin karar, muayene ve sağlık raporlarına göre yetkili kurullarca verilir.",
+      },
+      { type: "h2", text: "Varikosel askerliğe engel mi?" },
+      {
+        type: "p",
+        text: "Askerlik muayenesinde Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı Sağlık Yeteneği Yönetmeliği (kısaca Sağlık Yeteneği Yönetmeliği) uygulanır. Yönetmeliğin hastalıklar listesi hastalıkları dilimlere ayırır: (A) dilimine girenler askerliğe elverişli, (B) ve (D) dilimlerine girenler askerliğe elverişli olmayan sayılır. (C) dilimi ise tedavi ve iyileşme dönemindeki geçici durumları kapsar.",
+      },
+      {
+        type: "p",
+        text: "Varikosel, listenin ürogenital hastalıklar bölümünde, 55. maddenin (A) diliminde geçer:",
+      },
+      {
+        type: "quote",
+        text: "Bir ya da iki testisin iç salgı bozukluğu yapmamış ve kişinin erkeklik niteliklerini bozmamış inmemiş testis, hidrosel, grade III ve alt derecedeki varikosel hastalıkları ile bunların sekel ve ameliyatları (Testiste atrofiye neden olmamış hidrosel, varikosel ve ameliyatları ile inmemiş testis ameliyatları, dış kaynaktan alınan subay, astsubay, uzman erbaş, sözleşmeli erbaş ve erler ile öğrenci alımına engel teşkil etmez).",
+        source:
+          "Sağlık Yeteneği Yönetmeliği, Hastalıklar Listesi, 55. madde, (A) dilimi, 1. fıkra (15 Nisan 2020'de değiştirilmiş hâli)",
+        url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20169431&MevzuatTur=21&MevzuatTertip=5",
+      },
+      {
+        type: "p",
+        text: "Sade bir dille: 3. derece ve altındaki varikosel, bir ya da iki testisin hormon üretimini (iç salgısını) ve erkeklik özelliklerini bozmamışsa (A) dilimindedir. Yönetmeliğe göre (A) diliminden kod verilen yükümlüler hakkında \"Askerliğe Elverişlidir\" kararı verilir. Bu yüzden varikosel ya da varikosel ameliyatı tek başına askerlikten muafiyet (halk arasındaki adıyla çürük raporu) nedeni değildir.",
+      },
+      {
+        type: "p",
+        text: "Testislerin hormon üretiminin bozulduğu durumlar ayrı değerlendirilir: Aynı maddenin (B) dilimi, testis ve eklerinin hormon işlevini bozmuş doğuştan ya da sonradan gelişen bozukluklarını ve bunların ameliyatlarını sayar. (B) dilimine girenler askerliğe elverişli sayılmaz. \"Askerliğe Elverişli Değildir\", ertesi yıla bırakma ve sevk geciktirmesi kararlı raporları yalnızca yetkili hastanelerin sağlık kurulları düzenler.",
+      },
+      { type: "h3", text: "Yeni ameliyat olduysanız" },
+      {
+        type: "p",
+        text: "Yönetmeliğe göre (C) dilimi, (A), (B) ve (D) dilimlerindeki hastalıkların tedavi ve iyileşme (nekahet) dönemlerini kapsar. Geçici bir hastalığı saptanan yükümlü hakkında ertesi yıla bırakma ya da sevk geciktirmesi, askerdeki erbaş ve erler hakkında ise hava değişimi ya da istirahat işlemlerinden biri yapılır. Ameliyattan sonraki iyileşme süreleri için [varikosel ameliyatı sonrası](/varikosel-ameliyati-sonrasi#iyilesme-takvimi) sayfasına bakın.",
+      },
+      { type: "h2", text: "Askeri okullara ve askeri personel alımına engel mi?" },
+      {
+        type: "p",
+        text: "Sağlık Yeteneği Yönetmeliği; Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı personelini, öğrencilerini ve bunların adaylarını kapsar. Askeri öğrenci adaylarında ve dışarıdan alınan subay, astsubay, uzman erbaş, sözleşmeli erbaş ve er adaylarında şartlar yükümlülerden daha sıkıdır; örneğin yönetmeliğin 35. maddesine göre öğrenci adaylarının tam sağlam olması gerekir.",
+      },
+      {
+        type: "p",
+        text: "Varikosel için 55. maddedeki parantez içi istisna belirleyicidir: Testiste küçülmeye (atrofi) neden olmamış varikosel ve varikosel ameliyatı bu alımlara engel değildir. Yönetmeliğin ekindeki personel adayları değerlendirme çizelgesinde ise bu fıkranın karşılığı subay, astsubay, uzman erbaş, sözleşmeli erbaş ve er adayları için eksi (-) işaretlidir. Yani istisnanın dışında kalan durumlar, örneğin testiste küçülmeye yol açmış bir varikosel, bu çizelgeye göre adaylık için uygun sayılmaz.",
+      },
+      {
+        type: "p",
+        text: "Testiste küçülme olup olmadığı muayene ve ultrasonla değerlendirilir. Testis hacminin ultrasonda nasıl ölçüldüğü için [Doppler ultrason nasıl yapılır?](/varikosel-dereceleri#doppler-ultrason-nasil-yapilir) bölümüne bakın.",
+      },
+      {
+        type: "p",
+        text: "Yönetmeliğin ekindeki açıklamaya göre tedavi ve iyileşme dönemlerini kapsayan (C) dilimi adaylar için kullanılmaz. Başvuru takvimine yakın bir ameliyat düşünüyorsanız, sağlık kurulu muayenesine kadar iyileşmenin tamamlanıp tamamlanmayacağını doktorunuzla konuşun.",
+      },
+      { type: "h2", text: "Varikosel pilotluğa engel mi?" },
+      { type: "h3", text: "Askeri pilotluk" },
+      {
+        type: "p",
+        text: "Askeri pilot adaylarına aynı yönetmeliğin uçuculara ait hükümleri uygulanır. Örneğin Hava Harp Okulu öğrencilerine uçuş eğitiminden önce ve eğitim süresince, F-16 gibi yüksek performanslı uçakların (kategori-1 hava aracı) uçucularına ait sağlık şartları aranır. Öğrenci ve adayların uçucu muayenelerini, uçucu raporu vermeye yetkili hastanelerin sağlık kurulları yapar.",
+      },
+      {
+        type: "p",
+        text: "Yönetmelikte, ekindeki çizelgeler de dahil, varikosel yalnızca yukarıdaki 55. maddede geçer. Uçuculara ait hükümlerde ve Hava Kuvvetleri Komutanlığı'nın uçucu sınıflarını da gösteren sınıflandırma çizelgesinde varikosel için ayrı bir kısıtlama yer almaz. Öğrenci adaylarında tam sağlam olma şartı ve 55. maddedeki istisna burada da geçerlidir; kararı uçucu muayenesini yapan sağlık kurulu verir.",
+      },
+      { type: "h3", text: "Sivil pilotluk" },
+      {
+        type: "p",
+        text: "Sivil pilotların sağlık şartlarını Sivil Havacılık Genel Müdürlüğü (SHGM) belirler. SHGM'ye göre pilotların, hava trafik kontrolörlerinin ve kabin ekibinin sağlık şartlarını düzenleyen Havacılık Sağlık Talimatı (SHT-MED) Avrupa Birliği mevzuatıyla uyumludur ve 31 Temmuz 2017'de yürürlüğe girmiştir. Muayeneleri SHGM'nin yetkilendirdiği havacılık hekimleri ve havacılık tıp merkezleri yapar. Tartışmalı durumlarda son kararı, talimat kapsamında kurulan ve 1 Eylül 2017'den beri çalışan bir sağlık kurulu verir.",
+      },
+      {
+        type: "p",
+        text: "Bu talimatın tam metnine ulaşamadığımız için varikosel hakkında özel bir hüküm bulunup bulunmadığını doğrulayamadık. Pilotluk eğitimine başlamadan önce SHGM'nin yetkilendirdiği bir havacılık tıp merkezinden bilgi alın.",
+      },
+      { type: "h2", text: "Varikosel polisliğe engel mi?" },
+      {
+        type: "p",
+        text: "Polis okullarına öğrenci alımında ve Emniyet Teşkilatı kadrolarına ilk atamalarda Emniyet Teşkilatı Sağlık Şartları Yönetmeliği uygulanır. Yönetmeliğe göre öğrenci adayları, hastalıkların sınıflandırıldığı Ek-3'ün (A) dilimindeki sağlık şartlarına uygun olmak zorundadır; öteki dilimlerde tanımlanan hastalıklar öğrenciliğe engeldir. Ek-3'ün üroloji bölümünün (A) diliminde şu madde yer alır:",
+      },
+      {
+        type: "quote",
+        text: "Testis ve eklerinin basit kistleri, distal hipospodias, hidrosel ve varikosel mevcudiyeti veya başarılı cerrahi tedavileri sağlam kabul edilir.",
+        source:
+          "Emniyet Teşkilatı Sağlık Şartları Yönetmeliği, Ek-3, Üroloji ve Kadın Hastalıkları ve Doğum, (A) dilimi, 7. madde (29 Eylül 2019'da değiştirilmiş hâli)",
+        url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.24288-Ek.docx",
+      },
+      {
+        type: "p",
+        text: "Yani yönetmeliğe göre varikoselin varlığı da başarıyla ameliyat edilmiş olması da sağlam kabul edilir; varikosel tek başına polis okullarına başvuruya engel değildir. Yönetmelik okulu, Emniyet Teşkilatının amir ve memur ihtiyacını karşılamak için kurulmuş polis eğitim-öğretim kurumları olarak tanımlar. Başvuru ilanlarında geçen POMEM ya da PMYO gibi kurum adları yönetmelik metninde ayrıca sayılmaz; başvurduğunuz kurumun ilanında hangi sağlık şartlarının arandığını kontrol edin.",
+      },
+      {
+        type: "p",
+        text: "Öğrenci adayı hakkındaki \"Öğrenci Olur\" ya da \"Öğrenci Olamaz\" kararını, hastanelerin düzenlediği giriş raporlarını inceleyen sağlık komisyonu verir.",
+      },
+      { type: "h3", text: "Ameliyat zamanlaması ve sağlık bilgi formu" },
+      {
+        type: "p",
+        text: "Emniyet yönetmeliğine göre aday mevcut sağlık durumuyla değerlendirilir. Tedavi ya da ameliyatla düzelebilen sorunların adaylıktan önce düzeltilmiş olması gerekir ve bu tür tedavi ya da ameliyatlar için muayene tarihinden sonra süre verilmez. Yönetmelik ameliyatın başarılı olmasını aradığı için, tıbbi bir nedenle ameliyat olacaksanız iyileşme süresini başvuru takvimiyle birlikte doktorunuzla planlayın.",
+      },
+      {
+        type: "p",
+        text: "Öğrenci adayı sağlık bilgi formunu doğru doldurmak ve sağlık geçmişine ait bütün raporları okula bildirmek zorundadır. Formda ameliyat öyküsü ile varis ve diğer damar hastalıkları ayrıca sorulur. Formdaki beyana göre öğrenciliğe engel sağlık sorunlarını gizlediği sonradan anlaşılan kişinin öğrencilikten ya da devlet memurluğundan ilişiği kesilir.",
+      },
+      { type: "h2", text: "Başvuru için ameliyat olmak gerekir mi?" },
+      {
+        type: "p",
+        text: "Yukarıdaki yönetmeliklere göre varikoselin kendisi bu başvuruların çoğunda engel sayılmaz. Bu yüzden ameliyat kararını başvurudan çok tıbbi gerekçeler belirler: günlük yaşamı etkileyen ağrı, gençlerde testis büyümesinde geri kalma ya da çocuk isteğiyle birlikte bozuk sperm değerleri. Kimlere tedavi önerildiği için [varikosel tedavisi](/varikosel-tedavisi), yöntemler ve riskler için [varikosel ameliyatı](/varikosel-ameliyati) sayfasına bakın.",
+      },
+      { type: "h2", text: "Ultrason raporunda 4. veya 5. derece yazıyorsa" },
+      {
+        type: "p",
+        text: "Sağlık Yeteneği Yönetmeliği \"grade III ve alt derecedeki varikosel\" der, ama derecenin hangi sınıflamaya göre verileceğini belirtmez. Muayene sınıflamasında en yüksek derece 3'tür; ultrason raporlarında görülen 4. ve 5. derece genellikle beş dereceli Sarteschi ultrason sınıflamasına aittir. İki sınıflama farklı ölçütlere dayandığı için raporunuzdaki derecenin yönetmelik açısından nasıl değerlendirileceğine sağlık kurulu karar verir. Ayrıntılar: [ultrason raporunda 4. ve 5. derece](/varikosel-dereceleri#ultrason-raporunda-4-ve-5-derece-ne-demek).",
+      },
+      { type: "h2", text: "Başvurudan önce" },
+      {
+        type: "ul",
+        items: [
+          "Başvurduğunuz kurumun ilanını ve başvuru kılavuzunu okuyun. Bazı şartlar, örneğin askeri okullarda boy ve ağırlık sınırları, kılavuzda yayımlanır.",
+          "Yönetmeliğin güncel metnini mevzuat.gov.tr'den kontrol edin. Bu sayfadaki bilgiler 17 Aralık 2026'daki metinlere dayanır.",
+          "Varikoselle ilgili muayene, ultrason ve varsa ameliyat raporlarınızı saklayın. Sağlık Yeteneği Yönetmeliğine göre askerlik muayenesinde sunulan sağlık belgelerinin bir sureti muayene belgesine eklenir.",
+          "Sağlık bilgi formlarını eksiksiz ve doğru doldurun; ameliyat öykünüzü yazmayı unutmayın.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "sik-sorulan-sorular",
     navTitle: "Sık sorulan sorular",
     title: "Varikosel Hakkında Sık Sorulan Sorular",
     description:
       "Varikosel kendiliğinden geçer mi, kısırlık yapar mı, ameliyat şart mı, spor yapılır mı? En sık sorulan soruların kısa ve kaynaklı yanıtları.",
     published: "2026-11-07",
-    updated: "2026-11-07",
+    updated: "2026-12-17",
     h1: "Varikosel hakkında sık sorulan sorular",
     lead: "Varikosel hakkında en sık sorulan soruların kısa yanıtları. Ayrıntılar için ilgili rehber sayfalarına göz atabilirsiniz.",
     summary:
@@ -1552,6 +1738,10 @@ export const ARTICLES = [
           {
             q: "Varikosel ile spor yapılır mı?",
             a: "Çoğu kişi spor yapabilir. Ağrı artıyorsa destekleyici iç çamaşırı kullanmak ve doktorunuza danışmak önerilir. Ayrıntılar: [varikosel ve spor](/varikosel-ve-spor).",
+          },
+          {
+            q: "Varikosel askerliğe ya da polisliğe engel mi?",
+            a: "Yönetmeliklere göre çoğu durumda hayır. Sağlık Yeteneği Yönetmeliği, testislerin hormon üretimini bozmamış 3. derece ve altındaki varikoseli askerliğe elverişli sayar; testiste küçülmeye yol açmamış varikosel ve ameliyatı askeri okul ve personel alımına da engel değildir. Emniyet Teşkilatı Sağlık Şartları Yönetmeliği de varikoseli ya da başarılı ameliyatını sağlam kabul eder. Kesin karar, muayene ve sağlık raporlarına göre yetkili kurullarca verilir. Ayrıntılar: [askerlik, polislik ve pilotluk](/varikosel-askerlik-polis-pilot).",
           },
           {
             q: "Varikosel kanser yapar mı?",

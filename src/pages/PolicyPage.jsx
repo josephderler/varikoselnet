@@ -10,6 +10,7 @@ const SOURCE_GROUPS = [
   { type: "guideline", title: "Kılavuzlar" },
   { type: "patient", title: "Hasta bilgilendirme metinleri" },
   { type: "study", title: "Bilimsel çalışmalar" },
+  { type: "regulation", title: "Mevzuat ve resmî kurumlar" },
 ];
 
 export default function PolicyPage() {
@@ -89,6 +90,16 @@ export default function PolicyPage() {
             Kaynaklarda karşılığı olmayan tedavi önerileri, ürün tavsiyeleri ya da
             kişisel görüşler eklenmez. Taslakların hazırlanmasında yapay zekâ
             araçlarından yararlanılır.
+          </p>
+          <p className="mt-4">
+            Askerlik ve meslek gibi mevzuatla ilgili bilgiler, Resmî Gazete'de
+            yayımlanmış yönetmeliklerin mevzuat.gov.tr'deki güncel metinlerinden
+            özetlenir. Bu özetler hukuki danışmanlık değildir; metnin hangi tarihte
+            kontrol edildiği ilgili sayfada yazar.
+          </p>
+          <p className="mt-4">
+            Sayfalardaki şematik çizimler bu site için hazırlanmıştır. Ölçekli
+            değildir ve yalnızca metni anlatmaya yardım eder.
           </p>
           <p className="mt-4">
             Metinler bir hekim tarafından yazılmamış ve kontrol edilmemiştir. Kişisel

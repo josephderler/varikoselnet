@@ -33,7 +33,7 @@ export default function App({ path }) {
       >
         İçeriğe geç
       </a>
-      <Header />
+      <Header path={p} />
       <div id="icerik">{page}</div>
       <Footer />
     </>

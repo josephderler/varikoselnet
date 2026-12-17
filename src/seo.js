@@ -1,5 +1,5 @@
 import { ARTICLES, findArticle } from "./content/articles.js";
-import { POLICY_PAGE, STATIC_PAGES, findStaticPage } from "./content/pages.js";
+import { POLICY_PAGE, SALE_PAGE, STATIC_PAGES, findStaticPage } from "./content/pages.js";
 import { SITE, plainText } from "./site.js";
 
 export const NOT_FOUND_PATH = "/404";
@@ -21,6 +21,17 @@ const HOME = {
   description:
     "Varikosel nedir, belirtileri nelerdir, nasıl teşhis ve tedavi edilir? Uluslararası üroloji kılavuzlarına dayanan sade ve kaynaklı Türkçe rehber.",
   published: "2026-11-07",
+};
+
+// Paylaşım görselleri (public/, 1200x630 PNG). Sosyal ağlar ve WhatsApp SVG
+// göstermediği için PNG kullanılır. Satış sayfasının ayrı bir görseli var.
+const OG_IMAGE = {
+  path: "/og.png",
+  alt: "varikosel.net: kaynaklı Türkçe varikosel rehberi",
+};
+const OG_IMAGE_SALE = {
+  path: "/og-satilik.png",
+  alt: "varikosel.net ve varikosel.tr alan adları satılık",
 };
 
 function esc(s) {
@@ -118,6 +129,7 @@ export function buildHead(path) {
   // Site adı arama sonucunda başlığın üstünde ayrıca görünür; başlıklara
   // " · varikosel.net" eklenmez (kesilmeyi önler).
   const meta = article ?? staticPage ?? HOME;
+  const og = staticPage === SALE_PAGE ? OG_IMAGE_SALE : OG_IMAGE;
   const title = meta.title;
   const description = meta.description;
   const canonical = article
@@ -137,9 +149,16 @@ export function buildHead(path) {
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:url" content="${canonical}" />`,
-    '<meta name="twitter:card" content="summary" />',
+    `<meta property="og:image" content="${SITE.url}${og.path}" />`,
+    '<meta property="og:image:type" content="image/png" />',
+    '<meta property="og:image:width" content="1200" />',
+    '<meta property="og:image:height" content="630" />',
+    `<meta property="og:image:alt" content="${esc(og.alt)}" />`,
+    '<meta name="twitter:card" content="summary_large_image" />',
     `<meta name="twitter:title" content="${esc(title)}" />`,
     `<meta name="twitter:description" content="${esc(description)}" />`,
+    `<meta name="twitter:image" content="${SITE.url}${og.path}" />`,
+    `<meta name="twitter:image:alt" content="${esc(og.alt)}" />`,
   ];
   if (article) {
     tags.push(

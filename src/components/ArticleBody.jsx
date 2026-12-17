@@ -118,6 +118,47 @@ export default function ArticleBody({ blocks }) {
                 </table>
               </div>
             );
+          case "figure":
+            // Şematik çizim (public/gorseller altında SVG). Görselin zemini kart
+            // rengiyle aynıdır; geniş ekranda 560 px'te kalır ve ortalanır.
+            return (
+              <figure
+                key={i}
+                className="mt-8 overflow-hidden rounded-2xl border border-border bg-card"
+              >
+                <img
+                  src={b.src}
+                  alt={b.alt}
+                  width={b.width}
+                  height={b.height}
+                  loading="lazy"
+                  decoding="async"
+                  className="mx-auto block h-auto w-full max-w-[560px]"
+                />
+                <figcaption className="border-t border-border px-5 py-4 text-sm leading-relaxed text-muted-foreground">
+                  {renderInline(b.caption)}
+                </figcaption>
+              </figure>
+            );
+          case "quote":
+            // Mevzuat metninden aynen alıntı; kaynağı altında bağlantılı yazar.
+            return (
+              <figure key={i} className="mt-6 rounded-xl border border-border bg-card/60 p-5">
+                <blockquote cite={b.url} className="text-[16px] leading-relaxed text-foreground">
+                  <p>“{b.text}”</p>
+                </blockquote>
+                <figcaption className="mt-3 text-sm text-muted-foreground">
+                  <a
+                    href={b.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline-offset-4 hover:text-foreground hover:underline"
+                  >
+                    {b.source}
+                  </a>
+                </figcaption>
+              </figure>
+            );
           case "faq":
             return (
               <div key={i} className="mt-4 divide-y divide-border rounded-2xl border border-border">
